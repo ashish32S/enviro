@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case Studies &amp; Projects | Enviro Technologies</title>
+  <meta name="description" content="Read case studies of zero liquid discharge (ZLD) systems, GPCB audit compliance clearances, and CGWA rainwater harvesting projects executed by Enviro Technologies.">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            themeBg: 'var(--bg-color)',
+            themeBgSec: 'var(--bg-secondary)',
+            themeCard: 'var(--card-bg)',
+            themeText: 'var(--text-color)',
+            themeMuted: 'var(--text-muted)',
+            themePrimary: 'var(--primary-color)',
+            themeSecondary: 'var(--secondary-color)',
+            themeAccent: 'var(--accent-color)',
+            themeBorder: 'var(--border-color)',
+            themeHover: 'var(--hover-color)',
+            themeNavbar: 'var(--navbar-bg)',
+            themeTextNav: 'var(--nav-text)',
+          }
+        }
+      }
+    }
+  </script>
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="theme-light">
+
+  <!-- Page Loader -->
+  <div class="page-loader">
+    <div class="flex flex-col items-center">
+      <div class="w-16 h-16 border-4 border-t-transparent border-emerald-500 rounded-full animate-spin"></div>
+      <span class="mt-4 text-white font-medium text-lg tracking-widest uppercase">Enviro Technologies</span>
+    </div>
+  </div>
+
+  <!-- Page Transition Overlay -->
+  <div class="transition-overlay"></div>
+
+  <!-- Global Custom Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-follower"></div>
+
+  <!-- STICKY NAVBAR -->
+  <nav class="sticky-nav z-50 transition-all duration-300 px-6 py-4">
+    <div class="flex items-center gap-2">
+      <span class="w-8 h-8 rounded-lg bg-gradient-to-r from-emerald-500 to-sky-500 flex items-center justify-center text-white font-bold text-lg">E</span>
+      <a href="index.html" class="font-bold text-xl tracking-tight text-themeTextNav">Enviro <span class="text-emerald-500">Technologies</span></a>
+    </div>
+    
+    <!-- Desktop Menu -->
+    <ul class="hidden lg:flex items-center gap-8 text-sm font-medium text-themeTextNav">
+      <li><a href="index.html" class="hover:text-emerald-500 transition-colors pb-1">Home</a></li>
+      <li><a href="about.html" class="hover:text-emerald-500 transition-colors pb-1">About Us</a></li>
+      <li><a href="services.html" class="hover:text-emerald-500 transition-colors pb-1">Services</a></li>
+      <li><a href="solutions.html" class="hover:text-emerald-500 transition-colors pb-1">Solutions</a></li>
+      <li><a href="industries.html" class="hover:text-emerald-500 transition-colors pb-1">Industries</a></li>
+      <li><a href="projects.html" class="hover:text-emerald-500 transition-colors border-b-2 border-emerald-500 pb-1">Projects</a></li>
+      <li><a href="certifications.html" class="hover:text-emerald-500 transition-colors pb-1">Certifications</a></li>
+      <li><a href="gallery.html" class="hover:text-emerald-500 transition-colors pb-1">Gallery</a></li>
+      <li><a href="blog.html" class="hover:text-emerald-500 transition-colors pb-1">Blog</a></li>
+      <li><a href="career.html" class="hover:text-emerald-500 transition-colors pb-1">Career</a></li>
+      <li><a href="contact.html" class="hover:text-emerald-500 transition-colors pb-1">Contact</a></li>
+    </ul>
+
+    <!-- Theme Switcher & Mobile Menu Trigger -->
+    <div class="flex items-center gap-4">
+      <button class="theme-toggle-btn p-2 rounded-full border border-themeBorder text-themeTextNav hover:bg-themeHover transition-colors" aria-label="Toggle Theme">
+        <span class="theme-toggle-icon"></span>
+      </button>
+      
+      <button id="mobile-menu-toggle" class="lg:hidden p-2 text-themeTextNav" aria-label="Open Mobile Menu">
+        <i class="fa fa-bars text-xl"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Slide Menu -->
+    <div id="mobile-menu" class="hidden fixed top-0 left-0 w-full h-screen bg-themeBg z-40 flex flex-col p-8 pt-24">
+      <ul class="flex flex-col gap-6 text-lg font-semibold text-themeTextNav">
+        <li><a href="index.html" class="hover:text-emerald-500 transition-colors">Home</a></li>
+        <li><a href="about.html" class="hover:text-emerald-500 transition-colors">About Us</a></li>
+        <li><a href="services.html" class="hover:text-emerald-500 transition-colors">Services</a></li>
+        <li><a href="solutions.html" class="hover:text-emerald-500 transition-colors">Solutions</a></li>
+        <li><a href="industries.html" class="hover:text-emerald-500 transition-colors">Industries</a></li>
+        <li><a href="projects.html" class="hover:text-emerald-500 transition-colors">Projects</a></li>
+        <li><a href="certifications.html" class="hover:text-emerald-500 transition-colors">Certifications</a></li>
+        <li><a href="gallery.html" class="hover:text-emerald-500 transition-colors">Gallery</a></li>
+        <li><a href="blog.html" class="hover:text-emerald-500 transition-colors">Blog</a></li>
+        <li><a href="career.html" class="hover:text-emerald-500 transition-colors">Career</a></li>
+        <li><a href="contact.html" class="hover:text-emerald-500 transition-colors">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <section class="pt-32 pb-20 bg-gradient-to-b from-themeBgSec to-themeBg border-b border-themeBorder text-center">
+    <div class="max-w-4xl mx-auto px-6">
+      <h1 class="text-4xl md:text-6xl font-bold tracking-tight text-themeText mb-6">Case Studies &amp; Projects</h1>
+      <p class="text-lg text-themeMuted leading-relaxed">
+        Real-world success stories showing how we assist companies in resolving complex GPCB notices and designing green ZLD treatment systems.
+      </p>
+    </div>
+  </section>
+
+  <!-- PROJECT HIGHLIGHTS / COUNTERS -->
+  <section class="py-16 bg-themeBgSec border-b border-themeBorder">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center gsap-fade-up">
+      <div>
+        <div class="text-4xl font-extrabold text-emerald-500">250+</div>
+        <p class="text-xs uppercase tracking-wider text-themeMuted mt-2">Audit Compliance Reports</p>
+      </div>
+      <div>
+        <div class="text-4xl font-extrabold text-sky-500">30+</div>
+        <p class="text-xs uppercase tracking-wider text-themeMuted mt-2">ETP/STP Plants Revamped</p>
+      </div>
+      <div>
+        <div class="text-4xl font-extrabold text-teal-500">12M+ Liters</div>
+        <p class="text-xs uppercase tracking-wider text-themeMuted mt-2">Daily Wastewater Polished</p>
+      </div>
+      <div>
+        <div class="text-4xl font-extrabold text-purple-500">100%</div>
+        <p class="text-xs uppercase tracking-wider text-themeMuted mt-2">GPCB Approval Ratio</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASE STUDIES -->
+  <section class="py-24 px-6 max-w-7xl mx-auto">
+    <div class="flex flex-col gap-24">
+
+      <!-- Case 1 -->
+      <div class="grid lg:grid-cols-2 gap-12 items-center gsap-fade-up">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-emerald-500">Case Study 01</span>
+          <h2 class="text-3xl font-bold mt-2 mb-6 text-themeText">Zero Liquid Discharge (ZLD) Installation</h2>
+          <h4 class="font-semibold text-themeText mb-4">Client: GACL Caustic Soda Complex, Vadodara</h4>
+          
+          <div class="bg-themeBgSec p-6 rounded-2xl border border-themeBorder mb-6">
+            <h5 class="text-xs font-bold text-red-500 uppercase tracking-widest mb-2"><i class="fa fa-circle-exclamation"></i> Before (The Challenge)</h5>
+            <p class="text-sm text-themeMuted leading-relaxed">
+              Industrial wastewater containing high TDS and salt concentration was discharged into irrigation canals, posing severe GPCB environmental compliance fines.
+            </p>
+          </div>
+
+          <div class="bg-themeBgSec p-6 rounded-2xl border border-themeBorder mb-6">
+            <h5 class="text-xs font-bold text-emerald-500 uppercase tracking-widest mb-2"><i class="fa fa-circle-check"></i> After (The Solution)</h5>
+            <p class="text-sm text-themeMuted leading-relaxed">
+              Enviro Technologies designed and executed a multi-stage MEE (Multi Effect Evaporator) and RO (Reverse Osmosis) recycling loop, achieving 98% pure water recovery and ZLD certification.
+            </p>
+          </div>
+        </div>
+        <div class="rounded-3xl overflow-hidden border border-themeBorder shadow-md">
+          <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80&fit=crop" alt="MEE Evaporators" class="w-full h-full object-cover aspect-[4/3]">
+        </div>
+      </div>
+
+      <!-- Case 2 -->
+      <div class="grid lg:grid-cols-2 gap-12 items-center gsap-fade-up">
+        <div class="lg:order-2">
+          <span class="text-xs font-bold uppercase tracking-widest text-sky-500">Case Study 02</span>
+          <h2 class="text-3xl font-bold mt-2 mb-6 text-themeText">GPCB Closure Notice Revocation</h2>
+          <h4 class="font-semibold text-themeText mb-4">Client: Exemed Pharmaceuticals, Vapi</h4>
+          
+          <div class="bg-themeBgSec p-6 rounded-2xl border border-themeBorder mb-6">
+            <h5 class="text-xs font-bold text-red-500 uppercase tracking-widest mb-2"><i class="fa fa-circle-exclamation"></i> Before (The Challenge)</h5>
+            <p class="text-sm text-themeMuted leading-relaxed">
+              Recieved a closure notice due to minor organic bypass in their previous ETP system, halting entire chemical formulation operations.
+            </p>
+          </div>
+
+          <div class="bg-themeBgSec p-6 rounded-2xl border border-themeBorder mb-6">
+            <h5 class="text-xs font-bold text-emerald-500 uppercase tracking-widest mb-2"><i class="fa fa-circle-check"></i> After (The Solution)</h5>
+            <p class="text-sm text-themeMuted leading-relaxed">
+              Conducted treatability studies, designed a bio-culture inoculation plan to normalize COD/BOD levels, and prepared environment auditing reports, securing GPCB revocation of closure within 15 days.
+            </p>
+          </div>
+        </div>
+        <div class="lg:order-1 rounded-3xl overflow-hidden border border-themeBorder shadow-md">
+          <img src="https://images.unsplash.com/photo-1532187863486-abf9d39d66e8?w=800&q=80&fit=crop" alt="Lab analysis GPCB" class="w-full h-full object-cover aspect-[4/3]">
+        </div>
+      </div>
+
+      <!-- Case 3 -->
+      <div class="grid lg:grid-cols-2 gap-12 items-center gsap-fade-up">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-teal-500">Case Study 03</span>
+          <h2 class="text-3xl font-bold mt-2 mb-6 text-themeText">CGWA Rainwater Harvesting &amp; Stabilizing</h2>
+          <h4 class="font-semibold text-themeText mb-4">Client: SRF Limited, Dahej</h4>
+          
+          <div class="bg-themeBgSec p-6 rounded-2xl border border-themeBorder mb-6">
+            <h5 class="text-xs font-bold text-red-500 uppercase tracking-widest mb-2"><i class="fa fa-circle-exclamation"></i> Before (The Challenge)</h5>
+            <p class="text-sm text-themeMuted leading-relaxed">
+              Industrial extraction of underground water led to a severe drop in localized water tables and groundwater salinity warning alerts.
+            </p>
+          </div>
+
+          <div class="bg-themeBgSec p-6 rounded-2xl border border-themeBorder mb-6">
+            <h5 class="text-xs font-bold text-emerald-500 uppercase tracking-widest mb-2"><i class="fa fa-circle-check"></i> After (The Solution)</h5>
+            <p class="text-sm text-themeMuted leading-relaxed">
+              Designed and established extensive artificial groundwater recharge pits and dual-harvesting structures, successfully stabilizing the local water table and securing CGWA permission approvals.
+            </p>
+          </div>
+        </div>
+        <div class="rounded-3xl overflow-hidden border border-themeBorder shadow-md">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800&q=80&fit=crop" alt="Water conservation Dahej" class="w-full h-full object-cover aspect-[4/3]">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- GLOBAL FOOTER -->
+  <footer class="bg-themeBgSec border-t border-themeBorder py-16 px-6">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+      <div>
+        <div class="flex items-center gap-2 mb-6">
+          <span class="w-8 h-8 rounded-lg bg-gradient-to-r from-emerald-500 to-sky-500 flex items-center justify-center text-white font-bold text-lg">E</span>
+          <span class="font-bold text-xl tracking-tight text-themeText">Enviro <span class="text-emerald-500">Technologies</span></span>
+        </div>
+        <p class="text-xs text-themeMuted leading-relaxed mb-6">
+          Achieving sustainable development with effective environment &amp; safety management. GPCB Schedule II Auditor &amp; NABL Accredited Lab.
+        </p>
+        <div class="flex gap-4 text-themeMuted">
+          <a href="#" aria-label="Facebook" class="hover:text-emerald-500"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter" class="hover:text-emerald-500"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn" class="hover:text-emerald-500"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-sm uppercase tracking-wider mb-6 text-themeText">Quick Links</h4>
+        <ul class="flex flex-col gap-3 text-xs text-themeMuted">
+          <li><a href="about.html" class="hover:text-emerald-500 transition-colors">About Us</a></li>
+          <li><a href="services.html" class="hover:text-emerald-500 transition-colors">Services</a></li>
+          <li><a href="solutions.html" class="hover:text-emerald-500 transition-colors">Solutions</a></li>
+          <li><a href="industries.html" class="hover:text-emerald-500 transition-colors">Industries</a></li>
+          <li><a href="projects.html" class="hover:text-emerald-500 transition-colors">Projects</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-sm uppercase tracking-wider mb-6 text-themeText">Resources</h4>
+        <ul class="flex flex-col gap-3 text-xs text-themeMuted">
+          <li><a href="certifications.html" class="hover:text-emerald-500 transition-colors">Certifications</a></li>
+          <li><a href="gallery.html" class="hover:text-emerald-500 transition-colors">Gallery</a></li>
+          <li><a href="blog.html" class="hover:text-emerald-500 transition-colors">Blog</a></li>
+          <li><a href="career.html" class="hover:text-emerald-500 transition-colors">Careers</a></li>
+          <li><a href="privacy.html" class="hover:text-emerald-500 transition-colors">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-sm uppercase tracking-wider mb-6 text-themeText">Newsletter</h4>
+        <p class="text-xs text-themeMuted mb-4">Subscribe for the latest GPCB norms, NABL guidelines, and water treatment updates.</p>
+        <form class="flex flex-col gap-2">
+          <input type="email" placeholder="Your email address" class="px-4 py-3 text-xs rounded-lg border border-themeBorder bg-themeBg text-themeText outline-none focus:border-emerald-500" required />
+          <button type="submit" class="px-4 py-3 bg-emerald-500 text-white rounded-lg text-xs font-semibold hover:bg-emerald-600">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto border-t border-themeBorder pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-themeMuted">
+      <p>&copy; 2026 Enviro Technologies. All rights reserved.</p>
+      <div class="flex gap-6">
+        <a href="privacy.html" class="hover:text-emerald-500">Privacy Policy</a>
+        <a href="terms.html" class="hover:text-emerald-500">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  
+  <script src="js/main.js"></script>
+</body>
+</html>

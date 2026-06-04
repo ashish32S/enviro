@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Not Found | Enviro Technologies</title>
+  <meta name="description" content="The page you are looking for does not exist. Return to the Enviro Technologies homepage to explore our GPCB auditing and NABL testing services.">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            themeBg: 'var(--bg-color)',
+            themeBgSec: 'var(--bg-secondary)',
+            themeCard: 'var(--card-bg)',
+            themeText: 'var(--text-color)',
+            themeMuted: 'var(--text-muted)',
+            themePrimary: 'var(--primary-color)',
+            themeSecondary: 'var(--secondary-color)',
+            themeAccent: 'var(--accent-color)',
+            themeBorder: 'var(--border-color)',
+            themeHover: 'var(--hover-color)',
+            themeNavbar: 'var(--navbar-bg)',
+            themeTextNav: 'var(--nav-text)',
+          }
+        }
+      }
+    }
+  </script>
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="theme-light">
+
+  <!-- Page Loader -->
+  <div class="page-loader">
+    <div class="flex flex-col items-center">
+      <div class="w-16 h-16 border-4 border-t-transparent border-emerald-500 rounded-full animate-spin"></div>
+      <span class="mt-4 text-white font-medium text-lg tracking-widest uppercase">Enviro Technologies</span>
+    </div>
+  </div>
+
+  <!-- Page Transition Overlay -->
+  <div class="transition-overlay"></div>
+
+  <!-- Global Custom Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-follower"></div>
+
+  <!-- STICKY NAVBAR -->
+  <nav class="sticky-nav z-50 transition-all duration-300 px-6 py-4">
+    <div class="flex items-center gap-2">
+      <span class="w-8 h-8 rounded-lg bg-gradient-to-r from-emerald-500 to-sky-500 flex items-center justify-center text-white font-bold text-lg">E</span>
+      <a href="index.html" class="font-bold text-xl tracking-tight text-themeTextNav">Enviro <span class="text-emerald-500">Technologies</span></a>
+    </div>
+    
+    <!-- Desktop Menu -->
+    <ul class="hidden lg:flex items-center gap-8 text-sm font-medium text-themeTextNav">
+      <li><a href="index.html" class="hover:text-emerald-500 transition-colors pb-1">Home</a></li>
+      <li><a href="about.html" class="hover:text-emerald-500 transition-colors pb-1">About Us</a></li>
+      <li><a href="services.html" class="hover:text-emerald-500 transition-colors pb-1">Services</a></li>
+      <li><a href="solutions.html" class="hover:text-emerald-500 transition-colors pb-1">Solutions</a></li>
+      <li><a href="industries.html" class="hover:text-emerald-500 transition-colors pb-1">Industries</a></li>
+      <li><a href="projects.html" class="hover:text-emerald-500 transition-colors pb-1">Projects</a></li>
+      <li><a href="certifications.html" class="hover:text-emerald-500 transition-colors pb-1">Certifications</a></li>
+      <li><a href="gallery.html" class="hover:text-emerald-500 transition-colors pb-1">Gallery</a></li>
+      <li><a href="blog.html" class="hover:text-emerald-500 transition-colors pb-1">Blog</a></li>
+      <li><a href="career.html" class="hover:text-emerald-500 transition-colors pb-1">Career</a></li>
+      <li><a href="contact.html" class="hover:text-emerald-500 transition-colors pb-1">Contact</a></li>
+    </ul>
+
+    <!-- Theme Switcher & Mobile Menu Trigger -->
+    <div class="flex items-center gap-4">
+      <button class="theme-toggle-btn p-2 rounded-full border border-themeBorder text-themeTextNav hover:bg-themeHover transition-colors" aria-label="Toggle Theme">
+        <span class="theme-toggle-icon"></span>
+      </button>
+      
+      <button id="mobile-menu-toggle" class="lg:hidden p-2 text-themeTextNav" aria-label="Open Mobile Menu">
+        <i class="fa fa-bars text-xl"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Slide Menu -->
+    <div id="mobile-menu" class="hidden fixed top-0 left-0 w-full h-screen bg-themeBg z-40 flex flex-col p-8 pt-24">
+      <ul class="flex flex-col gap-6 text-lg font-semibold text-themeTextNav">
+        <li><a href="index.html" class="hover:text-emerald-500 transition-colors">Home</a></li>
+        <li><a href="about.html" class="hover:text-emerald-500 transition-colors">About Us</a></li>
+        <li><a href="services.html" class="hover:text-emerald-500 transition-colors">Services</a></li>
+        <li><a href="solutions.html" class="hover:text-emerald-500 transition-colors">Solutions</a></li>
+        <li><a href="industries.html" class="hover:text-emerald-500 transition-colors">Industries</a></li>
+        <li><a href="projects.html" class="hover:text-emerald-500 transition-colors">Projects</a></li>
+        <li><a href="certifications.html" class="hover:text-emerald-500 transition-colors">Certifications</a></li>
+        <li><a href="gallery.html" class="hover:text-emerald-500 transition-colors">Gallery</a></li>
+        <li><a href="blog.html" class="hover:text-emerald-500 transition-colors">Blog</a></li>
+        <li><a href="career.html" class="hover:text-emerald-500 transition-colors">Career</a></li>
+        <li><a href="contact.html" class="hover:text-emerald-500 transition-colors">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- 404 HERO SECTION -->
+  <section class="min-h-screen flex items-center justify-center pt-24 px-6 bg-gradient-to-b from-themeBgSec to-themeBg">
+    <div class="max-w-xl w-full p-8 md:p-12 rounded-3xl border border-themeBorder bg-themeBgSec shadow-lg text-center gsap-scale-in">
+      
+      <!-- Float styled 404 text -->
+      <h1 class="text-7xl md:text-9xl font-black tracking-widest text-emerald-500 animate-pulse mb-4">404</h1>
+      <h2 class="text-2xl md:text-3xl font-bold text-themeText mb-4">Resource Not Found</h2>
+      <p class="text-xs text-themeMuted leading-relaxed mb-8">
+        The page you are looking for has been relocated, renamed, or is currently unavailable. Please verify the URL or return to our homepage.
+      </p>
+
+      <!-- Return Button -->
+      <a href="index.html" class="magnetic-btn inline-block px-8 py-3.5 bg-emerald-500 hover:bg-emerald-600 text-white rounded-lg text-xs font-bold uppercase tracking-wider transition-colors shadow-md">
+        Back to Safety
+      </a>
+
+    </div>
+  </section>
+
+  <!-- GLOBAL FOOTER -->
+  <footer class="bg-themeBgSec border-t border-themeBorder py-16 px-6">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+      <div>
+        <div class="flex items-center gap-2 mb-6">
+          <span class="w-8 h-8 rounded-lg bg-gradient-to-r from-emerald-500 to-sky-500 flex items-center justify-center text-white font-bold text-lg">E</span>
+          <span class="font-bold text-xl tracking-tight text-themeText">Enviro <span class="text-emerald-500">Technologies</span></span>
+        </div>
+        <p class="text-xs text-themeMuted leading-relaxed mb-6">
+          Achieving sustainable development with effective environment &amp; safety management. GPCB Schedule II Auditor &amp; NABL Accredited Lab.
+        </p>
+        <div class="flex gap-4 text-themeMuted">
+          <a href="#" aria-label="Facebook" class="hover:text-emerald-500"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter" class="hover:text-emerald-500"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn" class="hover:text-emerald-500"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-sm uppercase tracking-wider mb-6 text-themeText">Quick Links</h4>
+        <ul class="flex flex-col gap-3 text-xs text-themeMuted">
+          <li><a href="about.html" class="hover:text-emerald-500 transition-colors">About Us</a></li>
+          <li><a href="services.html" class="hover:text-emerald-500 transition-colors">Services</a></li>
+          <li><a href="solutions.html" class="hover:text-emerald-500 transition-colors">Solutions</a></li>
+          <li><a href="industries.html" class="hover:text-emerald-500 transition-colors">Industries</a></li>
+          <li><a href="projects.html" class="hover:text-emerald-500 transition-colors">Projects</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-sm uppercase tracking-wider mb-6 text-themeText">Resources</h4>
+        <ul class="flex flex-col gap-3 text-xs text-themeMuted">
+          <li><a href="certifications.html" class="hover:text-emerald-500 transition-colors">Certifications</a></li>
+          <li><a href="gallery.html" class="hover:text-emerald-500 transition-colors">Gallery</a></li>
+          <li><a href="blog.html" class="hover:text-emerald-500 transition-colors">Blog</a></li>
+          <li><a href="career.html" class="hover:text-emerald-500 transition-colors">Careers</a></li>
+          <li><a href="privacy.html" class="hover:text-emerald-500 transition-colors">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-sm uppercase tracking-wider mb-6 text-themeText">Newsletter</h4>
+        <p class="text-xs text-themeMuted mb-4">Subscribe for the latest GPCB norms, NABL guidelines, and water treatment updates.</p>
+        <form class="flex flex-col gap-2">
+          <input type="email" placeholder="Your email address" class="px-4 py-3 text-xs rounded-lg border border-themeBorder bg-themeBg text-themeText outline-none focus:border-emerald-500" required />
+          <button type="submit" class="px-4 py-3 bg-emerald-500 text-white rounded-lg text-xs font-semibold hover:bg-emerald-600">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto border-t border-themeBorder pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-themeMuted">
+      <p>&copy; 2026 Enviro Technologies. All rights reserved.</p>
+      <div class="flex gap-6">
+        <a href="privacy.html" class="hover:text-emerald-500">Privacy Policy</a>
+        <a href="terms.html" class="hover:text-emerald-500">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  
+  <script src="js/main.js"></script>
+</body>
+</html>

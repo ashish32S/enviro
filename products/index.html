@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products — Environmental Monitoring & Control Equipment | Enviro Technologies</title>
+  <meta name="description" content="Browse the complete Enviro Technologies product catalog — enviroDPMS display units, enviroSCAN data loggers, enviLOG portable loggers, process controllers, GPS master clocks, and OEM solutions.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={darkMode:'class',theme:{extend:{colors:{themeBg:'var(--bg-color)',themeBgSec:'var(--bg-secondary)',themeCard:'var(--card-bg)',themeText:'var(--text-color)',themeMuted:'var(--text-muted)',themePrimary:'var(--primary-color)',themeSecondary:'var(--secondary-color)',themeAccent:'var(--accent-color)',themeBorder:'var(--border-color)',themeHover:'var(--hover-color)',themeNavbar:'var(--navbar-bg)',themeTextNav:'var(--nav-text)'}}}}</script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+  <link rel="stylesheet" href="../css/style.css"/>
+</head>
+<body>
+  <div class="page-loader"><div class="flex flex-col items-center"><div class="w-16 h-16 border-4 border-t-transparent border-emerald-500 rounded-full animate-spin"></div><span class="mt-4 text-white font-medium text-lg tracking-widest uppercase">Loading...</span></div></div>
+  <div class="transition-overlay"></div>
+  <nav class="sticky-nav z-50 transition-all duration-300"></nav>
+
+  <!-- HERO -->
+  <section class="relative pt-32 pb-20 px-6 overflow-hidden bg-gradient-to-br from-[#e8f5e9] via-[#f3faf6] to-[#e0f2fe]">
+    <div class="absolute inset-0 opacity-5 pointer-events-none" style="background-image:radial-gradient(circle at 2px 2px,#00A651 1px,transparent 0);background-size:32px 32px;"></div>
+    <div class="relative max-w-7xl mx-auto text-center">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-emerald-500/20 bg-emerald-500/5 text-emerald-600 text-xs font-semibold uppercase tracking-wider mb-6">
+        <i class="fa fa-leaf"></i> Enviro Technologies
+      </div>
+      <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-6 text-themeText leading-tight">
+        Product <span class="bg-clip-text text-transparent bg-gradient-to-r from-emerald-500 via-teal-500 to-sky-500">Catalog</span>
+      </h1>
+      <p class="text-lg text-themeMuted max-w-2xl mx-auto mb-10">
+        Precision environmental monitoring, control, and time synchronization instruments — engineered for pharmaceutical, healthcare, and industrial applications.
+      </p>
+      <!-- Quick filter pills -->
+      <div class="flex flex-wrap justify-center gap-3" id="filter-btns">
+        <button onclick="filterProducts('all')" class="filter-btn active-filter px-4 py-2 rounded-full text-xs font-bold border border-emerald-500 bg-emerald-500 text-white transition-all">All Products</button>
+        <button onclick="filterProducts('monitoring')" class="filter-btn px-4 py-2 rounded-full text-xs font-bold border border-themeBorder text-themeMuted hover:border-emerald-500 hover:text-emerald-500 transition-all">Env. Monitoring</button>
+        <button onclick="filterProducts('control')" class="filter-btn px-4 py-2 rounded-full text-xs font-bold border border-themeBorder text-themeMuted hover:border-sky-500 hover:text-sky-500 transition-all">Control & Instruments</button>
+        <button onclick="filterProducts('time')" class="filter-btn px-4 py-2 rounded-full text-xs font-bold border border-themeBorder text-themeMuted hover:border-indigo-500 hover:text-indigo-500 transition-all">Time Synchronization</button>
+        <button onclick="filterProducts('oem')" class="filter-btn px-4 py-2 rounded-full text-xs font-bold border border-themeBorder text-themeMuted hover:border-purple-500 hover:text-purple-500 transition-all">OEM Solutions</button>
+        <button onclick="filterProducts('software')" class="filter-btn px-4 py-2 rounded-full text-xs font-bold border border-themeBorder text-themeMuted hover:border-violet-500 hover:text-violet-500 transition-all">Software</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS GRID -->
+  <section class="py-20 px-6 max-w-7xl mx-auto">
+
+    <!-- Environmental Monitoring -->
+    <div class="mb-16">
+      <div class="flex items-center gap-3 mb-8">
+        <div class="w-10 h-10 bg-emerald-500/10 rounded-xl flex items-center justify-center"><i class="fa fa-display text-emerald-500"></i></div>
+        <div><h2 class="text-2xl font-extrabold text-themeText">Environmental Monitoring & Data Acquisition</h2><p class="text-xs text-themeMuted">Clean room display units, data loggers, portable indicators, and sensors</p></div>
+      </div>
+
+      <!-- Display Units -->
+      <h3 class="text-sm font-bold uppercase tracking-widest text-emerald-500 mb-4 ml-1">Clean Room Display Units (enviroDPMS)</h3>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4 mb-10" id="products-monitoring">
+        <a href="envirodpms-lcd.html" class="product-card monitoring group bg-themeBgSec border border-themeBorder rounded-2xl p-5 hover:border-emerald-500/60 hover:shadow-lg transition-all hover:-translate-y-1">
+          <div class="w-10 h-10 bg-emerald-500/10 rounded-xl flex items-center justify-center mb-3"><i class="fa fa-desktop text-emerald-500"></i></div>
+          <h3 class="font-bold text-themeText text-sm group-hover:text-emerald-500 transition-colors">enviroDPMS LCD</h3>
+          <p class="text-xs text-themeMuted mt-1 leading-relaxed">7"/10" TFT LCD, 8 parameters, RS-485 Modbus, 21 CFR Part 11</p>
+          <div class="mt-3 text-[10px] font-bold text-emerald-500 uppercase tracking-wider">View Product →</div>
+        </a>
+        <a href="envirodpms-led.html" class="product-card monitoring group bg-themeBgSec border border-themeBorder rounded-2xl p-5 hover:border-amber-500/60 hover:shadow-lg transition-all hover:-translate-y-1">
+          <div class="w-10 h-10 bg-amber-500/10 rounded-xl flex items-center justify-center mb-3"><i class="fa fa-lightbulb text-amber-500"></i></div>
+          <h3 class="font-bold text-themeText text-sm group-hover:text-amber-500 transition-colors">enviroDPMS LED</h3>
+          <p class="text-xs text-themeMuted mt-1 leading-relaxed">High-brightness LED matrix, 15m visibility, color alarm, RS-485</p>
+          <div class="mt-3 text-[10px] font-bold text-amber-500 uppercase tracking-wider">View Product →</div>
+        </a>
+        <a href="envirodpms-lcd-wl.html" class="product-card monitoring group bg-themeBgSec border border-themeBorder rounded-2xl p-5 hover:border-sky-500/60 hover:shadow-lg transition-all hover:-translate-y-1">
+          <div class="w-10 h-10 bg-sky-500/10 rounded-xl flex items-center justify-center mb-3"><i class="fa fa-wifi text-sky-500"></i></div>
+          <h3 class="font-bold text-themeText text-sm group-hover:text-sky-500 transition-colors">enviroDPMS LCD WL</h3>
+          <p class="text-xs text-themeMuted mt-1 leading-relaxed">Wireless Wi-Fi 802.11 b/g/n, no RS-485 cabling needed, cloud ready</p>
+          <div class="mt-3 text-[10px] font-bold text-sky-500 uppercase tracking-wider">View Product →</div>
+        </a>
+        <a href="envirodpms-lcd-eth.html" class="product-card monitoring group bg-themeBgSec border border-themeBorder rounded-2xl p-5 hover:border-teal-500/60 hover:shadow-lg transition-all hover:-translate-y-1">
+          <div class="w-10 h-10 bg-teal-500/10 rounded-xl flex items-center justify-center mb-3"><i class="fa fa-ethernet text-teal-500"></i></div>
+          <h3 class="font-bold text-themeText text-sm group-hover:text-teal-500 transition-colors">enviroDPMS LCD ETH</h3>
+          <p class="text-xs text-themeMuted mt-1 leading-relaxed">Ethernet RJ-45, web browser access, Modbus TCP, SNMP v2c</p>
+          <div class="mt-3 text-[10px] font-bold text-teal-500 uppercase tracking-wider">View Product →</div>
+        </a>
+        <a href="envirodpms-lcd-flp.html" class="product-card monitoring group bg-themeBgSec border border-themeBorder rounded-2xl p-5 hover:border-red-500/60 hover:shadow-lg transition-all hover:-translate-y-1">
+          <div class="w-10 h-10 bg-red-500/10 rounded-xl flex items-center justify-center mb-3"><i class="fa fa-fire text-red-500"></i></div>
+          <h3 class="font-bold text-themeText text-sm group-hover:text-red-500 transition-colors">enviroDPMS LCD FLP</h3>
+          <p class="text-xs text-themeMuted mt-1 leading-relaxed">ATEX Zone 1/2 Ex d, flameproof LCD, IECEx, IP66/IP67</p>
+          <div class="mt-3 text-[10px] font-bold text-red-500 uppercase tracking-wider">View Product →</div>
+        </a>
+        <a href="envirodpms-led-flp.html" class="product-card monitoring group bg-themeBgSec border border-themeBorder rounded-2xl p-5 hover:border-orange-500/60 hover:shadow-lg transition-all hover:-translate-y-1">
+          <div class="w-10 h-10 bg-orange-500/10 rounded-xl flex items-center justify-center mb-3"><i class="fa fa-fire-flame-curved text-orange-500"></i></div>
+          <h3 class="font-bold text-themeText text-sm group-hover:text-orange-500 transition-colors">enviroDPMS LED FLP</h3>
+          <p class="text-xs text-themeMuted mt-1 leading-relaxed">ATEX LED for Zone 1/2, SS316 housing, 15m visible, IP66</p>
+          <div class="mt-3 text-[10px] font-bold text-orange-500 uppercase tracking-wider">View Product →</div>
+        </a>
+        <a href="envirodpms-round.html" class="product-card monitoring group bg-themeBgSec border border-themeBorder rounded-2xl p-5 hover:border-teal-500/60 hover:shadow-lg transition-all hover:-translate-y-1">
+          <div class="w-10 h-10 bg-teal-500/10 rounded-xl flex items-center justify-center mb-3"><i class="fa fa-circle-dot text-teal-500"></i></div>
+          <h3 class="font-bold text-themeText text-sm group-hover:text-teal-500 transition-colors">enviroDPMS Round</h3>
+          <p class="text-xs text-themeMuted mt-1 leading-relaxed">Circular 150/200mm flush ceiling/wall mount, hygienic ABS housing</p>
+          <div class="mt-3 text-[10px] font-bold text-teal-500 uppercase tracking-wider">View Product →</div>
+        </a>
+        <a href="envirodpms-annunciator.html" class="product-card monitoring group bg-themeBgSec border border-themeBorder rounded-2xl p-5 hover:border-purple-500/60 hover:shadow-lg transition-all hover:-translate-y-1">
+          <div class="w-10 h-10 bg-purple-500/10 rounded-xl flex items-center justify-center mb-3"><i class="fa fa-triangle-exclamation text-purple-500"></i></div>
+          <h3 class="font-bold text-themeText text-sm group-hover:text-purple-500 transition-colors">enviroANNUNCIATOR</h3>
+          <p class="text-xs text-themeMuted mt-1 leading-relaxed">16/24/32-point ISA-18.1 window annunciator, First-Out alarm logic</p>
+          <div class="mt-3 text-[10px] font-bold text-purple-500 uppercase tracking-wider">View Product →</div>
+        </a>
+      </div>
+
+      <!-- Data Loggers -->
+      <h3 class="text-sm font-bold uppercase tracking-widest text-sky-500 mb-4 ml-1">Multi-Channel Data Loggers (enviroSCAN)</h3>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4 mb-10">
+        <a href="enviroscan.html" class="product-card monitoring group bg-themeBgSec border border-themeBorder rounded-2xl p-5 hover:border-sky-500/60 hover:shadow-lg transition-all hover:-translate-y-1">
+          <div class="w-10 h-10 bg-sky-500/10 rounded-xl flex items-center justify-center mb-3"><i class="fa fa-chart-line text-sky-500"></i></div>
+          <h3 class="font-bold text-themeText text-sm group-hover:text-sky-500 transition-colors">enviroSCAN 4/8/16/32</h3>
+          <p class="text-xs text-themeMuted mt-1 leading-relaxed">Multi-channel rack logger, 21 CFR Part 11, Modbus TCP, web server</p>
+          <div class="mt-3 text-[10px] font-bold text-sky-500 uppercase tracking-wider">View Product →</div>
+        </a>
+        <a href="enviroscan-wireless.html" class="product-card monitoring group bg-themeBgSec border border-themeBorder rounded-2xl p-5 hover:border-indigo-500/60 hover:shadow-lg transition-all hover:-translate-y-1">
+          <div class="w-10 h-10 bg-indigo-500/10 rounded-xl flex items-center justify-center mb-3"><i class="fa fa-wifi text-indigo-500"></i></div>
+          <h3 class="font-bold text-themeText text-sm group-hover:text-indigo-500 transition-colors">enviroSCAN Wireless</h3>
+          <p class="text-xs text-themeMuted mt-1 leading-relaxed">Wi-Fi 4–32 channel logger, MQTT, cloud push, battery backup</p>
+          <div class="mt-3 text-[10px] font-bold text-indigo-500 uppercase tracking-wider">View Product →</div>
+        </a>
+        <a href="envilog-pdl.html" class="product-card monitoring group bg-themeBgSec border border-themeBorder rounded-2xl p-5 hover:border-emerald-500/60 hover:shadow-lg transition-all hover:-translate-y-1">
+          <div class="w-10 h-10 bg-emerald-500/10 rounded-xl flex items-center justify-center mb-3"><i class="fa fa-temperature-low text-emerald-500"></i></div>
+          <h3 class="font-bold text-themeText text-sm group-hover:text-emerald-500 transition-colors">enviLOG-PDL</h3>
+          <p class="text-xs text-themeMuted mt-1 leading-relaxed">Portable T/RH logger, 32K records, USB download, 21 CFR ready</p>
+          <div class="mt-3 text-[10px] font-bold text-emerald-500 uppercase tracking-wider">View Product →</div>
+        </a>
+        <a href="envilog-pdi.html" class="product-card monitoring group bg-themeBgSec border border-themeBorder rounded-2xl p-5 hover:border-teal-500/60 hover:shadow-lg transition-all hover:-translate-y-1">
+          <div class="w-10 h-10 bg-teal-500/10 rounded-xl flex items-center justify-center mb-3"><i class="fa fa-gauge text-teal-500"></i></div>
+          <h3 class="font-bold text-themeText text-sm group-hover:text-teal-500 transition-colors">enviLOG-PDI</h3>
+          <p class="text-xs text-themeMuted mt-1 leading-relaxed">Handheld T/RH indicator, data-hold, Min/Max memory, 3m probe</p>
+          <div class="mt-3 text-[10px] font-bold text-teal-500 uppercase tracking-wider">View Product →</div>
+        </a>
+        <a href="sudl-518.html" class="product-card monitoring group bg-themeBgSec border border-themeBorder rounded-2xl p-5 hover:border-blue-500/60 hover:shadow-lg transition-all hover:-translate-y-1">
+          <div class="w-10 h-10 bg-blue-500/10 rounded-xl flex items-center justify-center mb-3"><i class="fa fa-sd-card text-blue-500"></i></div>
+          <h3 class="font-bold text-themeText text-sm group-hover:text-blue-500 transition-colors">SUDL 518</h3>
+          <p class="text-xs text-themeMuted mt-1 leading-relaxed">Miniature USB plug-in data logger, cold chain, auto-start</p>
+          <div class="mt-3 text-[10px] font-bold text-blue-500 uppercase tracking-wider">View Product →</div>
+        </a>
+        <a href="temperature-humidity-transmitter.html" class="product-card monitoring group bg-themeBgSec border border-themeBorder rounded-2xl p-5 hover:border-green-500/60 hover:shadow-lg transition-all hover:-translate-y-1">
+          <div class="w-10 h-10 bg-green-500/10 rounded-xl flex items-center justify-center mb-3"><i class="fa fa-thermometer text-green-500"></i></div>
+          <h3 class="font-bold text-themeText text-sm group-hover:text-green-500 transition-colors">T/RH Transmitter</h3>
+          <p class="text-xs text-themeMuted mt-1 leading-relaxed">Wall/duct mount, 4-20mA / 0-10V / RS-485 Modbus, ±0.3°C</p>
+          <div class="mt-3 text-[10px] font-bold text-green-500 uppercase tracking-wider">View Product →</div>
+        </a>
+        <a href="enviro-unisoft.html" class="product-card software group bg-themeBgSec border border-themeBorder rounded-2xl p-5 hover:border-violet-500/60 hover:shadow-lg transition-all hover:-translate-y-1">
+          <div class="w-10 h-10 bg-violet-500/10 rounded-xl flex items-center justify-center mb-3"><i class="fa fa-computer text-violet-500"></i></div>
+          <h3 class="font-bold text-themeText text-sm group-hover:text-violet-500 transition-colors">Enviro Unisoft</h3>
+          <p class="text-xs text-themeMuted mt-1 leading-relaxed">Paired SCADA software, 21 CFR Part 11, PDF/Excel reports, alarms</p>
+          <div class="mt-3 text-[10px] font-bold text-violet-500 uppercase tracking-wider">View Product →</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Control & Instrumentation -->
+    <div class="mb-16">
+      <div class="flex items-center gap-3 mb-8">
+        <div class="w-10 h-10 bg-cyan-500/10 rounded-xl flex items-center justify-center"><i class="fa fa-sliders text-cyan-500"></i></div>
+        <div><h2 class="text-2xl font-extrabold text-themeText">Control & Instrumentation</h2><p class="text-xs text-themeMuted">Process indicators, PID controllers, and flameproof certified instruments</p></div>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <a href="process-indicators.html" class="product-card control group bg-themeBgSec border border-themeBorder rounded-2xl p-5 hover:border-cyan-500/60 hover:shadow-lg transition-all hover:-translate-y-1">
+          <div class="w-10 h-10 bg-cyan-500/10 rounded-xl flex items-center justify-center mb-3"><i class="fa fa-gauge-high text-cyan-500"></i></div>
+          <h3 class="font-bold text-themeText text-sm group-hover:text-cyan-500 transition-colors">Process Indicators</h3>
+          <p class="text-xs text-themeMuted mt-1 leading-relaxed">1/8 DIN & 1/4 DIN, universal input (T/C, RTD, 4-20mA), dual relay, 4-20mA retransmit</p>
+          <div class="mt-3 text-[10px] font-bold text-cyan-500 uppercase tracking-wider">View Product →</div>
+        </a>
+        <a href="universal-controllers.html" class="product-card control group bg-themeBgSec border border-themeBorder rounded-2xl p-5 hover:border-blue-500/60 hover:shadow-lg transition-all hover:-translate-y-1">
+          <div class="w-10 h-10 bg-blue-500/10 rounded-xl flex items-center justify-center mb-3"><i class="fa fa-sliders text-blue-500"></i></div>
+          <h3 class="font-bold text-themeText text-sm group-hover:text-blue-500 transition-colors">Universal Controllers</h3>
+          <p class="text-xs text-themeMuted mt-1 leading-relaxed">Auto-tune PID, Ramp-Soak, RS-485 Modbus, dual relay, 4-20mA retransmit</p>
+          <div class="mt-3 text-[10px] font-bold text-blue-500 uppercase tracking-wider">View Product →</div>
+        </a>
+        <a href="flameproof-indicators.html" class="product-card control group bg-themeBgSec border border-themeBorder rounded-2xl p-5 hover:border-red-500/60 hover:shadow-lg transition-all hover:-translate-y-1">
+          <div class="w-10 h-10 bg-red-500/10 rounded-xl flex items-center justify-center mb-3"><i class="fa fa-fire text-red-500"></i></div>
+          <h3 class="font-bold text-themeText text-sm group-hover:text-red-500 transition-colors">Flameproof Indicators</h3>
+          <p class="text-xs text-themeMuted mt-1 leading-relaxed">ATEX Zone 1/2 Ex d IIC T4/T5, IP66/IP67, SS316 housing, 4-20mA input</p>
+          <div class="mt-3 text-[10px] font-bold text-red-500 uppercase tracking-wider">View Product →</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Time Synchronization -->
+    <div class="mb-16">
+      <div class="flex items-center gap-3 mb-8">
+        <div class="w-10 h-10 bg-indigo-500/10 rounded-xl flex items-center justify-center"><i class="fa fa-clock text-indigo-500"></i></div>
+        <div><h2 class="text-2xl font-extrabold text-themeText">Time Synchronization</h2><p class="text-xs text-themeMuted">GPS master clocks, digital and analogue slave clocks for facility-wide time accuracy</p></div>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <a href="gps-master-clock.html" class="product-card time group bg-themeBgSec border border-themeBorder rounded-2xl p-5 hover:border-indigo-500/60 hover:shadow-lg transition-all hover:-translate-y-1">
+          <div class="w-10 h-10 bg-indigo-500/10 rounded-xl flex items-center justify-center mb-3"><i class="fa fa-satellite-dish text-indigo-500"></i></div>
+          <h3 class="font-bold text-themeText text-sm group-hover:text-indigo-500 transition-colors">GPS Master Clock</h3>
+          <p class="text-xs text-themeMuted mt-1 leading-relaxed">GPS-disciplined, ±1 microsecond to UTC, NTP/SNTP Ethernet output, DCF77 pulse</p>
+          <div class="mt-3 text-[10px] font-bold text-indigo-500 uppercase tracking-wider">View Product →</div>
+        </a>
+        <a href="digital-slave-clocks.html" class="product-card time group bg-themeBgSec border border-themeBorder rounded-2xl p-5 hover:border-slate-500/60 hover:shadow-lg transition-all hover:-translate-y-1">
+          <div class="w-10 h-10 bg-slate-500/10 rounded-xl flex items-center justify-center mb-3"><i class="fa fa-clock text-slate-500"></i></div>
+          <h3 class="font-bold text-themeText text-sm group-hover:text-slate-500 transition-colors">Digital Slave Clocks</h3>
+          <p class="text-xs text-themeMuted mt-1 leading-relaxed">NTP synchronized, 4–12 inch digits, Red/Green/White LED, indoor/outdoor</p>
+          <div class="mt-3 text-[10px] font-bold text-slate-500 uppercase tracking-wider">View Product →</div>
+        </a>
+        <a href="analogue-slave-clocks.html" class="product-card time group bg-themeBgSec border border-themeBorder rounded-2xl p-5 hover:border-amber-500/60 hover:shadow-lg transition-all hover:-translate-y-1">
+          <div class="w-10 h-10 bg-amber-500/10 rounded-xl flex items-center justify-center mb-3"><i class="fa fa-clock-rotate-left text-amber-500"></i></div>
+          <h3 class="font-bold text-themeText text-sm group-hover:text-amber-500 transition-colors">Analogue Slave Clocks</h3>
+          <p class="text-xs text-themeMuted mt-1 leading-relaxed">Impulse synchronized, smooth sweep, 8–14 inch dial, custom face options</p>
+          <div class="mt-3 text-[10px] font-bold text-amber-500 uppercase tracking-wider">View Product →</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- OEM Solutions -->
+    <div>
+      <div class="flex items-center gap-3 mb-8">
+        <div class="w-10 h-10 bg-purple-500/10 rounded-xl flex items-center justify-center"><i class="fa fa-microchip text-purple-500"></i></div>
+        <div><h2 class="text-2xl font-extrabold text-themeText">OEM Solutions for Precision Control</h2><p class="text-xs text-themeMuted">Custom-designed controllers and sensor boards for OEM equipment manufacturers</p></div>
+      </div>
+      <div class="grid md:grid-cols-2 gap-4">
+        <a href="oem-controllers.html" class="product-card oem group bg-themeBgSec border border-themeBorder rounded-2xl p-5 hover:border-purple-500/60 hover:shadow-lg transition-all hover:-translate-y-1">
+          <div class="w-10 h-10 bg-purple-500/10 rounded-xl flex items-center justify-center mb-3"><i class="fa fa-microchip text-purple-500"></i></div>
+          <h3 class="font-bold text-themeText text-sm group-hover:text-purple-500 transition-colors">OEM Customized Controllers</h3>
+          <p class="text-xs text-themeMuted mt-1 leading-relaxed">Custom PCB design, firmware development, regulatory certification support. For autoclaves, incubators, stability chambers, and pharmaceutical process equipment.</p>
+          <div class="mt-3 text-[10px] font-bold text-purple-500 uppercase tracking-wider">View Product →</div>
+        </a>
+        <a href="sensor-development-boards.html" class="product-card oem group bg-themeBgSec border border-themeBorder rounded-2xl p-5 hover:border-green-500/60 hover:shadow-lg transition-all hover:-translate-y-1">
+          <div class="w-10 h-10 bg-green-500/10 rounded-xl flex items-center justify-center mb-3"><i class="fa fa-circuit-board text-green-500"></i></div>
+          <h3 class="font-bold text-themeText text-sm group-hover:text-green-500 transition-colors">Sensor Development Boards</h3>
+          <p class="text-xs text-themeMuted mt-1 leading-relaxed">Arduino/Raspberry Pi compatible evaluation boards for T, RH, Pressure, CO₂, and particulate sensors via I2C, SPI, UART, or 4-20mA.</p>
+          <div class="mt-3 text-[10px] font-bold text-green-500 uppercase tracking-wider">View Product →</div>
+        </a>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- CTA -->
+  <section class="py-20 px-6 bg-gradient-to-br from-emerald-500 to-teal-600">
+    <div class="max-w-4xl mx-auto text-center text-white">
+      <h2 class="text-4xl font-extrabold mb-4">Can't find what you need?</h2>
+      <p class="text-emerald-100 text-lg mb-8">Our engineering team designs custom solutions for unique monitoring and control challenges. Tell us your requirements.</p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="../contact.html" class="px-8 py-4 bg-white text-emerald-600 font-bold rounded-full hover:bg-emerald-50 transition-all text-sm uppercase tracking-wider">Contact Our Engineers</a>
+        <a href="../about.html" class="px-8 py-4 border-2 border-white text-white font-bold rounded-full hover:bg-white/10 transition-all text-sm uppercase tracking-wider">About Enviro Technologies</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-themeBgSec border-t border-themeBorder py-8 px-6 text-center text-xs text-themeMuted">&copy; 2026 Enviro Technologies. All rights reserved. &nbsp;|&nbsp; <a href="../privacy.html" class="hover:text-emerald-500">Privacy Policy</a></footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="../js/main.js"></script>
+  <script>
+    function filterProducts(category) {
+      const cards = document.querySelectorAll('.product-card');
+      const btns = document.querySelectorAll('.filter-btn');
+      btns.forEach(b => b.classList.remove('active-filter', 'bg-emerald-500', 'text-white', 'border-emerald-500'));
+      event.target.classList.add('active-filter', 'bg-emerald-500', 'text-white', 'border-emerald-500');
+
+      cards.forEach(card => {
+        if (category === 'all' || card.classList.contains(category)) {
+          card.style.display = '';
+          card.style.opacity = '1';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
+</body>
+</html>

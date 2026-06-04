@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>enviroDPMS LCD ETH — Ethernet Clean Room Display | Enviro Technologies</title>
+  <meta name="description" content="enviroDPMS LCD ETH — Ethernet-connected clean room display with web browser access, SNMP traps, and Modbus TCP for IT infrastructure integration.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={darkMode:'class',theme:{extend:{colors:{themeBg:'var(--bg-color)',themeBgSec:'var(--bg-secondary)',themeCard:'var(--card-bg)',themeText:'var(--text-color)',themeMuted:'var(--text-muted)',themePrimary:'var(--primary-color)',themeSecondary:'var(--secondary-color)',themeAccent:'var(--accent-color)',themeBorder:'var(--border-color)',themeHover:'var(--hover-color)',themeNavbar:'var(--navbar-bg)',themeTextNav:'var(--nav-text)'}}}}</script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+  <link rel="stylesheet" href="../css/style.css"/>
+</head>
+<body>
+  <div class="page-loader"><div class="flex flex-col items-center"><div class="w-16 h-16 border-4 border-t-transparent border-emerald-500 rounded-full animate-spin"></div><span class="mt-4 text-white font-medium tracking-widest uppercase">Loading...</span></div></div>
+  <div class="transition-overlay"></div>
+  <nav class="sticky-nav z-50 transition-all duration-300"></nav>
+
+  <section class="relative min-h-[60vh] flex items-center pt-28 pb-16 px-6 overflow-hidden" style="background:linear-gradient(135deg,#ecfdf5,#f0f9ff,#f3faf6)">
+    <div class="absolute inset-0 opacity-5 pointer-events-none" style="background-image:radial-gradient(circle at 2px 2px,#00A651 1px,transparent 0);background-size:32px 32px;"></div>
+    <div class="relative max-w-7xl mx-auto w-full grid lg:grid-cols-2 gap-16 items-center">
+      <div>
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-emerald-500/20 bg-emerald-500/5 text-emerald-600 text-xs font-semibold uppercase tracking-wider mb-4"><i class="fa fa-ethernet"></i> Ethernet Series</div>
+        <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-4 text-themeText leading-tight">enviroDPMS <span class="text-emerald-500">LCD ETH</span></h1>
+        <p class="text-lg text-themeMuted mb-2 font-semibold">Ethernet-Connected LCD Clean Room Display</p>
+        <p class="text-sm text-themeMuted mb-8 leading-relaxed max-w-lg">The enviroDPMS LCD ETH integrates a built-in RJ-45 100Mbps Ethernet port. Supports Modbus TCP, SNMP v2c traps, and built-in HTTPS web server for browser-based live monitoring — ideal for facilities with existing LAN infrastructure and IT-managed BMS systems.</p>
+        <div class="flex flex-wrap gap-3 mb-8">
+          <span class="px-3 py-1 bg-emerald-500/10 text-emerald-600 rounded-full text-xs font-bold border border-emerald-500/20">Ethernet RJ-45</span>
+          <span class="px-3 py-1 bg-sky-500/10 text-sky-600 rounded-full text-xs font-bold border border-sky-500/20">Modbus TCP</span>
+          <span class="px-3 py-1 bg-teal-500/10 text-teal-600 rounded-full text-xs font-bold border border-teal-500/20">Web Browser</span>
+          <span class="px-3 py-1 bg-purple-500/10 text-purple-600 rounded-full text-xs font-bold border border-purple-500/20">SNMP v2c</span>
+        </div>
+        <div class="flex gap-4">
+          <a href="../contact.html" class="px-6 py-3 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold rounded-full shadow-lg text-sm uppercase tracking-wider transition-all">Request Quote</a>
+          <a href="../contact.html" class="px-6 py-3 border border-themeBorder text-themeText font-semibold rounded-full hover:bg-themeHover transition-all text-sm">Download Datasheet</a>
+        </div>
+      </div>
+      <div class="flex items-center justify-center">
+        <div class="bg-themeCard border border-themeBorder rounded-3xl p-10 shadow-2xl text-center w-72">
+          <div class="w-24 h-24 bg-gradient-to-br from-emerald-500 to-sky-400 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg"><i class="fa fa-ethernet text-white text-4xl"></i></div>
+          <div class="text-sm font-bold text-themeText">enviroDPMS LCD ETH</div>
+          <div class="text-xs text-themeMuted mt-1">Ethernet Display Unit</div>
+          <div class="mt-3 grid grid-cols-3 gap-1 text-[9px]">
+            <div class="bg-emerald-500/10 rounded px-1 py-1 text-emerald-600 font-semibold">TCP/IP</div>
+            <div class="bg-sky-500/10 rounded px-1 py-1 text-sky-600 font-semibold">MQTT</div>
+            <div class="bg-purple-500/10 rounded px-1 py-1 text-purple-600 font-semibold">SNMP</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-20 px-6 max-w-7xl mx-auto">
+    <div class="text-center mb-12"><span class="text-sm font-semibold uppercase tracking-wider text-emerald-500">Technical Details</span><h2 class="text-3xl md:text-4xl font-bold mt-2">Specifications</h2></div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="bg-themeBgSec border border-themeBorder rounded-2xl p-6"><div class="text-emerald-500 text-2xl mb-3"><i class="fa fa-ethernet"></i></div><h3 class="font-bold text-themeText mb-1">Ethernet Interface</h3><p class="text-sm text-themeMuted">RJ-45, 10/100 Mbps. Static or DHCP IP assignment. Auto MDI/MDI-X crossover detection</p></div>
+      <div class="bg-themeBgSec border border-themeBorder rounded-2xl p-6"><div class="text-sky-500 text-2xl mb-3"><i class="fa fa-globe"></i></div><h3 class="font-bold text-themeText mb-1">Web Interface</h3><p class="text-sm text-themeMuted">Built-in HTTPS web server. View all live parameters from any browser on LAN. Mobile-responsive dashboard</p></div>
+      <div class="bg-themeBgSec border border-themeBorder rounded-2xl p-6"><div class="text-teal-500 text-2xl mb-3"><i class="fa fa-network-wired"></i></div><h3 class="font-bold text-themeText mb-1">Protocols</h3><p class="text-sm text-themeMuted">Modbus TCP/IP, SNMP v2c (read + traps), MQTT, HTTP REST API, FTP/SFTP data push</p></div>
+      <div class="bg-themeBgSec border border-themeBorder rounded-2xl p-6"><div class="text-purple-500 text-2xl mb-3"><i class="fa fa-shield-halved"></i></div><h3 class="font-bold text-themeText mb-1">Security</h3><p class="text-sm text-themeMuted">HTTPS TLS 1.3, password-protected web UI, user role management (Admin/Viewer), audit trail logging</p></div>
+      <div class="bg-themeBgSec border border-themeBorder rounded-2xl p-6"><div class="text-orange-500 text-2xl mb-3"><i class="fa fa-database"></i></div><h3 class="font-bold text-themeText mb-1">Data Logging</h3><p class="text-sm text-themeMuted">SD card: up to 5,00,000 timestamped records. Automatic FTP/SFTP push to network server. CSV export</p></div>
+      <div class="bg-themeBgSec border border-themeBorder rounded-2xl p-6"><div class="text-red-500 text-2xl mb-3"><i class="fa fa-bell"></i></div><h3 class="font-bold text-themeText mb-1">Alarms</h3><p class="text-sm text-themeMuted">SNMP traps to NMS/BMS. Email alert via SMTP. SMS via gateway. Relay output. Local buzzer</p></div>
+    </div>
+  </section>
+
+  <section class="py-16 px-6 bg-themeBgSec border-y border-themeBorder">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-8 text-themeText">Technical Specifications</h2>
+      <div class="overflow-x-auto rounded-2xl border border-themeBorder">
+        <table class="w-full text-sm"><thead><tr class="bg-emerald-500/10 border-b border-themeBorder"><th class="text-left px-6 py-4 font-bold text-themeText">Parameter</th><th class="text-left px-6 py-4 font-bold text-themeText">Specification</th></tr></thead>
+        <tbody class="divide-y divide-themeBorder">
+          <tr class="hover:bg-themeHover"><td class="px-6 py-3 text-themeMuted font-medium">Interface</td><td class="px-6 py-3 text-themeText">RJ-45, 10/100 Mbps Ethernet</td></tr>
+          <tr class="hover:bg-themeHover"><td class="px-6 py-3 text-themeMuted font-medium">Protocols</td><td class="px-6 py-3 text-themeText">Modbus TCP, SNMP v2c, MQTT, HTTP REST, FTP/SFTP</td></tr>
+          <tr class="hover:bg-themeHover"><td class="px-6 py-3 text-themeMuted font-medium">Web Security</td><td class="px-6 py-3 text-themeText">HTTPS TLS 1.3, role-based access control</td></tr>
+          <tr class="hover:bg-themeHover"><td class="px-6 py-3 text-themeMuted font-medium">Display</td><td class="px-6 py-3 text-themeText">7" or 10" TFT LCD</td></tr>
+          <tr class="hover:bg-themeHover"><td class="px-6 py-3 text-themeMuted font-medium">Data Logging</td><td class="px-6 py-3 text-themeText">SD Card up to 5,00,000 records; FTP/SFTP push</td></tr>
+          <tr class="hover:bg-themeHover"><td class="px-6 py-3 text-themeMuted font-medium">Alarm Notifications</td><td class="px-6 py-3 text-themeText">SNMP trap, Email (SMTP), SMS, Relay, Buzzer</td></tr>
+          <tr class="hover:bg-themeHover"><td class="px-6 py-3 text-themeMuted font-medium">Protection</td><td class="px-6 py-3 text-themeText">IP54 front panel</td></tr>
+          <tr class="hover:bg-themeHover"><td class="px-6 py-3 text-themeMuted font-medium">Standards</td><td class="px-6 py-3 text-themeText">21 CFR Part 11, GMP, ISO 14644, IEC 61131</td></tr>
+        </tbody></table>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 px-6 bg-gradient-to-r from-emerald-600 to-teal-500">
+    <div class="max-w-3xl mx-auto text-center text-white">
+      <h2 class="text-3xl font-extrabold mb-4">Connect your clean room to your IT network seamlessly</h2>
+      <p class="text-emerald-100 mb-8">Integrates with BMS, SCADA, and ERP systems via standard IT protocols.</p>
+      <div class="flex justify-center gap-4">
+        <a href="../contact.html" class="px-8 py-3 bg-white text-emerald-600 font-bold rounded-full hover:bg-emerald-50 transition-all">Get a Quote</a>
+        <a href="index.html" class="px-8 py-3 border border-white text-white font-bold rounded-full hover:bg-white/10 transition-all">Browse All Products</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 px-6 max-w-7xl mx-auto">
+    <h2 class="text-2xl font-bold mb-8">Related Products</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <a href="envirodpms-lcd-wl.html" class="bg-themeBgSec border border-themeBorder rounded-2xl p-6 hover:border-sky-500/50 transition-all group"><div class="text-sky-500 text-xl mb-3"><i class="fa fa-wifi"></i></div><h3 class="font-bold text-themeText group-hover:text-sky-500 transition-colors">enviroDPMS LCD WL</h3><p class="text-xs text-themeMuted mt-1">Wireless Wi-Fi variant for cable-free installation</p></a>
+      <a href="envirodpms-lcd.html" class="bg-themeBgSec border border-themeBorder rounded-2xl p-6 hover:border-emerald-500/50 transition-all group"><div class="text-emerald-500 text-xl mb-3"><i class="fa fa-desktop"></i></div><h3 class="font-bold text-themeText group-hover:text-emerald-500 transition-colors">enviroDPMS LCD</h3><p class="text-xs text-themeMuted mt-1">Standard RS-485 wired model</p></a>
+      <a href="enviro-unisoft.html" class="bg-themeBgSec border border-themeBorder rounded-2xl p-6 hover:border-teal-500/50 transition-all group"><div class="text-teal-500 text-xl mb-3"><i class="fa fa-computer"></i></div><h3 class="font-bold text-themeText group-hover:text-teal-500 transition-colors">Enviro Unisoft</h3><p class="text-xs text-themeMuted mt-1">Central SCADA for all networked units</p></a>
+    </div>
+  </section>
+
+  <footer class="bg-themeBgSec border-t border-themeBorder py-8 px-6 text-center text-xs text-themeMuted">&copy; 2026 Enviro Technologies. All rights reserved. &nbsp;|&nbsp; <a href="../privacy.html" class="hover:text-emerald-500">Privacy Policy</a></footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,292 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+  /* Theme 1: Corporate Light Theme - Premium Environmental Palette */
+  --bg-color: #F3FAF6;
+  --bg-secondary: #E9F5EE;
+  --card-bg: #FFFFFF;
+  --text-color: #0A2216;
+  --text-muted: #426152;
+  --primary-color: #00A651;
+  --secondary-color: #009FE3;
+  --accent-color: #00D084;
+  --border-color: rgba(10, 34, 22, 0.08);
+  --hover-color: #DEF0E6;
+  --navbar-bg: rgba(243, 250, 246, 0.85);
+  --cursor-color: #00A651;
+  --glow-color: rgba(0, 166, 81, 0.15);
+  --nav-text: #0A2216;
+}
+
+[data-theme="premium-dark"] {
+  /* Theme 2: Premium Black & White Theme */
+  --bg-color: #000000;
+  --bg-secondary: #111111;
+  --card-bg: #1A1A1A;
+  --text-color: #FFFFFF;
+  --text-muted: #B0B0B0;
+  --primary-color: #FFFFFF;
+  --secondary-color: #FFFFFF;
+  --accent-color: #FFFFFF;
+  --border-color: rgba(255,255,255,0.08);
+  --hover-color: #222222;
+  --navbar-bg: rgba(0, 0, 0, 0.8);
+  --cursor-color: #FFFFFF;
+  --glow-color: rgba(255, 255, 255, 0.15);
+  --nav-text: #FFFFFF;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: auto; /* Managed by Lenis */
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  overflow-x: hidden;
+  transition: background-color 0.4s ease, color 0.4s ease, border-color 0.4s ease;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Outfit', sans-serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--primary-color);
+  border-radius: 4px;
+}
+
+/* Custom Cursor */
+.custom-cursor {
+  width: 8px;
+  height: 8px;
+  background-color: var(--cursor-color);
+  border-radius: 50%;
+  position: fixed;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 10000;
+  transition: width 0.3s ease, height 0.3s ease, background-color 0.3s ease;
+}
+.custom-cursor-follower {
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--cursor-color);
+  border-radius: 50%;
+  position: fixed;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 9999;
+  transition: transform 0.08s linear, width 0.3s ease, height 0.3s ease, border-color 0.3s ease;
+}
+body.hovering-link .custom-cursor {
+  width: 12px;
+  height: 12px;
+  background-color: var(--accent-color);
+}
+body.hovering-link .custom-cursor-follower {
+  width: 50px;
+  height: 50px;
+  border-color: var(--accent-color);
+  background-color: rgba(0, 208, 132, 0.05);
+}
+
+/* Glassmorphism */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-color);
+}
+
+/* Glow Effect */
+.glow-on-hover {
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+.glow-on-hover:hover {
+  box-shadow: 0 0 25px var(--glow-color);
+}
+
+/* Infinite Marquee */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+.marquee-content {
+  display: flex;
+  width: max-content;
+  animation: marquee 30s linear infinite;
+}
+.marquee-content:hover {
+  animation-play-state: paused;
+}
+
+/* Card Stacking */
+.stack-card {
+  position: sticky;
+  top: 120px;
+}
+
+/* Page Loader */
+.page-loader {
+  position: fixed;
+  inset: 0;
+  background: #000000;
+  z-index: 99999;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: opacity 0.6s ease, visibility 0.6s ease;
+}
+
+/* Page Transition Overlay */
+.transition-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--bg-color);
+  z-index: 9999;
+  transform: translateY(100%);
+  pointer-events: none;
+}
+
+/* Magnetic Button Wrapper */
+.magnetic-btn {
+  display: inline-block;
+  transition: transform 0.2s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* Custom Text Mask Reveal */
+.reveal-mask {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Gradient Borders */
+.gradient-border {
+  position: relative;
+  background: var(--card-bg);
+  border-radius: inherit;
+  z-index: 1;
+}
+.gradient-border::before {
+  content: "";
+  position: absolute;
+  top: -1px; left: -1px; right: -1px; bottom: -1px;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  border-radius: inherit;
+  z-index: -1;
+  opacity: 0.15;
+  transition: opacity 0.3s ease;
+}
+.gradient-border:hover::before {
+  opacity: 0.8;
+}
+
+/* Floating Navbar Base Styles */
+.sticky-nav {
+  /* Floating: 10px from top/left/right, rounded-[10px] */
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  width: auto;
+  border-radius: 10px;
+  z-index: 50;
+  padding: 0.85rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: background-color 0.35s ease,
+              box-shadow 0.35s ease,
+              border-color 0.35s ease,
+              backdrop-filter 0.35s ease;
+  background-color: transparent;
+  border: 1px solid transparent; /* reserve border slot so layout doesn't shift */
+}
+
+/* Scrolled state: blurred glass card with full border matching active theme */
+.sticky-nav.scrolled-nav {
+  background-color: var(--navbar-bg) !important;
+  backdrop-filter: blur(18px) saturate(200%);
+  -webkit-backdrop-filter: blur(18px) saturate(200%);
+  border: 1px solid var(--border-color); /* JS overrides border-color on the fly */
+}
+
+/* Hero Three.js Canvas Container */
+#hero-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Floating Animations for Hero Images */
+@keyframes float1 {
+  0% { transform: translateY(0px) rotate(2deg); }
+  50% { transform: translateY(-12px) rotate(4deg); }
+  100% { transform: translateY(0px) rotate(2deg); }
+}
+@keyframes float2 {
+  0% { transform: translateY(0px) rotate(-3deg); }
+  50% { transform: translateY(12px) rotate(-1deg); }
+  100% { transform: translateY(0px) rotate(-3deg); }
+}
+@keyframes float3 {
+  0% { transform: translate(-50%, -50%) translateY(0px); }
+  50% { transform: translate(-50%, -50%) translateY(-10px) scale(1.02); }
+  100% { transform: translate(-50%, -50%) translateY(0px); }
+}
+.animate-float-1 {
+  animation: float1 6s ease-in-out infinite;
+}
+.animate-float-2 {
+  animation: float2 5s ease-in-out infinite;
+}
+.animate-float-3 {
+  animation: float3 7s ease-in-out infinite;
+}
+
+/* ── GSAP Animation Safety Fallback ──────────────────────────────────────
+   Ensures cards/elements are always visible even if ScrollTrigger fails
+   to fire (e.g. CDN timeout, Lenis conflict, or reduced-motion preference). */
+.gsap-stagger-item,
+.gsap-fade-up,
+.gsap-scale-in {
+  /* Cards start visible; GSAP overrides with inline opacity/transform */
+  opacity: 1;
+  transform: none;
+  will-change: opacity, transform;
+}
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .gsap-stagger-item,
+  .gsap-fade-up,
+  .gsap-scale-in {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Careers | Enviro Technologies</title>
+  <meta name="description" content="Join our engineering team in Gotri, Vadodara. Apply for environmental auditor, chemical lab analyst, and site commissioning engineer roles.">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            themeBg: 'var(--bg-color)',
+            themeBgSec: 'var(--bg-secondary)',
+            themeCard: 'var(--card-bg)',
+            themeText: 'var(--text-color)',
+            themeMuted: 'var(--text-muted)',
+            themePrimary: 'var(--primary-color)',
+            themeSecondary: 'var(--secondary-color)',
+            themeAccent: 'var(--accent-color)',
+            themeBorder: 'var(--border-color)',
+            themeHover: 'var(--hover-color)',
+            themeNavbar: 'var(--navbar-bg)',
+            themeTextNav: 'var(--nav-text)',
+          }
+        }
+      }
+    }
+  </script>
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="theme-light">
+
+  <!-- Page Loader -->
+  <div class="page-loader">
+    <div class="flex flex-col items-center">
+      <div class="w-16 h-16 border-4 border-t-transparent border-emerald-500 rounded-full animate-spin"></div>
+      <span class="mt-4 text-white font-medium text-lg tracking-widest uppercase">Enviro Technologies</span>
+    </div>
+  </div>
+
+  <!-- Page Transition Overlay -->
+  <div class="transition-overlay"></div>
+
+  <!-- Global Custom Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-follower"></div>
+
+  <!-- STICKY NAVBAR -->
+  <nav class="sticky-nav z-50 transition-all duration-300 px-6 py-4">
+    <div class="flex items-center gap-2">
+      <span class="w-8 h-8 rounded-lg bg-gradient-to-r from-emerald-500 to-sky-500 flex items-center justify-center text-white font-bold text-lg">E</span>
+      <a href="index.html" class="font-bold text-xl tracking-tight text-themeTextNav">Enviro <span class="text-emerald-500">Technologies</span></a>
+    </div>
+    
+    <!-- Desktop Menu -->
+    <ul class="hidden lg:flex items-center gap-8 text-sm font-medium text-themeTextNav">
+      <li><a href="index.html" class="hover:text-emerald-500 transition-colors pb-1">Home</a></li>
+      <li><a href="about.html" class="hover:text-emerald-500 transition-colors pb-1">About Us</a></li>
+      <li><a href="services.html" class="hover:text-emerald-500 transition-colors pb-1">Services</a></li>
+      <li><a href="solutions.html" class="hover:text-emerald-500 transition-colors pb-1">Solutions</a></li>
+      <li><a href="industries.html" class="hover:text-emerald-500 transition-colors pb-1">Industries</a></li>
+      <li><a href="projects.html" class="hover:text-emerald-500 transition-colors pb-1">Projects</a></li>
+      <li><a href="certifications.html" class="hover:text-emerald-500 transition-colors pb-1">Certifications</a></li>
+      <li><a href="gallery.html" class="hover:text-emerald-500 transition-colors pb-1">Gallery</a></li>
+      <li><a href="blog.html" class="hover:text-emerald-500 transition-colors pb-1">Blog</a></li>
+      <li><a href="career.html" class="hover:text-emerald-500 transition-colors border-b-2 border-emerald-500 pb-1">Career</a></li>
+      <li><a href="contact.html" class="hover:text-emerald-500 transition-colors pb-1">Contact</a></li>
+    </ul>
+
+    <!-- Theme Switcher & Mobile Menu Trigger -->
+    <div class="flex items-center gap-4">
+      <button class="theme-toggle-btn p-2 rounded-full border border-themeBorder text-themeTextNav hover:bg-themeHover transition-colors" aria-label="Toggle Theme">
+        <span class="theme-toggle-icon"></span>
+      </button>
+      
+      <button id="mobile-menu-toggle" class="lg:hidden p-2 text-themeTextNav" aria-label="Open Mobile Menu">
+        <i class="fa fa-bars text-xl"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Slide Menu -->
+    <div id="mobile-menu" class="hidden fixed top-0 left-0 w-full h-screen bg-themeBg z-40 flex flex-col p-8 pt-24">
+      <ul class="flex flex-col gap-6 text-lg font-semibold text-themeTextNav">
+        <li><a href="index.html" class="hover:text-emerald-500 transition-colors">Home</a></li>
+        <li><a href="about.html" class="hover:text-emerald-500 transition-colors">About Us</a></li>
+        <li><a href="services.html" class="hover:text-emerald-500 transition-colors">Services</a></li>
+        <li><a href="solutions.html" class="hover:text-emerald-500 transition-colors">Solutions</a></li>
+        <li><a href="industries.html" class="hover:text-emerald-500 transition-colors">Industries</a></li>
+        <li><a href="projects.html" class="hover:text-emerald-500 transition-colors">Projects</a></li>
+        <li><a href="certifications.html" class="hover:text-emerald-500 transition-colors">Certifications</a></li>
+        <li><a href="gallery.html" class="hover:text-emerald-500 transition-colors">Gallery</a></li>
+        <li><a href="blog.html" class="hover:text-emerald-500 transition-colors">Blog</a></li>
+        <li><a href="career.html" class="hover:text-emerald-500 transition-colors">Career</a></li>
+        <li><a href="contact.html" class="hover:text-emerald-500 transition-colors">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <section class="pt-32 pb-20 bg-gradient-to-b from-themeBgSec to-themeBg border-b border-themeBorder text-center">
+    <div class="max-w-4xl mx-auto px-6">
+      <h1 class="text-4xl md:text-6xl font-bold tracking-tight text-themeText mb-6">Build a Sustainable Career</h1>
+      <p class="text-lg text-themeMuted leading-relaxed">
+        Work on challenging GPCB environmental audits, state-of-the-art NABL chemical testing, and premium wastewater treatment designs.
+      </p>
+    </div>
+  </section>
+
+  <!-- CORE VALUES / WORK BENEFITS -->
+  <section class="py-24 px-6 max-w-7xl mx-auto">
+    <div class="grid lg:grid-cols-3 gap-12 gsap-stagger">
+      
+      <!-- Value 1 -->
+      <div class="p-8 rounded-2xl border border-themeBorder bg-themeBgSec shadow-sm gsap-stagger-item">
+        <div class="w-12 h-12 rounded-xl bg-emerald-500/10 flex items-center justify-center text-emerald-500 text-2xl mb-6">
+          <i class="fa fa-arrow-trend-up"></i>
+        </div>
+        <h3 class="text-xl font-bold mb-3 text-themeText">Professional Growth</h3>
+        <p class="text-xs text-themeMuted leading-relaxed">
+          Gain exposure to GPCB regulatory frameworks and NABL ISO/IEC 17025 standard procedures under the guidance of industry veterans.
+        </p>
+      </div>
+
+      <!-- Value 2 -->
+      <div class="p-8 rounded-2xl border border-themeBorder bg-themeBgSec shadow-sm gsap-stagger-item">
+        <div class="w-12 h-12 rounded-xl bg-sky-500/10 flex items-center justify-center text-sky-500 text-2xl mb-6">
+          <i class="fa fa-handshake-angle"></i>
+        </div>
+        <h3 class="text-xl font-bold mb-3 text-themeText">Collaborative Environment</h3>
+        <p class="text-xs text-themeMuted leading-relaxed">
+          Collaborate with environmental engineering leads, certified chemists, and client operators to design real pollution remediation grids.
+        </p>
+      </div>
+
+      <!-- Value 3 -->
+      <div class="p-8 rounded-2xl border border-themeBorder bg-themeBgSec shadow-sm gsap-stagger-item">
+        <div class="w-12 h-12 rounded-xl bg-teal-500/10 flex items-center justify-center text-teal-500 text-2xl mb-6">
+          <i class="fa fa-leaf"></i>
+        </div>
+        <h3 class="text-xl font-bold mb-3 text-themeText">Ecological Impact</h3>
+        <p class="text-xs text-themeMuted leading-relaxed">
+          Every project we manage stabilizes water streams and controls stack emissions, making Vadodara and Gujarat a safer place.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- OPEN VACANCIES SECTION -->
+  <section class="py-24 bg-themeBgSec border-y border-themeBorder">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="max-w-2xl mx-auto text-center mb-16 gsap-fade-up">
+        <span class="text-sm font-semibold uppercase tracking-wider text-emerald-500">Join Our Team</span>
+        <h2 class="text-3xl md:text-5xl font-bold mt-2 text-themeText">Current Openings</h2>
+      </div>
+
+      <!-- Job Accordion List -->
+      <div class="max-w-4xl mx-auto flex flex-col gap-6">
+        
+        <!-- Job 1 -->
+        <div class="border border-themeBorder rounded-2xl bg-themeBg p-6 md:p-8 gsap-fade-up">
+          <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-4">
+            <div>
+              <h3 class="text-xl font-bold text-themeText">Senior Environmental Auditor</h3>
+              <span class="text-xs text-themeMuted">Gotri, Vadodara &bull; Full-time</span>
+            </div>
+            <button class="px-4 py-2 bg-emerald-500 text-white rounded-lg text-xs font-semibold hover:bg-emerald-600 transition-colors" onclick="applyToJob('Senior Environmental Auditor')">Apply Now</button>
+          </div>
+          <p class="text-xs text-themeMuted leading-relaxed mb-4">
+            We are looking for a certified environmental auditor to coordinate GPCB Schedule II audit reports, perform stack adequacy calculations, and present results to environmental committees.
+          </p>
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-xs pt-4 border-t border-themeBorder">
+            <div>
+              <span class="text-themeMuted block">Requirements:</span>
+              <strong class="text-themeText">B.E./M.Tech Env. Eng.</strong>
+            </div>
+            <div>
+              <span class="text-themeMuted block">Experience:</span>
+              <strong class="text-themeText">3-5 Years</strong>
+            </div>
+            <div>
+              <span class="text-themeMuted block">Core Skill:</span>
+              <strong class="text-themeText">GPCB Norms &amp; ETP Audit</strong>
+            </div>
+            <div>
+              <span class="text-themeMuted block">Salary:</span>
+              <strong class="text-themeText">Competitive</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Job 2 -->
+        <div class="border border-themeBorder rounded-2xl bg-themeBg p-6 md:p-8 gsap-fade-up">
+          <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-4">
+            <div>
+              <h3 class="text-xl font-bold text-themeText">Chemical Analyst (NABL Laboratory)</h3>
+              <span class="text-xs text-themeMuted">Gotri, Vadodara &bull; Full-time</span>
+            </div>
+            <button class="px-4 py-2 bg-emerald-500 text-white rounded-lg text-xs font-semibold hover:bg-emerald-600 transition-colors" onclick="applyToJob('Chemical Analyst')">Apply Now</button>
+          </div>
+          <p class="text-xs text-themeMuted leading-relaxed mb-4">
+            Perform precision testing of industrial effluents, ambient air bags, and soil properties inside our NABL ISO/IEC 17025 testing facility.
+          </p>
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-xs pt-4 border-t border-themeBorder">
+            <div>
+              <span class="text-themeMuted block">Requirements:</span>
+              <strong class="text-themeText">M.Sc. Organic Chemistry</strong>
+            </div>
+            <div>
+              <span class="text-themeMuted block">Experience:</span>
+              <strong class="text-themeText">1-3 Years</strong>
+            </div>
+            <div>
+              <span class="text-themeMuted block">Core Skill:</span>
+              <strong class="text-themeText">COD/BOD &amp; AAS Testing</strong>
+            </div>
+            <div>
+              <span class="text-themeMuted block">Salary:</span>
+              <strong class="text-themeText">Based on standards</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Job 3 -->
+        <div class="border border-themeBorder rounded-2xl bg-themeBg p-6 md:p-8 gsap-fade-up">
+          <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-4">
+            <div>
+              <h3 class="text-xl font-bold text-themeText">Site Construction &amp; Commissioning Engineer</h3>
+              <span class="text-xs text-themeMuted">Field Work &bull; Full-time</span>
+            </div>
+            <button class="px-4 py-2 bg-emerald-500 text-white rounded-lg text-xs font-semibold hover:bg-emerald-600 transition-colors" onclick="applyToJob('Site Commissioning Engineer')">Apply Now</button>
+          </div>
+          <p class="text-xs text-themeMuted leading-relaxed mb-4">
+            Supervise construction layout, piping skids, filtration vessels, and pump setup for ETP, STP, and ZLD systems onsite.
+          </p>
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-xs pt-4 border-t border-themeBorder">
+            <div>
+              <span class="text-themeMuted block">Requirements:</span>
+              <strong class="text-themeText">B.E. Civil / Chemical / Mech</strong>
+            </div>
+            <div>
+              <span class="text-themeMuted block">Experience:</span>
+              <strong class="text-themeText">2+ Years</strong>
+            </div>
+            <div>
+              <span class="text-themeMuted block">Core Skill:</span>
+              <strong class="text-themeText">ETP Setup &amp; Piping Diagrams</strong>
+            </div>
+            <div>
+              <span class="text-themeMuted block">Salary:</span>
+              <strong class="text-themeText">Negotiable</strong>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- APPLICATION FORM PORTAL -->
+  <section id="application-portal" class="py-24 px-6 max-w-4xl mx-auto">
+    <div class="p-8 md:p-12 rounded-3xl border border-themeBorder bg-themeBgSec shadow-md gsap-fade-up">
+      <h3 class="text-2xl md:text-3xl font-bold text-themeText mb-2 text-center">Submit Your Application</h3>
+      <p class="text-xs text-themeMuted text-center mb-8">Fill out the official registration form to submit your CV and credentials directly to our recruitment team.</p>
+      
+      <form class="flex flex-col gap-6" action="thank-you.html" method="GET">
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="flex flex-col gap-2">
+            <label for="app-name" class="text-xs font-bold text-themeText uppercase">Full Name *</label>
+            <input type="text" id="app-name" name="name" class="px-4 py-3 rounded-lg border border-themeBorder bg-themeBg text-themeText text-xs outline-none focus:border-emerald-500" placeholder="Your name" required />
+          </div>
+          <div class="flex flex-col gap-2">
+            <label for="app-email" class="text-xs font-bold text-themeText uppercase">Email Address *</label>
+            <input type="email" id="app-email" name="email" class="px-4 py-3 rounded-lg border border-themeBorder bg-themeBg text-themeText text-xs outline-none focus:border-emerald-500" placeholder="your@email.com" required />
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="flex flex-col gap-2">
+            <label for="app-phone" class="text-xs font-bold text-themeText uppercase">Phone Number *</label>
+            <input type="tel" id="app-phone" name="phone" class="px-4 py-3 rounded-lg border border-themeBorder bg-themeBg text-themeText text-xs outline-none focus:border-emerald-500" placeholder="Mobile number" required />
+          </div>
+          <div class="flex flex-col gap-2">
+            <label for="app-role" class="text-xs font-bold text-themeText uppercase">Target Position *</label>
+            <select id="app-role" name="role" class="px-4 py-3 rounded-lg border border-themeBorder bg-themeBg text-themeText text-xs outline-none focus:border-emerald-500 cursor-pointer" required>
+              <option value="">Select a vacancy</option>
+              <option value="Senior Environmental Auditor">Senior Environmental Auditor</option>
+              <option value="Chemical Analyst">Chemical Analyst (NABL Laboratory)</option>
+              <option value="Site Commissioning Engineer">Site Construction &amp; Commissioning Engineer</option>
+              <option value="General Application">General / Other Positions</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <label for="app-resume" class="text-xs font-bold text-themeText uppercase">Resume / CV (PDF format) *</label>
+          <input type="file" id="app-resume" name="resume" class="px-4 py-3 rounded-lg border border-themeBorder bg-themeBg text-themeText text-xs outline-none focus:border-emerald-500 cursor-pointer" accept=".pdf" required />
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <label for="app-message" class="text-xs font-bold text-themeText uppercase">Cover Letter / Note</label>
+          <textarea id="app-message" name="message" rows="5" class="px-4 py-3 rounded-lg border border-themeBorder bg-themeBg text-themeText text-xs outline-none focus:border-emerald-500" placeholder="Tell us briefly about your experience..."></textarea>
+        </div>
+
+        <button type="submit" class="w-full py-4 bg-emerald-500 text-white rounded-lg font-semibold text-sm hover:bg-emerald-600 transition-colors uppercase tracking-wider mt-4">Submit Application</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- GLOBAL FOOTER -->
+  <footer class="bg-themeBgSec border-t border-themeBorder py-16 px-6">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+      <div>
+        <div class="flex items-center gap-2 mb-6">
+          <span class="w-8 h-8 rounded-lg bg-gradient-to-r from-emerald-500 to-sky-500 flex items-center justify-center text-white font-bold text-lg">E</span>
+          <span class="font-bold text-xl tracking-tight text-themeText">Enviro <span class="text-emerald-500">Technologies</span></span>
+        </div>
+        <p class="text-xs text-themeMuted leading-relaxed mb-6">
+          Achieving sustainable development with effective environment &amp; safety management. GPCB Schedule II Auditor &amp; NABL Accredited Lab.
+        </p>
+        <div class="flex gap-4 text-themeMuted">
+          <a href="#" aria-label="Facebook" class="hover:text-emerald-500"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter" class="hover:text-emerald-500"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn" class="hover:text-emerald-500"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-sm uppercase tracking-wider mb-6 text-themeText">Quick Links</h4>
+        <ul class="flex flex-col gap-3 text-xs text-themeMuted">
+          <li><a href="about.html" class="hover:text-emerald-500 transition-colors">About Us</a></li>
+          <li><a href="services.html" class="hover:text-emerald-500 transition-colors">Services</a></li>
+          <li><a href="solutions.html" class="hover:text-emerald-500 transition-colors">Solutions</a></li>
+          <li><a href="industries.html" class="hover:text-emerald-500 transition-colors">Industries</a></li>
+          <li><a href="projects.html" class="hover:text-emerald-500 transition-colors">Projects</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-sm uppercase tracking-wider mb-6 text-themeText">Resources</h4>
+        <ul class="flex flex-col gap-3 text-xs text-themeMuted">
+          <li><a href="certifications.html" class="hover:text-emerald-500 transition-colors">Certifications</a></li>
+          <li><a href="gallery.html" class="hover:text-emerald-500 transition-colors">Gallery</a></li>
+          <li><a href="blog.html" class="hover:text-emerald-500 transition-colors">Blog</a></li>
+          <li><a href="career.html" class="hover:text-emerald-500 transition-colors">Careers</a></li>
+          <li><a href="privacy.html" class="hover:text-emerald-500 transition-colors">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-sm uppercase tracking-wider mb-6 text-themeText">Newsletter</h4>
+        <p class="text-xs text-themeMuted mb-4">Subscribe for the latest GPCB norms, NABL guidelines, and water treatment updates.</p>
+        <form class="flex flex-col gap-2">
+          <input type="email" placeholder="Your email address" class="px-4 py-3 text-xs rounded-lg border border-themeBorder bg-themeBg text-themeText outline-none focus:border-emerald-500" required />
+          <button type="submit" class="px-4 py-3 bg-emerald-500 text-white rounded-lg text-xs font-semibold hover:bg-emerald-600">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto border-t border-themeBorder pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-themeMuted">
+      <p>&copy; 2026 Enviro Technologies. All rights reserved.</p>
+      <div class="flex gap-6">
+        <a href="privacy.html" class="hover:text-emerald-500">Privacy Policy</a>
+        <a href="terms.html" class="hover:text-emerald-500">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Career Logic -->
+  <script>
+    function applyToJob(roleName) {
+      const select = document.getElementById('app-role');
+      if (select) {
+        select.value = roleName;
+      }
+      
+      const portal = document.getElementById('application-portal');
+      if (portal && typeof lenis !== 'undefined') {
+        lenis.scrollTo(portal, { offset: -100, duration: 1.5 });
+      } else if (portal) {
+        portal.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+  </script>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  
+  <script src="js/main.js"></script>
+</body>
+</html>

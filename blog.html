@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog &amp; Environmental Insights | Enviro Technologies</title>
+  <meta name="description" content="Stay informed with expert articles on GPCB Schedule II auditing criteria, NABL ISO 17025 testing norms, ETP chemistry, and Zero Liquid Discharge configurations.">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            themeBg: 'var(--bg-color)',
+            themeBgSec: 'var(--bg-secondary)',
+            themeCard: 'var(--card-bg)',
+            themeText: 'var(--text-color)',
+            themeMuted: 'var(--text-muted)',
+            themePrimary: 'var(--primary-color)',
+            themeSecondary: 'var(--secondary-color)',
+            themeAccent: 'var(--accent-color)',
+            themeBorder: 'var(--border-color)',
+            themeHover: 'var(--hover-color)',
+            themeNavbar: 'var(--navbar-bg)',
+            themeTextNav: 'var(--nav-text)',
+          }
+        }
+      }
+    }
+  </script>
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="theme-light">
+
+  <!-- Page Loader -->
+  <div class="page-loader">
+    <div class="flex flex-col items-center">
+      <div class="w-16 h-16 border-4 border-t-transparent border-emerald-500 rounded-full animate-spin"></div>
+      <span class="mt-4 text-white font-medium text-lg tracking-widest uppercase">Enviro Technologies</span>
+    </div>
+  </div>
+
+  <!-- Page Transition Overlay -->
+  <div class="transition-overlay"></div>
+
+  <!-- Global Custom Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-follower"></div>
+
+  <!-- STICKY NAVBAR -->
+  <nav class="sticky-nav z-50 transition-all duration-300 px-6 py-4">
+    <div class="flex items-center gap-2">
+      <span class="w-8 h-8 rounded-lg bg-gradient-to-r from-emerald-500 to-sky-500 flex items-center justify-center text-white font-bold text-lg">E</span>
+      <a href="index.html" class="font-bold text-xl tracking-tight text-themeTextNav">Enviro <span class="text-emerald-500">Technologies</span></a>
+    </div>
+    
+    <!-- Desktop Menu -->
+    <ul class="hidden lg:flex items-center gap-8 text-sm font-medium text-themeTextNav">
+      <li><a href="index.html" class="hover:text-emerald-500 transition-colors pb-1">Home</a></li>
+      <li><a href="about.html" class="hover:text-emerald-500 transition-colors pb-1">About Us</a></li>
+      <li><a href="services.html" class="hover:text-emerald-500 transition-colors pb-1">Services</a></li>
+      <li><a href="solutions.html" class="hover:text-emerald-500 transition-colors pb-1">Solutions</a></li>
+      <li><a href="industries.html" class="hover:text-emerald-500 transition-colors pb-1">Industries</a></li>
+      <li><a href="projects.html" class="hover:text-emerald-500 transition-colors pb-1">Projects</a></li>
+      <li><a href="certifications.html" class="hover:text-emerald-500 transition-colors pb-1">Certifications</a></li>
+      <li><a href="gallery.html" class="hover:text-emerald-500 transition-colors pb-1">Gallery</a></li>
+      <li><a href="blog.html" class="hover:text-emerald-500 transition-colors border-b-2 border-emerald-500 pb-1">Blog</a></li>
+      <li><a href="career.html" class="hover:text-emerald-500 transition-colors pb-1">Career</a></li>
+      <li><a href="contact.html" class="hover:text-emerald-500 transition-colors pb-1">Contact</a></li>
+    </ul>
+
+    <!-- Theme Switcher & Mobile Menu Trigger -->
+    <div class="flex items-center gap-4">
+      <button class="theme-toggle-btn p-2 rounded-full border border-themeBorder text-themeTextNav hover:bg-themeHover transition-colors" aria-label="Toggle Theme">
+        <span class="theme-toggle-icon"></span>
+      </button>
+      
+      <button id="mobile-menu-toggle" class="lg:hidden p-2 text-themeTextNav" aria-label="Open Mobile Menu">
+        <i class="fa fa-bars text-xl"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Slide Menu -->
+    <div id="mobile-menu" class="hidden fixed top-0 left-0 w-full h-screen bg-themeBg z-40 flex flex-col p-8 pt-24">
+      <ul class="flex flex-col gap-6 text-lg font-semibold text-themeTextNav">
+        <li><a href="index.html" class="hover:text-emerald-500 transition-colors">Home</a></li>
+        <li><a href="about.html" class="hover:text-emerald-500 transition-colors">About Us</a></li>
+        <li><a href="services.html" class="hover:text-emerald-500 transition-colors">Services</a></li>
+        <li><a href="solutions.html" class="hover:text-emerald-500 transition-colors">Solutions</a></li>
+        <li><a href="industries.html" class="hover:text-emerald-500 transition-colors">Industries</a></li>
+        <li><a href="projects.html" class="hover:text-emerald-500 transition-colors">Projects</a></li>
+        <li><a href="certifications.html" class="hover:text-emerald-500 transition-colors">Certifications</a></li>
+        <li><a href="gallery.html" class="hover:text-emerald-500 transition-colors">Gallery</a></li>
+        <li><a href="blog.html" class="hover:text-emerald-500 transition-colors">Blog</a></li>
+        <li><a href="career.html" class="hover:text-emerald-500 transition-colors">Career</a></li>
+        <li><a href="contact.html" class="hover:text-emerald-500 transition-colors">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <section class="pt-32 pb-20 bg-gradient-to-b from-themeBgSec to-themeBg border-b border-themeBorder text-center">
+    <div class="max-w-4xl mx-auto px-6">
+      <h1 class="text-4xl md:text-6xl font-bold tracking-tight text-themeText mb-6">Expert Insights</h1>
+      <p class="text-lg text-themeMuted leading-relaxed">
+        Technical analysis, regulatory guidelines, and chemistry benchmarks written by our senior environmental engineers and compliance leads.
+      </p>
+    </div>
+  </section>
+
+  <!-- FEATURED POST -->
+  <section class="py-20 px-6 max-w-7xl mx-auto">
+    <div class="bg-themeBgSec border border-themeBorder rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-all gsap-fade-up">
+      <div class="grid lg:grid-cols-2">
+        <div class="relative min-h-[300px] lg:min-h-full">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1200&q=80&fit=crop" alt="Compliance meeting discussing auditing criteria" class="absolute inset-0 w-full h-full object-cover" />
+        </div>
+        <div class="p-8 md:p-12 lg:p-16 flex flex-col justify-center">
+          <div class="flex items-center gap-4 text-xs font-semibold text-emerald-500 mb-4">
+            <span class="bg-emerald-500/10 px-3 py-1 rounded-full">Regulatory Compliance</span>
+            <span class="text-themeMuted">June 2026</span>
+          </div>
+          <h2 class="text-2xl md:text-4xl font-bold text-themeText mb-4 leading-tight">
+            Understanding GPCB Schedule-II Auditing Criteria: A Comprehensive Guide
+          </h2>
+          <p class="text-themeMuted mb-6 leading-relaxed text-sm md:text-base">
+            Compliance under the GPCB Environmental Audit scheme is vital for chemical and manufacturing clusters. In this article, Dr. Khyati Chanana covers audit checklists, adequacy certificates, wastewater calculations, and regulatory submission pathways.
+          </p>
+          <div class="flex items-center justify-between border-t border-themeBorder pt-6 mt-4">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-emerald-500/10 flex items-center justify-center text-emerald-500 text-sm font-bold">KC</div>
+              <div>
+                <span class="text-xs font-bold text-themeText block">Dr. Khyati Chanana</span>
+                <span class="text-[10px] text-themeMuted">Co-Founder &amp; Senior Lead</span>
+              </div>
+            </div>
+            <a href="#" class="text-xs font-bold text-emerald-500 hover:text-emerald-600 flex items-center gap-1">Read Article <i class="fa fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUB-POSTS GRID -->
+  <section class="py-12 px-6 max-w-7xl mx-auto border-t border-themeBorder">
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 gsap-stagger">
+      
+      <!-- Post 1 -->
+      <div class="bg-themeBgSec border border-themeBorder rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col gsap-stagger-item">
+        <div class="relative h-48">
+          <img src="https://images.unsplash.com/photo-1581093588401-fbb62a02f120?w=800&q=80&fit=crop" alt="ETP chemical optimization process" class="absolute inset-0 w-full h-full object-cover" />
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-3 text-[10px] font-semibold text-emerald-500 mb-3">
+              <span class="bg-emerald-500/10 px-2 py-0.5 rounded-full">Process Engineering</span>
+              <span class="text-themeMuted">May 2026</span>
+            </div>
+            <h3 class="text-lg font-bold text-themeText mb-3 leading-snug">Optimizing Wastewater Chemistry in ETP and STP Operations</h3>
+            <p class="text-xs text-themeMuted leading-relaxed mb-4">
+              Explore critical insights into balancing chemical oxygen demand (COD) levels, pH parameters, and microbial cultures within bio-reactors for optimal biological treatment performance.
+            </p>
+          </div>
+          <div class="border-t border-themeBorder pt-4 mt-4 flex items-center justify-between">
+            <span class="text-[10px] font-bold text-themeText">By Rajesh Chanana</span>
+            <a href="#" class="text-xs font-bold text-emerald-500 hover:text-emerald-600 flex items-center gap-1">Read <i class="fa fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Post 2 -->
+      <div class="bg-themeBgSec border border-themeBorder rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col gsap-stagger-item">
+        <div class="relative h-48">
+          <img src="https://images.unsplash.com/photo-1532187863486-abf9d39d66e8?w=800&q=80&fit=crop" alt="Laboratory technician running chemical tests" class="absolute inset-0 w-full h-full object-cover" />
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-3 text-[10px] font-semibold text-sky-500 mb-3">
+              <span class="bg-sky-500/10 px-2 py-0.5 rounded-full">Lab &amp; Monitoring</span>
+              <span class="text-themeMuted">May 2026</span>
+            </div>
+            <h3 class="text-lg font-bold text-themeText mb-3 leading-snug">NABL ISO/IEC 17025 Standards: What They Mean for Lab Credibility</h3>
+            <p class="text-xs text-themeMuted leading-relaxed mb-4">
+              Analyze the critical importance of calibration, standard reference materials, and procedural guidelines required to produce legally validated analytical test metrics for state regulators.
+            </p>
+          </div>
+          <div class="border-t border-themeBorder pt-4 mt-4 flex items-center justify-between">
+            <span class="text-[10px] font-bold text-themeText">By Lab Quality Head</span>
+            <a href="#" class="text-xs font-bold text-emerald-500 hover:text-emerald-600 flex items-center gap-1">Read <i class="fa fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Post 3 -->
+      <div class="bg-themeBgSec border border-themeBorder rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col gsap-stagger-item">
+        <div class="relative h-48">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80&fit=crop" alt="High capacity RO filtration system" class="absolute inset-0 w-full h-full object-cover" />
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-3 text-[10px] font-semibold text-teal-500 mb-3">
+              <span class="bg-teal-500/10 px-2 py-0.5 rounded-full">Industrial Solutions</span>
+              <span class="text-themeMuted">April 2026</span>
+            </div>
+            <h3 class="text-lg font-bold text-themeText mb-3 leading-snug">Zero Liquid Discharge (ZLD) Systems: Challenges and Feasibility</h3>
+            <p class="text-xs text-themeMuted leading-relaxed mb-4">
+              An technical review of multi-effect evaporators (MEE), reverse osmosis membrane skids, and mechanical vapor recompression systems to design cost-effective zero liquid discharge loops.
+            </p>
+          </div>
+          <div class="border-t border-themeBorder pt-4 mt-4 flex items-center justify-between">
+            <span class="text-[10px] font-bold text-themeText">By Senior Design Engineer</span>
+            <a href="#" class="text-xs font-bold text-emerald-500 hover:text-emerald-600 flex items-center gap-1">Read <i class="fa fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Pagination -->
+    <div class="flex items-center justify-center gap-3 mt-16 gsap-fade-up">
+      <button class="w-10 h-10 rounded-lg border border-themeBorder flex items-center justify-center text-themeText hover:border-emerald-500 transition-colors"><i class="fa fa-chevron-left"></i></button>
+      <button class="w-10 h-10 rounded-lg bg-emerald-500 text-white flex items-center justify-center font-bold text-xs">1</button>
+      <button class="w-10 h-10 rounded-lg border border-themeBorder flex items-center justify-center text-themeText hover:border-emerald-500 transition-colors font-bold text-xs">2</button>
+      <button class="w-10 h-10 rounded-lg border border-themeBorder flex items-center justify-center text-themeText hover:border-emerald-500 transition-colors"><i class="fa fa-chevron-right"></i></button>
+    </div>
+
+  </section>
+
+  <!-- GLOBAL FOOTER -->
+  <footer class="bg-themeBgSec border-t border-themeBorder py-16 px-6">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+      <div>
+        <div class="flex items-center gap-2 mb-6">
+          <span class="w-8 h-8 rounded-lg bg-gradient-to-r from-emerald-500 to-sky-500 flex items-center justify-center text-white font-bold text-lg">E</span>
+          <span class="font-bold text-xl tracking-tight text-themeText">Enviro <span class="text-emerald-500">Technologies</span></span>
+        </div>
+        <p class="text-xs text-themeMuted leading-relaxed mb-6">
+          Achieving sustainable development with effective environment &amp; safety management. GPCB Schedule II Auditor &amp; NABL Accredited Lab.
+        </p>
+        <div class="flex gap-4 text-themeMuted">
+          <a href="#" aria-label="Facebook" class="hover:text-emerald-500"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter" class="hover:text-emerald-500"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn" class="hover:text-emerald-500"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-sm uppercase tracking-wider mb-6 text-themeText">Quick Links</h4>
+        <ul class="flex flex-col gap-3 text-xs text-themeMuted">
+          <li><a href="about.html" class="hover:text-emerald-500 transition-colors">About Us</a></li>
+          <li><a href="services.html" class="hover:text-emerald-500 transition-colors">Services</a></li>
+          <li><a href="solutions.html" class="hover:text-emerald-500 transition-colors">Solutions</a></li>
+          <li><a href="industries.html" class="hover:text-emerald-500 transition-colors">Industries</a></li>
+          <li><a href="projects.html" class="hover:text-emerald-500 transition-colors">Projects</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-sm uppercase tracking-wider mb-6 text-themeText">Resources</h4>
+        <ul class="flex flex-col gap-3 text-xs text-themeMuted">
+          <li><a href="certifications.html" class="hover:text-emerald-500 transition-colors">Certifications</a></li>
+          <li><a href="gallery.html" class="hover:text-emerald-500 transition-colors">Gallery</a></li>
+          <li><a href="blog.html" class="hover:text-emerald-500 transition-colors">Blog</a></li>
+          <li><a href="career.html" class="hover:text-emerald-500 transition-colors">Careers</a></li>
+          <li><a href="privacy.html" class="hover:text-emerald-500 transition-colors">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-sm uppercase tracking-wider mb-6 text-themeText">Newsletter</h4>
+        <p class="text-xs text-themeMuted mb-4">Subscribe for the latest GPCB norms, NABL guidelines, and water treatment updates.</p>
+        <form class="flex flex-col gap-2">
+          <input type="email" placeholder="Your email address" class="px-4 py-3 text-xs rounded-lg border border-themeBorder bg-themeBg text-themeText outline-none focus:border-emerald-500" required />
+          <button type="submit" class="px-4 py-3 bg-emerald-500 text-white rounded-lg text-xs font-semibold hover:bg-emerald-600">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto border-t border-themeBorder pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-themeMuted">
+      <p>&copy; 2026 Enviro Technologies. All rights reserved.</p>
+      <div class="flex gap-6">
+        <a href="privacy.html" class="hover:text-emerald-500">Privacy Policy</a>
+        <a href="terms.html" class="hover:text-emerald-500">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enviro Technologies – Sustainable Environmental Engineering & Consulting</title>
+  <meta name="description" content="Enviro Technologies is a leading environmental engineering and consulting firm based in Vadodara, Gujarat. Schedule II Environmental Auditor by GPCB, NABL Accredited.">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            themeBg: 'var(--bg-color)',
+            themeBgSec: 'var(--bg-secondary)',
+            themeCard: 'var(--card-bg)',
+            themeText: 'var(--text-color)',
+            themeMuted: 'var(--text-muted)',
+            themePrimary: 'var(--primary-color)',
+            themeSecondary: 'var(--secondary-color)',
+            themeAccent: 'var(--accent-color)',
+            themeBorder: 'var(--border-color)',
+            themeHover: 'var(--hover-color)',
+            themeNavbar: 'var(--navbar-bg)',
+            themeTextNav: 'var(--nav-text)',
+          }
+        }
+      }
+    }
+  </script>
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+  
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+<body class="theme-light">
+
+  <!-- Page Loader -->
+  <div class="page-loader">
+    <div class="flex flex-col items-center">
+      <div class="w-16 h-16 border-4 border-t-transparent border-emerald-500 rounded-full animate-spin"></div>
+      <span class="mt-4 text-white font-medium text-lg tracking-widest uppercase">Enviro Technologies</span>
+    </div>
+  </div>
+
+  <!-- Page Transition Overlay -->
+  <div class="transition-overlay"></div>
+
+  <!-- Global Custom Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-follower"></div>
+
+  <!-- STICKY NAVBAR -->
+  <nav class="sticky-nav z-50 transition-all duration-300 px-6 py-4">
+    <div class="flex items-center gap-2">
+      <span class="w-8 h-8 rounded-lg bg-gradient-to-r from-emerald-500 to-sky-500 flex items-center justify-center text-white font-bold text-lg">E</span>
+      <a href="index.html" class="font-bold text-xl tracking-tight text-themeTextNav">Enviro <span class="text-emerald-500">Technologies</span></a>
+    </div>
+    
+    <!-- Desktop Menu -->
+    <ul class="hidden lg:flex items-center gap-8 text-sm font-medium text-themeTextNav">
+      <li><a href="index.html" class="hover:text-emerald-500 transition-colors border-b-2 border-emerald-500 pb-1">Home</a></li>
+      <li><a href="about.html" class="hover:text-emerald-500 transition-colors pb-1">About Us</a></li>
+      <li><a href="services.html" class="hover:text-emerald-500 transition-colors pb-1">Services</a></li>
+      <li><a href="solutions.html" class="hover:text-emerald-500 transition-colors pb-1">Solutions</a></li>
+      <li><a href="industries.html" class="hover:text-emerald-500 transition-colors pb-1">Industries</a></li>
+      <li><a href="projects.html" class="hover:text-emerald-500 transition-colors pb-1">Projects</a></li>
+      <li><a href="certifications.html" class="hover:text-emerald-500 transition-colors pb-1">Certifications</a></li>
+      <li><a href="gallery.html" class="hover:text-emerald-500 transition-colors pb-1">Gallery</a></li>
+      <li><a href="blog.html" class="hover:text-emerald-500 transition-colors pb-1">Blog</a></li>
+      <li><a href="career.html" class="hover:text-emerald-500 transition-colors pb-1">Career</a></li>
+      <li><a href="contact.html" class="hover:text-emerald-500 transition-colors pb-1">Contact</a></li>
+    </ul>
+
+    <!-- Theme Switcher & Mobile Menu Trigger -->
+    <div class="flex items-center gap-4">
+      <button class="theme-toggle-btn p-2 rounded-full border border-themeBorder text-themeTextNav hover:bg-themeHover transition-colors" aria-label="Toggle Theme">
+        <span class="theme-toggle-icon"></span>
+      </button>
+      
+      <button id="mobile-menu-toggle" class="lg:hidden p-2 text-themeTextNav" aria-label="Open Mobile Menu">
+        <i class="fa fa-bars text-xl"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Slide Menu -->
+    <div id="mobile-menu" class="hidden fixed top-0 left-0 w-full h-screen bg-themeBg z-40 flex flex-col p-8 pt-24">
+      <ul class="flex flex-col gap-6 text-lg font-semibold text-themeTextNav">
+        <li><a href="index.html" class="hover:text-emerald-500 transition-colors">Home</a></li>
+        <li><a href="about.html" class="hover:text-emerald-500 transition-colors">About Us</a></li>
+        <li><a href="services.html" class="hover:text-emerald-500 transition-colors">Services</a></li>
+        <li><a href="solutions.html" class="hover:text-emerald-500 transition-colors">Solutions</a></li>
+        <li><a href="industries.html" class="hover:text-emerald-500 transition-colors">Industries</a></li>
+        <li><a href="projects.html" class="hover:text-emerald-500 transition-colors">Projects</a></li>
+        <li><a href="certifications.html" class="hover:text-emerald-500 transition-colors">Certifications</a></li>
+        <li><a href="gallery.html" class="hover:text-emerald-500 transition-colors">Gallery</a></li>
+        <li><a href="blog.html" class="hover:text-emerald-500 transition-colors">Blog</a></li>
+        <li><a href="career.html" class="hover:text-emerald-500 transition-colors">Career</a></li>
+        <li><a href="contact.html" class="hover:text-emerald-500 transition-colors">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="relative min-h-screen flex items-center justify-center px-6 overflow-hidden">
+    <!-- Three.js Canvas Backdrop -->
+    <div id="hero-canvas"></div>
+       <div class="relative z-10 max-w-7xl mx-auto w-full grid lg:grid-cols-12 gap-12 items-center pt-24 pb-12">
+      
+      <!-- Left Column: Content & Statistics -->
+      <div class="lg:col-span-7 flex flex-col text-left items-start">
+        <div class="mb-4 inline-flex items-center gap-2 px-3 py-1 rounded-full border border-emerald-500/20 bg-emerald-500/5 text-emerald-500 text-xs font-semibold uppercase tracking-wider gsap-fade-up">
+          <i class="fa fa-leaf"></i> Sustainable Safety &amp; Engineering
+        </div>
+        <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-6 gsap-fade-up leading-tight text-themeText">
+          ENVIRO <span class="bg-clip-text text-transparent bg-gradient-to-r from-emerald-500 via-teal-500 to-sky-500">TECHNOLOGIES</span>
+        </h1>
+        <p class="text-sm md:text-base text-themeMuted mb-8 gsap-fade-up leading-relaxed max-w-xl">
+          Achieving sustainable development with effective environment &amp; safety management. Providing GPCB recognized Schedule II auditing, NABL accredited chemical testing, and premium turnkey ETP/STP design services since 2002.
+        </p>
+        
+        <div class="flex flex-wrap gap-4 mb-12 gsap-fade-up">
+          <a href="services.html" class="magnetic-btn px-6 py-3.5 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold rounded-full shadow-lg hover:shadow-emerald-500/20 transition-all text-xs uppercase tracking-wider">
+            Explore Services
+          </a>
+          <a href="contact.html" class="magnetic-btn px-6 py-3.5 border border-themeBorder text-themeText font-semibold rounded-full hover:bg-themeHover transition-all text-xs uppercase tracking-wider">
+            Get in Touch
+          </a>
+        </div>
+
+        <!-- Hero Statistics -->
+        <div class="grid grid-cols-2 gap-6 md:gap-10 border-t border-themeBorder pt-8 w-full gsap-fade-up max-w-lg">
+          <div>
+            <div class="text-2xl md:text-3xl font-extrabold text-themeText">25+ Years</div>
+            <p class="text-[10px] text-themeMuted uppercase tracking-wider mt-1">Industry Experience</p>
+          </div>
+          <div>
+            <div class="text-2xl md:text-3xl font-extrabold text-themeText">100+ Sites</div>
+            <p class="text-[10px] text-themeMuted uppercase tracking-wider mt-1">Industrial Revamps</p>
+          </div>
+          <div>
+            <div class="text-2xl md:text-3xl font-extrabold text-themeText">GPCB Class II</div>
+            <p class="text-[10px] text-themeMuted uppercase tracking-wider mt-1">Accredited Auditor</p>
+          </div>
+          <div>
+            <div class="text-2xl md:text-3xl font-extrabold text-themeText">NABL ISO 17025</div>
+            <p class="text-[10px] text-themeMuted uppercase tracking-wider mt-1">Certified Testing Lab</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Floating Environmental Graphics Collage -->
+      <div class="lg:col-span-5 h-[420px] relative w-full flex items-center justify-center gsap-scale-in">
+        
+        <!-- Image Card 3 (Back) -->
+        <div class="absolute top-1/2 left-1/2 w-60 aspect-[4/3] rounded-3xl overflow-hidden border border-themeBorder shadow-2xl z-10 animate-float-3">
+          <img src="images/hero-monitoring.png" alt="Field Air Monitoring" class="w-full h-full object-cover">
+          <div class="absolute bottom-3 left-3 bg-black/60 backdrop-blur-md px-3 py-1 rounded-full text-[9px] text-white font-bold tracking-wider uppercase">
+            Field Monitoring
+          </div>
+        </div>
+
+        <!-- Image Card 1 (Top Left) -->
+        <div class="absolute top-4 left-4 w-52 aspect-[4/3] rounded-3xl overflow-hidden border border-themeBorder shadow-xl z-20 animate-float-1">
+        <img src="images/hero-lab.png" alt="NABL Testing Laboratory" class="w-full h-full object-cover">
+          <div class="absolute bottom-3 left-3 bg-[#007bc4]/90 backdrop-blur-md px-3 py-1 rounded-full text-[9px] text-white font-bold tracking-wider uppercase">
+            NABL Laboratory
+          </div>
+        </div>
+
+        <!-- Image Card 2 (Bottom Right) -->
+        <div class="absolute bottom-4 right-4 w-48 aspect-[4/3] rounded-3xl overflow-hidden border border-themeBorder shadow-xl z-30 animate-float-2">
+          <img src="images/hero-etp.png" alt="Wastewater Filtration Plant" class="w-full h-full object-cover">
+          <div class="absolute bottom-3 left-3 bg-[#00A651]/90 backdrop-blur-md px-3 py-1 rounded-full text-[9px] text-white font-bold tracking-wider uppercase">
+            ETP &amp; STP Systems
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT TEASER SECTION -->
+  <section class="py-24 px-6 max-w-7xl mx-auto">
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
+      <div class="gsap-fade-up">
+        <span class="text-sm font-semibold uppercase tracking-wider text-emerald-500">Who We Are</span>
+        <h2 class="text-3xl md:text-5xl font-bold mt-2 mb-6">Expert Environmental Consulting &amp; Engineering</h2>
+        <p class="text-themeMuted mb-6 leading-relaxed">
+          Enviro Technologies is a premier environmental consulting firm based in Vadodara. Founded by <strong>Rajesh Chanana</strong> (25 years experience) and <strong>Dr. Khyati Chanana</strong> (10+ years experience in the environmental domain), the firm provides customized solutions for all pollution monitoring, auditing, and compliance requirements.
+        </p>
+        <p class="text-themeMuted mb-8 leading-relaxed">
+          Our team consists of highly experienced environmental, chemical, and civil engineers, and certified safety hygienists who deliver complex projects while ensuring corporate compliance and green standards.
+        </p>
+        <a href="about.html" class="inline-flex items-center gap-2 text-emerald-500 font-semibold hover:gap-3 transition-all">
+          Read Founders' Message <i class="fa fa-long-arrow-right"></i>
+        </a>
+      </div>
+      <div class="relative gsap-scale-in">
+        <div class="absolute inset-0 bg-gradient-to-r from-emerald-500 to-sky-500 rounded-2xl transform rotate-3 scale-95 opacity-10"></div>
+        <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=800&q=80&fit=crop" alt="Environmental engineering plant" class="rounded-2xl shadow-xl relative z-10 w-full object-cover aspect-[4/3]" />
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES STACKING CARDS SECTION -->
+  <section class="py-24 bg-themeBgSec border-y border-themeBorder">
+    <div class="max-w-7xl mx-auto px-6 mb-16">
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="text-sm font-semibold uppercase tracking-wider text-emerald-500">Core Expertise</span>
+        <h2 class="text-3xl md:text-5xl font-bold mt-2 mb-4">Our Core Services</h2>
+        <p class="text-themeMuted">State-of-the-art laboratory testing, regulatory clearances, and wastewater engineering solutions designed for premium safety compliance.</p>
+      </div>
+    </div>
+
+    <!-- Stacking Cards Container -->
+    <div class="stack-cards-container max-w-4xl mx-auto px-6 flex flex-col gap-12">
+      
+      <!-- Card 1 -->
+      <div class="stack-card bg-themeBg p-8 md:p-12 rounded-2xl border border-themeBorder shadow-lg flex flex-col md:flex-row gap-8 items-center">
+        <div class="flex-1">
+          <div class="w-12 h-12 rounded-xl bg-emerald-500/10 flex items-center justify-center text-emerald-500 text-xl font-bold mb-6">01</div>
+          <h3 class="text-2xl font-bold mb-4">Environmental Audits &amp; EIA</h3>
+          <p class="text-themeMuted mb-6 leading-relaxed">
+            As a GPCB recognized Schedule II auditor, we conduct rigorous environmental impact assessments (EIA), air quality modeling, and flora &amp; fauna audits to ensure full compliance.
+          </p>
+          <a href="services.html" class="text-emerald-500 font-semibold inline-flex items-center gap-2 hover:gap-3 transition-all">Details <i class="fa fa-arrow-right"></i></a>
+        </div>
+        <div class="w-full md:w-72 aspect-[4/3] rounded-xl overflow-hidden bg-themeHover">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&q=80&fit=crop" alt="EIA studies" class="w-full h-full object-cover">
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="stack-card bg-themeBg p-8 md:p-12 rounded-2xl border border-themeBorder shadow-lg flex flex-col md:flex-row gap-8 items-center">
+        <div class="flex-1">
+          <div class="w-12 h-12 rounded-xl bg-sky-500/10 flex items-center justify-center text-sky-500 text-xl font-bold mb-6">02</div>
+          <h3 class="text-2xl font-bold mb-4">NABL Laboratory &amp; Monitoring</h3>
+          <p class="text-themeMuted mb-6 leading-relaxed">
+            Full-fledged laboratory facilities providing accurate sampling and testing for wastewater, drinking water, hazardous soil contaminants, stack monitoring, and environmental noise audits.
+          </p>
+          <a href="services.html" class="text-sky-500 font-semibold inline-flex items-center gap-2 hover:gap-3 transition-all">Details <i class="fa fa-arrow-right"></i></a>
+        </div>
+        <div class="w-full md:w-72 aspect-[4/3] rounded-xl overflow-hidden bg-themeHover">
+          <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?w=600&q=80&fit=crop" alt="Laboratory testing" class="w-full h-full object-cover">
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="stack-card bg-themeBg p-8 md:p-12 rounded-2xl border border-themeBorder shadow-lg flex flex-col md:flex-row gap-8 items-center">
+        <div class="flex-1">
+          <div class="w-12 h-12 rounded-xl bg-teal-500/10 flex items-center justify-center text-teal-500 text-xl font-bold mb-6">03</div>
+          <h3 class="text-2xl font-bold mb-4">Wastewater &amp; Safety Engineering</h3>
+          <p class="text-themeMuted mb-6 leading-relaxed">
+            Turn-key design, construction, supply, and maintenance of Effluent Treatment Plants (ETP) &amp; Sewage Treatment Plants (STP) using modern MBR, MBBR, and electrolytic filter technologies.
+          </p>
+          <a href="services.html" class="text-teal-500 font-semibold inline-flex items-center gap-2 hover:gap-3 transition-all">Details <i class="fa fa-arrow-right"></i></a>
+        </div>
+        <div class="w-full md:w-72 aspect-[4/3] rounded-xl overflow-hidden bg-themeHover">
+          <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600&q=80&fit=crop" alt="ETP design" class="w-full h-full object-cover">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SOLUTIONS HORIZONTAL SCROLL SECTION -->
+  <section class="gsap-horizontal-scroll bg-themeBg overflow-hidden py-24 border-b border-themeBorder">
+    <div class="max-w-7xl mx-auto px-6 mb-12">
+      <span class="text-sm font-semibold uppercase tracking-wider text-emerald-500">Products &amp; Equipment</span>
+      <h2 class="text-3xl md:text-5xl font-bold mt-2">Industrial Solutions</h2>
+    </div>
+    
+    <div class="gsap-horizontal-container flex gap-8 px-6 md:px-24">
+      
+      <!-- Card 1 -->
+      <div class="horizontal-card w-80 md:w-96 flex-shrink-0 bg-themeBgSec border border-themeBorder rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+        <div class="h-44 w-full overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=600&q=80&fit=crop" alt="Multi-Effect Evaporators" class="w-full h-full object-cover">
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <h3 class="text-xl font-bold mb-3 text-themeText">Multi-Effect Evaporators (MEE)</h3>
+            <p class="text-xs text-themeMuted leading-relaxed mb-6">
+              Advanced thermal separation technology designed for high-salinity industrial wastewater concentration and zero liquid discharge (ZLD).
+            </p>
+          </div>
+          <a href="solutions.html" class="text-xs font-semibold text-emerald-500 uppercase tracking-widest hover:underline block mt-auto">Explore MEE &rarr;</a>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="horizontal-card w-80 md:w-96 flex-shrink-0 bg-themeBgSec border border-themeBorder rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+        <div class="h-44 w-full overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80&fit=crop" alt="Reverse Osmosis Systems" class="w-full h-full object-cover">
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <h3 class="text-xl font-bold mb-3 text-themeText">Reverse Osmosis (RO) Systems</h3>
+            <p class="text-xs text-themeMuted leading-relaxed mb-6">
+              High-performance membrane filtration units tailored for water reclamation, desalination, and organic chemical separation processes.
+            </p>
+          </div>
+          <a href="solutions.html" class="text-xs font-semibold text-emerald-500 uppercase tracking-widest hover:underline block mt-auto">Explore RO &rarr;</a>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="horizontal-card w-80 md:w-96 flex-shrink-0 bg-themeBgSec border border-themeBorder rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+        <div class="h-44 w-full overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600&q=80&fit=crop" alt="Filters and Vessels" class="w-full h-full object-cover">
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <h3 class="text-xl font-bold mb-3 text-themeText">Filters &amp; Vessels</h3>
+            <p class="text-xs text-themeMuted leading-relaxed mb-6">
+              Premium Pressure Sand Filters (PSF) and Activated Carbon Filters (ACF) engineered to eliminate suspended solids, odors, and chlorine.
+            </p>
+          </div>
+          <a href="solutions.html" class="text-xs font-semibold text-emerald-500 uppercase tracking-widest hover:underline block mt-auto">Explore Filters &rarr;</a>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="horizontal-card w-80 md:w-96 flex-shrink-0 bg-themeBgSec border border-themeBorder rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+        <div class="h-44 w-full overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?w=600&q=80&fit=crop" alt="Bio-Cultures and Biotech" class="w-full h-full object-cover">
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <h3 class="text-xl font-bold mb-3 text-themeText">Bio-Cultures &amp; Enzymes</h3>
+            <p class="text-xs text-themeMuted leading-relaxed mb-6">
+              Specially formulated bacterial strains and enzymes for ETP/STP bioremediation, composting, and nitrification / denitrification.
+            </p>
+          </div>
+          <a href="solutions.html" class="text-xs font-semibold text-emerald-500 uppercase tracking-widest hover:underline block mt-auto">Explore Biotech &rarr;</a>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="horizontal-card w-80 md:w-96 flex-shrink-0 bg-themeBgSec border border-themeBorder rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+        <div class="h-44 w-full overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=600&q=80&fit=crop" alt="Compliance Training" class="w-full h-full object-cover">
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <h3 class="text-xl font-bold mb-3 text-themeText">Compliance Training</h3>
+            <p class="text-xs text-themeMuted leading-relaxed mb-6">
+              Interactive capacity-building workshops on sample analysis procedures, environmental regulations, and consent compliance.
+            </p>
+          </div>
+          <a href="solutions.html" class="text-xs font-semibold text-emerald-500 uppercase tracking-widest hover:underline block mt-auto">Explore Training &rarr;</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- INDUSTRIES SERVED -->
+  <section class="py-24 px-6 max-w-7xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-16">
+      <span class="text-sm font-semibold uppercase tracking-wider text-emerald-500">Global Applications</span>
+      <h2 class="text-3xl md:text-5xl font-bold mt-2">Industries We Serve</h2>
+    </div>
+    
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-6 gsap-stagger">
+      
+      <div class="gsap-stagger-item bg-themeBgSec border border-themeBorder rounded-2xl p-8 hover:border-emerald-500/50 hover:shadow-md transition-all">
+        <div class="text-3xl mb-4 text-emerald-500"><i class="fa fa-industry"></i></div>
+        <h3 class="font-bold text-lg mb-2">Manufacturing</h3>
+        <p class="text-xs text-themeMuted">Heavy metal, automotive, and glass industries requiring comprehensive audits and air modeling.</p>
+      </div>
+
+      <div class="gsap-stagger-item bg-themeBgSec border border-themeBorder rounded-2xl p-8 hover:border-sky-500/50 hover:shadow-md transition-all">
+        <div class="text-3xl mb-4 text-sky-500"><i class="fa fa-flask"></i></div>
+        <h3 class="font-bold text-lg mb-2">Chemical</h3>
+        <p class="text-xs text-themeMuted">Strict hazardous waste control, Consent to Operate (CTO), and Rule 9 regulatory approvals.</p>
+      </div>
+
+      <div class="gsap-stagger-item bg-themeBgSec border border-themeBorder rounded-2xl p-8 hover:border-teal-500/50 hover:shadow-md transition-all">
+        <div class="text-3xl mb-4 text-teal-500"><i class="fa fa-scissors"></i></div>
+        <h3 class="font-bold text-lg mb-2">Textile</h3>
+        <p class="text-xs text-themeMuted">Optimized ETP/STP design to process intensive dyes, organic loads, and water recirculation.</p>
+      </div>
+
+      <div class="gsap-stagger-item bg-themeBgSec border border-themeBorder rounded-2xl p-8 hover:border-red-500/50 hover:shadow-md transition-all">
+        <div class="text-3xl mb-4 text-red-500"><i class="fa fa-prescription-bottle"></i></div>
+        <h3 class="font-bold text-lg mb-2">Pharma</h3>
+        <p class="text-xs text-themeMuted">GMP/GDP compliance testing and zero liquid discharge (ZLD) purification infrastructure.</p>
+      </div>
+
+      <div class="gsap-stagger-item bg-themeBgSec border border-themeBorder rounded-2xl p-8 hover:border-purple-500/50 hover:shadow-md transition-all">
+        <div class="text-3xl mb-4 text-purple-500"><i class="fa fa-road"></i></div>
+        <h3 class="font-bold text-lg mb-2">Infrastructure</h3>
+        <p class="text-xs text-themeMuted">Consulting for rain water harvesting projects, hotels, resorts, and city pipelines.</p>
+      </div>
+
+      <div class="gsap-stagger-item bg-themeBgSec border border-themeBorder rounded-2xl p-8 hover:border-orange-500/50 hover:shadow-md transition-all">
+        <div class="text-3xl mb-4 text-orange-500"><i class="fa fa-cogs"></i></div>
+        <h3 class="font-bold text-lg mb-2">Engineering</h3>
+        <p class="text-xs text-themeMuted">Custom MOC selection, metallurgic analysis, and specialized environmental management planning.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- INFINITE MARQUEE CERTIFICATIONS -->
+  <section class="py-12 bg-themeBgSec border-y border-themeBorder overflow-hidden">
+    <div class="marquee-content flex gap-12 items-center text-sm font-semibold uppercase tracking-widest text-themeMuted">
+      <span>GPCB Schedule II Auditor</span>
+      <span class="text-emerald-500">&bull;</span>
+      <span>NABL Accredited Laboratory</span>
+      <span class="text-emerald-500">&bull;</span>
+      <span>ISO 9001:2015 Certified</span>
+      <span class="text-emerald-500">&bull;</span>
+      <span>Environmental Auditing Excellence</span>
+      <span class="text-emerald-500">&bull;</span>
+      <span>Sustainable Safety Management</span>
+      <span class="text-emerald-500">&bull;</span>
+      <!-- Repeat for infinite marquee effect -->
+      <span>GPCB Schedule II Auditor</span>
+      <span class="text-emerald-500">&bull;</span>
+      <span>NABL Accredited Laboratory</span>
+      <span class="text-emerald-500">&bull;</span>
+      <span>ISO 9001:2015 Certified</span>
+      <span class="text-emerald-500">&bull;</span>
+      <span>Environmental Auditing Excellence</span>
+      <span class="text-emerald-500">&bull;</span>
+      <span>Sustainable Safety Management</span>
+      <span class="text-emerald-500">&bull;</span>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS (SWIPER JS) -->
+  <section class="py-24 bg-themeBgSec px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="text-sm font-semibold uppercase tracking-wider text-emerald-500">Client Reviews</span>
+        <h2 class="text-3xl md:text-5xl font-bold mt-2">What Our Clients Say</h2>
+      </div>
+
+      <!-- Swiper Container -->
+      <div class="swiper-container testimonials-swiper max-w-4xl mx-auto overflow-hidden">
+        <div class="swiper-wrapper">
+          
+          <div class="swiper-slide p-8 md:p-12 rounded-2xl border border-themeBorder bg-themeBg/50 backdrop-blur-md shadow-sm">
+            <div class="flex gap-1 text-amber-500 mb-6">
+              <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+            </div>
+            <p class="text-lg text-themeText italic mb-8 leading-relaxed">
+              "Enviro Technologies designed and revamp ETP plant for our Caustic Soda complex. Their technical expertise as Schedule II GPCB auditors is stellar and their post-implementation support was outstanding."
+            </p>
+            <div>
+              <h4 class="font-bold text-themeText">Gujarat Alkalies &amp; Chemicals Ltd.</h4>
+              <p class="text-xs text-themeMuted">Caustic Soda Complex, Vadodara</p>
+            </div>
+          </div>
+
+          <div class="swiper-slide p-8 md:p-12 rounded-2xl border border-themeBorder bg-themeBg/50 backdrop-blur-md shadow-sm">
+            <div class="flex gap-1 text-amber-500 mb-6">
+              <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+            </div>
+            <p class="text-lg text-themeText italic mb-8 leading-relaxed">
+              "Their NABL accredited laboratory delivers testing results rapidly, helping us submit mandatory compliance reports and Form V statements without delay. Highly professional team."
+            </p>
+            <div>
+              <h4 class="font-bold text-themeText">Exemed Pharmaceuticals</h4>
+              <p class="text-xs text-themeMuted">API Plant, Vapi</p>
+            </div>
+          </div>
+
+          <div class="swiper-slide p-8 md:p-12 rounded-2xl border border-themeBorder bg-themeBg/50 backdrop-blur-md shadow-sm">
+            <div class="flex gap-1 text-amber-500 mb-6">
+              <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+            </div>
+            <p class="text-lg text-themeText italic mb-8 leading-relaxed">
+              "Enviro Technologies handled our CGWA permission, rainwater harvesting setup, and soil treatability study with top-tier compliance. Rajesh Chanana's 25 years of experience shines through."
+            </p>
+            <div>
+              <h4 class="font-bold text-themeText">SRF Limited</h4>
+              <p class="text-xs text-themeMuted">Chemical Complex, Dahej</p>
+            </div>
+          </div>
+
+        </div>
+        <!-- Pagination & Navigation -->
+        <div class="swiper-pagination mt-8 flex justify-center"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT TEASER SECTION -->
+  <section class="py-24 px-6 max-w-7xl mx-auto">
+    <div class="relative overflow-hidden rounded-3xl border border-themeBorder bg-themeBgSec shadow-xl gsap-fade-up">
+      <div class="absolute inset-0 z-0">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1600&q=80&fit=crop" alt="Sustainable environmental engineering background" class="w-full h-full object-cover opacity-15 dark:opacity-20" />
+      </div>
+      <div class="relative z-10 p-8 md:p-16 flex flex-col lg:flex-row gap-12 items-center justify-between">
+      <div class="max-w-2xl">
+        <span class="text-xs font-bold uppercase tracking-widest text-emerald-500">Contact Us</span>
+        <h2 class="text-3xl md:text-5xl font-extrabold mt-2 mb-6">Ready to Ensure Complete Environmental Safety?</h2>
+        <p class="text-themeMuted leading-relaxed">
+          Reach out today to discuss custom ETP/STP design, stack monitoring, water audits, GPCB Schedule II audits, or general legal compliance.
+        </p>
+      </div>
+      <div class="flex flex-col sm:flex-row gap-4 w-full lg:w-auto">
+        <a href="contact.html" class="magnetic-btn px-8 py-4 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold rounded-full text-center">
+          Request Quote
+        </a>
+        <a href="tel:+919824069128" class="magnetic-btn px-8 py-4 border border-themeBorder text-themeText font-semibold rounded-full hover:bg-themeHover text-center">
+          Call Now
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GLOBAL FOOTER -->
+  <footer class="bg-themeBgSec border-t border-themeBorder py-16 px-6">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+      <div>
+        <div class="flex items-center gap-2 mb-6">
+          <span class="w-8 h-8 rounded-lg bg-gradient-to-r from-emerald-500 to-sky-500 flex items-center justify-center text-white font-bold text-lg">E</span>
+          <span class="font-bold text-xl tracking-tight text-themeText">Enviro <span class="text-emerald-500">Technologies</span></span>
+        </div>
+        <p class="text-xs text-themeMuted leading-relaxed mb-6">
+          Achieving sustainable development with effective environment &amp; safety management. GPCB Schedule II Auditor &amp; NABL Accredited Lab.
+        </p>
+        <div class="flex gap-4 text-themeMuted">
+          <a href="#" aria-label="Facebook" class="hover:text-emerald-500"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter" class="hover:text-emerald-500"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn" class="hover:text-emerald-500"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-sm uppercase tracking-wider mb-6 text-themeText">Quick Links</h4>
+        <ul class="flex flex-col gap-3 text-xs text-themeMuted">
+          <li><a href="about.html" class="hover:text-emerald-500 transition-colors">About Us</a></li>
+          <li><a href="services.html" class="hover:text-emerald-500 transition-colors">Services</a></li>
+          <li><a href="solutions.html" class="hover:text-emerald-500 transition-colors">Solutions</a></li>
+          <li><a href="industries.html" class="hover:text-emerald-500 transition-colors">Industries</a></li>
+          <li><a href="projects.html" class="hover:text-emerald-500 transition-colors">Projects</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-sm uppercase tracking-wider mb-6 text-themeText">Resources</h4>
+        <ul class="flex flex-col gap-3 text-xs text-themeMuted">
+          <li><a href="certifications.html" class="hover:text-emerald-500 transition-colors">Certifications</a></li>
+          <li><a href="gallery.html" class="hover:text-emerald-500 transition-colors">Gallery</a></li>
+          <li><a href="blog.html" class="hover:text-emerald-500 transition-colors">Blog</a></li>
+          <li><a href="career.html" class="hover:text-emerald-500 transition-colors">Careers</a></li>
+          <li><a href="privacy.html" class="hover:text-emerald-500 transition-colors">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-sm uppercase tracking-wider mb-6 text-themeText">Newsletter</h4>
+        <p class="text-xs text-themeMuted mb-4">Subscribe for the latest GPCB norms, NABL guidelines, and water treatment updates.</p>
+        <form class="flex flex-col gap-2">
+          <input type="email" placeholder="Your email address" class="px-4 py-3 text-xs rounded-lg border border-themeBorder bg-themeBg text-themeText outline-none focus:border-emerald-500" required />
+          <button type="submit" class="px-4 py-3 bg-emerald-500 text-white rounded-lg text-xs font-semibold hover:bg-emerald-600">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto border-t border-themeBorder pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-themeMuted">
+      <p>&copy; 2026 Enviro Technologies. All rights reserved.</p>
+      <div class="flex gap-6">
+        <a href="privacy.html" class="hover:text-emerald-500">Privacy Policy</a>
+        <a href="terms.html" class="hover:text-emerald-500">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  
+  <script src="js/main.js"></script>
+  <script>
+    // Initialize Testimonials Swiper
+    new Swiper('.testimonials-swiper', {
+      loop: true,
+      autoplay: {
+        delay: 5000,
+        disableOnInteraction: false,
+      },
+      pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+      },
+      grabCursor: true,
+      spaceBetween: 30,
+      breakpoints: {
+        768: {
+          slidesPerView: 1
+        }
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>enviroDPMS LCD — Clean Room Display & Monitoring System | Enviro Technologies</title>
+  <meta name="description" content="enviroDPMS LCD is a multi-parameter clean room display and monitoring system with large LCD screen. Monitors Temperature, Humidity, Differential Pressure, Particle Count & more.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            themeBg: 'var(--bg-color)', themeBgSec: 'var(--bg-secondary)', themeCard: 'var(--card-bg)',
+            themeText: 'var(--text-color)', themeMuted: 'var(--text-muted)', themePrimary: 'var(--primary-color)',
+            themeSecondary: 'var(--secondary-color)', themeAccent: 'var(--accent-color)',
+            themeBorder: 'var(--border-color)', themeHover: 'var(--hover-color)', themeNavbar: 'var(--navbar-bg)', themeTextNav: 'var(--nav-text)',
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+  <link rel="stylesheet" href="../css/style.css"/>
+</head>
+<body>
+  <div class="page-loader"><div class="flex flex-col items-center"><div class="w-16 h-16 border-4 border-t-transparent border-emerald-500 rounded-full animate-spin"></div><span class="mt-4 text-white font-medium text-lg tracking-widest uppercase">Loading...</span></div></div>
+  <div class="transition-overlay"></div>
+  <nav class="sticky-nav z-50 transition-all duration-300"></nav>
+
+  <!-- HERO -->
+  <section class="relative min-h-[60vh] flex items-center pt-28 pb-16 px-6 overflow-hidden bg-gradient-to-br from-[#E9F5EE] via-[#F3FAF6] to-[#E0F2FE]">
+    [data-theme="premium-dark"] & { background: linear-gradient(135deg,#0a1a0f,#000,#001020); }
+    <div class="absolute inset-0 opacity-5 pointer-events-none" style="background-image:radial-gradient(circle at 2px 2px,#00A651 1px,transparent 0);background-size:32px 32px;"></div>
+    <div class="relative max-w-7xl mx-auto w-full grid lg:grid-cols-2 gap-16 items-center">
+      <div>
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-emerald-500/20 bg-emerald-500/5 text-emerald-500 text-xs font-semibold uppercase tracking-wider mb-4">
+          <i class="fa fa-display"></i> Environmental Monitoring
+        </div>
+        <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-4 text-themeText leading-tight">
+          enviroDPMS <span class="text-emerald-500">LCD</span>
+        </h1>
+        <p class="text-lg text-themeMuted mb-2 font-semibold">Clean Room Display & Parameter Monitoring System</p>
+        <p class="text-sm text-themeMuted mb-8 leading-relaxed max-w-lg">
+          A wall-mounted multi-parameter LCD display unit designed for pharmaceutical clean rooms, hospitals, and controlled environments. Displays up to 8 parameters simultaneously with alarm management and data logging capability.
+        </p>
+        <div class="flex flex-wrap gap-3 mb-8">
+          <span class="px-3 py-1 bg-emerald-500/10 text-emerald-600 rounded-full text-xs font-bold border border-emerald-500/20">LCD Display</span>
+          <span class="px-3 py-1 bg-sky-500/10 text-sky-600 rounded-full text-xs font-bold border border-sky-500/20">8 Parameters</span>
+          <span class="px-3 py-1 bg-teal-500/10 text-teal-600 rounded-full text-xs font-bold border border-teal-500/20">RS-485 / Modbus</span>
+          <span class="px-3 py-1 bg-purple-500/10 text-purple-600 rounded-full text-xs font-bold border border-purple-500/20">Alarm Output</span>
+        </div>
+        <div class="flex gap-4">
+          <a href="../contact.html" class="px-6 py-3 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold rounded-full shadow-lg text-sm uppercase tracking-wider transition-all">Request Quote</a>
+          <a href="../contact.html" class="px-6 py-3 border border-themeBorder text-themeText font-semibold rounded-full hover:bg-themeHover transition-all text-sm">Download Datasheet</a>
+        </div>
+      </div>
+      <div class="flex items-center justify-center">
+        <div class="relative w-72 h-72 flex items-center justify-center">
+          <div class="absolute inset-0 bg-gradient-to-br from-emerald-500/20 to-sky-500/10 rounded-3xl"></div>
+          <div class="relative bg-themeCard border border-themeBorder rounded-3xl p-10 shadow-2xl text-center">
+            <div class="w-24 h-24 bg-gradient-to-br from-emerald-500 to-teal-400 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg">
+              <i class="fa fa-desktop text-white text-4xl"></i>
+            </div>
+            <div class="text-sm font-bold text-themeText">enviroDPMS LCD</div>
+            <div class="text-xs text-themeMuted mt-1">Wall-Mount Display Unit</div>
+            <div class="mt-3 grid grid-cols-2 gap-2 text-[10px]">
+              <div class="bg-emerald-500/10 rounded px-2 py-1 text-emerald-600 font-semibold">T / RH</div>
+              <div class="bg-sky-500/10 rounded px-2 py-1 text-sky-600 font-semibold">DP / CO₂</div>
+              <div class="bg-teal-500/10 rounded px-2 py-1 text-teal-600 font-semibold">Particles</div>
+              <div class="bg-purple-500/10 rounded px-2 py-1 text-purple-600 font-semibold">Lux / dB</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPECS GRID -->
+  <section class="py-20 px-6 max-w-7xl mx-auto">
+    <div class="text-center mb-12">
+      <span class="text-sm font-semibold uppercase tracking-wider text-emerald-500">Technical Details</span>
+      <h2 class="text-3xl md:text-4xl font-bold mt-2">Specifications</h2>
+    </div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="bg-themeBgSec border border-themeBorder rounded-2xl p-6 gsap-fade-up">
+        <div class="text-emerald-500 text-2xl mb-3"><i class="fa fa-display"></i></div>
+        <h3 class="font-bold text-themeText mb-1">Display</h3>
+        <p class="text-sm text-themeMuted">7" / 10" TFT LCD, Sunlight-readable, 800×480 / 1024×600 resolution, Wide viewing angle</p>
+      </div>
+      <div class="bg-themeBgSec border border-themeBorder rounded-2xl p-6 gsap-fade-up">
+        <div class="text-sky-500 text-2xl mb-3"><i class="fa fa-sliders"></i></div>
+        <h3 class="font-bold text-themeText mb-1">Parameters</h3>
+        <p class="text-sm text-themeMuted">Temperature, Relative Humidity, Differential Pressure, CO₂, Particles, Lux, Sound Level — up to 8 simultaneously</p>
+      </div>
+      <div class="bg-themeBgSec border border-themeBorder rounded-2xl p-6 gsap-fade-up">
+        <div class="text-teal-500 text-2xl mb-3"><i class="fa fa-network-wired"></i></div>
+        <h3 class="font-bold text-themeText mb-1">Communication</h3>
+        <p class="text-sm text-themeMuted">RS-485 (Modbus RTU), USB, Optional Ethernet / Wi-Fi. Compatible with Enviro Unisoft SCADA</p>
+      </div>
+      <div class="bg-themeBgSec border border-themeBorder rounded-2xl p-6 gsap-fade-up">
+        <div class="text-purple-500 text-2xl mb-3"><i class="fa fa-bell"></i></div>
+        <h3 class="font-bold text-themeText mb-1">Alarms</h3>
+        <p class="text-sm text-themeMuted">Dual-level configurable alarms (Hi/Hi-Hi, Lo/Lo-Lo) with relay output, buzzer, and visual indication</p>
+      </div>
+      <div class="bg-themeBgSec border border-themeBorder rounded-2xl p-6 gsap-fade-up">
+        <div class="text-orange-500 text-2xl mb-3"><i class="fa fa-database"></i></div>
+        <h3 class="font-bold text-themeText mb-1">Data Logging</h3>
+        <p class="text-sm text-themeMuted">Internal memory: up to 1,00,000 records. USB export, time-stamped logs, 21 CFR Part 11 ready</p>
+      </div>
+      <div class="bg-themeBgSec border border-themeBorder rounded-2xl p-6 gsap-fade-up">
+        <div class="text-red-500 text-2xl mb-3"><i class="fa fa-bolt"></i></div>
+        <h3 class="font-bold text-themeText mb-1">Power</h3>
+        <p class="text-sm text-themeMuted">230 VAC ±10%, 50 Hz. Optional UPS battery backup. IP54 rated enclosure for panel mounting</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECHNICAL TABLE -->
+  <section class="py-16 px-6 bg-themeBgSec border-y border-themeBorder">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-8 text-themeText">Technical Specifications</h2>
+      <div class="overflow-x-auto rounded-2xl border border-themeBorder">
+        <table class="w-full text-sm">
+          <thead><tr class="bg-emerald-500/10 border-b border-themeBorder"><th class="text-left px-6 py-4 font-bold text-themeText">Parameter</th><th class="text-left px-6 py-4 font-bold text-themeText">Specification</th></tr></thead>
+          <tbody class="divide-y divide-themeBorder">
+            <tr class="hover:bg-themeHover transition-colors"><td class="px-6 py-3 text-themeMuted font-medium">Display Size</td><td class="px-6 py-3 text-themeText">7" or 10" TFT LCD (optional)</td></tr>
+            <tr class="hover:bg-themeHover transition-colors"><td class="px-6 py-3 text-themeMuted font-medium">Temperature Range</td><td class="px-6 py-3 text-themeText">-20°C to +60°C (sensor dependent)</td></tr>
+            <tr class="hover:bg-themeHover transition-colors"><td class="px-6 py-3 text-themeMuted font-medium">Humidity Range</td><td class="px-6 py-3 text-themeText">0–100% RH (non-condensing)</td></tr>
+            <tr class="hover:bg-themeHover transition-colors"><td class="px-6 py-3 text-themeMuted font-medium">Diff. Pressure Range</td><td class="px-6 py-3 text-themeText">0–250 Pa / 0–1000 Pa</td></tr>
+            <tr class="hover:bg-themeHover transition-colors"><td class="px-6 py-3 text-themeMuted font-medium">Accuracy (T/RH)</td><td class="px-6 py-3 text-themeText">±0.3°C / ±2% RH</td></tr>
+            <tr class="hover:bg-themeHover transition-colors"><td class="px-6 py-3 text-themeMuted font-medium">Communication</td><td class="px-6 py-3 text-themeText">RS-485 Modbus RTU, USB Host/Device</td></tr>
+            <tr class="hover:bg-themeHover transition-colors"><td class="px-6 py-3 text-themeMuted font-medium">Relay Outputs</td><td class="px-6 py-3 text-themeText">2 × SPDT relay (configurable per parameter)</td></tr>
+            <tr class="hover:bg-themeHover transition-colors"><td class="px-6 py-3 text-themeMuted font-medium">Operating Temp.</td><td class="px-6 py-3 text-themeText">0°C to 50°C ambient</td></tr>
+            <tr class="hover:bg-themeHover transition-colors"><td class="px-6 py-3 text-themeMuted font-medium">Protection Class</td><td class="px-6 py-3 text-themeText">IP54 (front panel)</td></tr>
+            <tr class="hover:bg-themeHover transition-colors"><td class="px-6 py-3 text-themeMuted font-medium">Standards</td><td class="px-6 py-3 text-themeText">GMP/GLP, ISO 14644, 21 CFR Part 11 compatible</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="py-20 px-6 max-w-7xl mx-auto">
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
+      <div>
+        <span class="text-sm font-semibold uppercase tracking-wider text-emerald-500">Why Choose</span>
+        <h2 class="text-3xl md:text-4xl font-bold mt-2 mb-8">Key Features</h2>
+        <ul class="flex flex-col gap-4">
+          <li class="flex gap-4 items-start"><div class="w-8 h-8 bg-emerald-500/10 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5"><i class="fa fa-check text-emerald-500 text-sm"></i></div><div><p class="font-semibold text-themeText text-sm">Multi-parameter simultaneous display</p><p class="text-xs text-themeMuted mt-0.5">View up to 8 clean room parameters on a single screen — no switching required</p></div></li>
+          <li class="flex gap-4 items-start"><div class="w-8 h-8 bg-sky-500/10 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5"><i class="fa fa-check text-sky-500 text-sm"></i></div><div><p class="font-semibold text-themeText text-sm">21 CFR Part 11 & GMP compliant</p><p class="text-xs text-themeMuted mt-0.5">Audit trail, electronic signature support, and tamper-proof data logging</p></div></li>
+          <li class="flex gap-4 items-start"><div class="w-8 h-8 bg-teal-500/10 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5"><i class="fa fa-check text-teal-500 text-sm"></i></div><div><p class="font-semibold text-themeText text-sm">Seamless Enviro Unisoft integration</p><p class="text-xs text-themeMuted mt-0.5">Plug-and-play SCADA connectivity for centralized monitoring of multiple rooms</p></div></li>
+          <li class="flex gap-4 items-start"><div class="w-8 h-8 bg-purple-500/10 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5"><i class="fa fa-check text-purple-500 text-sm"></i></div><div><p class="font-semibold text-themeText text-sm">Configurable alarm thresholds</p><p class="text-xs text-themeMuted mt-0.5">Per-parameter Hi/Lo alarm levels with relay output, buzzer, and SMS/email notification</p></div></li>
+          <li class="flex gap-4 items-start"><div class="w-8 h-8 bg-orange-500/10 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5"><i class="fa fa-check text-orange-500 text-sm"></i></div><div><p class="font-semibold text-themeText text-sm">Flexible mounting options</p><p class="text-xs text-themeMuted mt-0.5">Wall-mount, panel-flush, or pass-through mounting to suit all room configurations</p></div></li>
+        </ul>
+      </div>
+      <div class="grid grid-cols-2 gap-4">
+        <div class="bg-gradient-to-br from-emerald-500/10 to-teal-500/5 border border-emerald-500/20 rounded-2xl p-6 text-center"><div class="text-3xl font-extrabold text-emerald-500 mb-1">8</div><div class="text-xs text-themeMuted font-semibold">Parameters Max</div></div>
+        <div class="bg-gradient-to-br from-sky-500/10 to-blue-500/5 border border-sky-500/20 rounded-2xl p-6 text-center"><div class="text-3xl font-extrabold text-sky-500 mb-1">1L+</div><div class="text-xs text-themeMuted font-semibold">Data Records</div></div>
+        <div class="bg-gradient-to-br from-teal-500/10 to-emerald-500/5 border border-teal-500/20 rounded-2xl p-6 text-center"><div class="text-3xl font-extrabold text-teal-500 mb-1">IP54</div><div class="text-xs text-themeMuted font-semibold">Protection Class</div></div>
+        <div class="bg-gradient-to-br from-purple-500/10 to-pink-500/5 border border-purple-500/20 rounded-2xl p-6 text-center"><div class="text-3xl font-extrabold text-purple-500 mb-1">GMP</div><div class="text-xs text-themeMuted font-semibold">Compliant</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPLICATIONS -->
+  <section class="py-16 px-6 bg-themeBgSec border-y border-themeBorder">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-12"><h2 class="text-3xl font-bold">Applications</h2></div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="bg-themeBg border border-themeBorder rounded-2xl p-5 text-center hover:border-emerald-500/50 transition-all"><i class="fa fa-pills text-2xl text-emerald-500 mb-3 block"></i><p class="text-xs font-semibold text-themeText">Pharmaceutical Clean Rooms</p></div>
+        <div class="bg-themeBg border border-themeBorder rounded-2xl p-5 text-center hover:border-sky-500/50 transition-all"><i class="fa fa-hospital text-2xl text-sky-500 mb-3 block"></i><p class="text-xs font-semibold text-themeText">Hospital Operation Theatres</p></div>
+        <div class="bg-themeBg border border-themeBorder rounded-2xl p-5 text-center hover:border-teal-500/50 transition-all"><i class="fa fa-microchip text-2xl text-teal-500 mb-3 block"></i><p class="text-xs font-semibold text-themeText">Electronics / Semiconductor</p></div>
+        <div class="bg-themeBg border border-themeBorder rounded-2xl p-5 text-center hover:border-purple-500/50 transition-all"><i class="fa fa-flask text-2xl text-purple-500 mb-3 block"></i><p class="text-xs font-semibold text-themeText">Research Laboratories</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RELATED PRODUCTS -->
+  <section class="py-20 px-6 max-w-7xl mx-auto">
+    <h2 class="text-2xl font-bold mb-8">Related Products</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <a href="envirodpms-led.html" class="bg-themeBgSec border border-themeBorder rounded-2xl p-6 hover:border-emerald-500/50 transition-all group"><div class="text-emerald-500 text-xl mb-3"><i class="fa fa-lightbulb"></i></div><h3 class="font-bold text-themeText group-hover:text-emerald-500 transition-colors">enviroDPMS LED</h3><p class="text-xs text-themeMuted mt-1">Same feature-set with high-brightness LED display for large-area visibility</p></a>
+      <a href="envirodpms-lcd-wl.html" class="bg-themeBgSec border border-themeBorder rounded-2xl p-6 hover:border-sky-500/50 transition-all group"><div class="text-sky-500 text-xl mb-3"><i class="fa fa-wifi"></i></div><h3 class="font-bold text-themeText group-hover:text-sky-500 transition-colors">enviroDPMS LCD WL</h3><p class="text-xs text-themeMuted mt-1">Wireless version — no RS-485 cabling needed, Wi-Fi connected</p></a>
+      <a href="enviro-unisoft.html" class="bg-themeBgSec border border-themeBorder rounded-2xl p-6 hover:border-teal-500/50 transition-all group"><div class="text-teal-500 text-xl mb-3"><i class="fa fa-computer"></i></div><h3 class="font-bold text-themeText group-hover:text-teal-500 transition-colors">Enviro Unisoft</h3><p class="text-xs text-themeMuted mt-1">Central SCADA software for multi-room monitoring and report generation</p></a>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-16 px-6 bg-gradient-to-r from-emerald-500 to-teal-500">
+    <div class="max-w-3xl mx-auto text-center text-white">
+      <h2 class="text-3xl font-extrabold mb-4">Ready to upgrade your clean room monitoring?</h2>
+      <p class="text-emerald-100 mb-8">Contact our team for product demos, custom configuration, and pricing tailored to your facility.</p>
+      <div class="flex justify-center gap-4">
+        <a href="../contact.html" class="px-8 py-3 bg-white text-emerald-600 font-bold rounded-full hover:bg-emerald-50 transition-all">Get a Quote</a>
+        <a href="index.html" class="px-8 py-3 border border-white text-white font-bold rounded-full hover:bg-white/10 transition-all">Browse All Products</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER placeholder -->
+  <footer class="bg-themeBgSec border-t border-themeBorder py-8 px-6 text-center text-xs text-themeMuted">
+    &copy; 2026 Enviro Technologies. All rights reserved. &nbsp;|&nbsp; <a href="../privacy.html" class="hover:text-emerald-500">Privacy Policy</a>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script>
+    // Fix paths for subdirectory
+    const _origInit = window.initNavbar;
+    document.addEventListener('DOMContentLoaded', () => {});
+  </script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Industries Served | Enviro Technologies</title>
+  <meta name="description" content="Enviro Technologies provides environmental engineering and compliance audit services for Manufacturing, Chemical, Textile, Pharma, Infrastructure, and Engineering sectors.">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            themeBg: 'var(--bg-color)',
+            themeBgSec: 'var(--bg-secondary)',
+            themeCard: 'var(--card-bg)',
+            themeText: 'var(--text-color)',
+            themeMuted: 'var(--text-muted)',
+            themePrimary: 'var(--primary-color)',
+            themeSecondary: 'var(--secondary-color)',
+            themeAccent: 'var(--accent-color)',
+            themeBorder: 'var(--border-color)',
+            themeHover: 'var(--hover-color)',
+            themeNavbar: 'var(--navbar-bg)',
+            themeTextNav: 'var(--nav-text)',
+          }
+        }
+      }
+    }
+  </script>
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="theme-light">
+
+  <!-- Page Loader -->
+  <div class="page-loader">
+    <div class="flex flex-col items-center">
+      <div class="w-16 h-16 border-4 border-t-transparent border-emerald-500 rounded-full animate-spin"></div>
+      <span class="mt-4 text-white font-medium text-lg tracking-widest uppercase">Enviro Technologies</span>
+    </div>
+  </div>
+
+  <!-- Page Transition Overlay -->
+  <div class="transition-overlay"></div>
+
+  <!-- Global Custom Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-follower"></div>
+
+  <!-- STICKY NAVBAR -->
+  <nav class="sticky-nav z-50 transition-all duration-300 px-6 py-4">
+    <div class="flex items-center gap-2">
+      <span class="w-8 h-8 rounded-lg bg-gradient-to-r from-emerald-500 to-sky-500 flex items-center justify-center text-white font-bold text-lg">E</span>
+      <a href="index.html" class="font-bold text-xl tracking-tight text-themeTextNav">Enviro <span class="text-emerald-500">Technologies</span></a>
+    </div>
+    
+    <!-- Desktop Menu -->
+    <ul class="hidden lg:flex items-center gap-8 text-sm font-medium text-themeTextNav">
+      <li><a href="index.html" class="hover:text-emerald-500 transition-colors pb-1">Home</a></li>
+      <li><a href="about.html" class="hover:text-emerald-500 transition-colors pb-1">About Us</a></li>
+      <li><a href="services.html" class="hover:text-emerald-500 transition-colors pb-1">Services</a></li>
+      <li><a href="solutions.html" class="hover:text-emerald-500 transition-colors pb-1">Solutions</a></li>
+      <li><a href="industries.html" class="hover:text-emerald-500 transition-colors border-b-2 border-emerald-500 pb-1">Industries</a></li>
+      <li><a href="projects.html" class="hover:text-emerald-500 transition-colors pb-1">Projects</a></li>
+      <li><a href="certifications.html" class="hover:text-emerald-500 transition-colors pb-1">Certifications</a></li>
+      <li><a href="gallery.html" class="hover:text-emerald-500 transition-colors pb-1">Gallery</a></li>
+      <li><a href="blog.html" class="hover:text-emerald-500 transition-colors pb-1">Blog</a></li>
+      <li><a href="career.html" class="hover:text-emerald-500 transition-colors pb-1">Career</a></li>
+      <li><a href="contact.html" class="hover:text-emerald-500 transition-colors pb-1">Contact</a></li>
+    </ul>
+
+    <!-- Theme Switcher & Mobile Menu Trigger -->
+    <div class="flex items-center gap-4">
+      <button class="theme-toggle-btn p-2 rounded-full border border-themeBorder text-themeTextNav hover:bg-themeHover transition-colors" aria-label="Toggle Theme">
+        <span class="theme-toggle-icon"></span>
+      </button>
+      
+      <button id="mobile-menu-toggle" class="lg:hidden p-2 text-themeTextNav" aria-label="Open Mobile Menu">
+        <i class="fa fa-bars text-xl"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Slide Menu -->
+    <div id="mobile-menu" class="hidden fixed top-0 left-0 w-full h-screen bg-themeBg z-40 flex flex-col p-8 pt-24">
+      <ul class="flex flex-col gap-6 text-lg font-semibold text-themeTextNav">
+        <li><a href="index.html" class="hover:text-emerald-500 transition-colors">Home</a></li>
+        <li><a href="about.html" class="hover:text-emerald-500 transition-colors">About Us</a></li>
+        <li><a href="services.html" class="hover:text-emerald-500 transition-colors">Services</a></li>
+        <li><a href="solutions.html" class="hover:text-emerald-500 transition-colors">Solutions</a></li>
+        <li><a href="industries.html" class="hover:text-emerald-500 transition-colors">Industries</a></li>
+        <li><a href="projects.html" class="hover:text-emerald-500 transition-colors">Projects</a></li>
+        <li><a href="certifications.html" class="hover:text-emerald-500 transition-colors">Certifications</a></li>
+        <li><a href="gallery.html" class="hover:text-emerald-500 transition-colors">Gallery</a></li>
+        <li><a href="blog.html" class="hover:text-emerald-500 transition-colors">Blog</a></li>
+        <li><a href="career.html" class="hover:text-emerald-500 transition-colors">Career</a></li>
+        <li><a href="contact.html" class="hover:text-emerald-500 transition-colors">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <section class="pt-32 pb-20 bg-gradient-to-b from-themeBgSec to-themeBg border-b border-themeBorder text-center">
+    <div class="max-w-4xl mx-auto px-6">
+      <h1 class="text-4xl md:text-6xl font-bold tracking-tight text-themeText mb-6">Industries Served</h1>
+      <p class="text-lg text-themeMuted leading-relaxed">
+        Providing custom environmental monitoring, GPCB compliance auditing, and wastewater treatability solutions across primary sectors.
+      </p>
+    </div>
+  </section>
+
+  <!-- INDUSTRIES DETAILS GRID -->
+  <section class="py-24 px-6 max-w-7xl mx-auto">
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 gsap-stagger">
+      
+      <!-- Industry 1 -->
+      <div class="gsap-stagger-item bg-themeBgSec border border-themeBorder rounded-3xl overflow-hidden hover:shadow-lg hover:border-emerald-500/50 transition-all flex flex-col justify-between">
+        <div class="h-44 w-full overflow-hidden relative">
+          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&q=80&fit=crop" alt="Manufacturing Industry" class="w-full h-full object-cover">
+          <div class="absolute top-3 left-3 w-8 h-8 rounded bg-emerald-500/90 text-white flex items-center justify-center text-sm">
+            <i class="fa fa-industry"></i>
+          </div>
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <h3 class="text-xl font-bold mb-3 text-themeText">Manufacturing</h3>
+            <p class="text-xs text-themeMuted leading-relaxed mb-6">
+              Providing comprehensive environmental statements, stack monitoring, metrological data recording, and water source validation audits for heavy machinery, metals, and automotive manufacturing.
+            </p>
+          </div>
+          <span class="text-xs font-semibold text-emerald-500 tracking-wider mt-auto">GPCB Auditing &amp; Clearances</span>
+        </div>
+      </div>
+
+      <!-- Industry 2 -->
+      <div class="gsap-stagger-item bg-themeBgSec border border-themeBorder rounded-3xl overflow-hidden hover:shadow-lg hover:border-sky-500/50 transition-all flex flex-col justify-between">
+        <div class="h-44 w-full overflow-hidden relative">
+          <img src="https://images.unsplash.com/photo-1617155093730-a8bf47be792d?w=600&q=80&fit=crop" alt="Chemical Industry" class="w-full h-full object-cover">
+          <div class="absolute top-3 left-3 w-8 h-8 rounded bg-sky-500/90 text-white flex items-center justify-center text-sm">
+            <i class="fa fa-flask"></i>
+          </div>
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <h3 class="text-xl font-bold mb-3 text-themeText">Chemical</h3>
+            <p class="text-xs text-themeMuted leading-relaxed mb-6">
+              Assisting critical chemical manufacturing sites with GPCB Schedule II environmental audits, Rule 9 hazardous waste compliance applications, and ETP design/troubleshooting for complex organics.
+            </p>
+          </div>
+          <span class="text-xs font-semibold text-sky-500 tracking-wider mt-auto">Hazardous Waste Compliance</span>
+        </div>
+      </div>
+
+      <!-- Industry 3 -->
+      <div class="gsap-stagger-item bg-themeBgSec border border-themeBorder rounded-3xl overflow-hidden hover:shadow-lg hover:border-teal-500/50 transition-all flex flex-col justify-between">
+        <div class="h-44 w-full overflow-hidden relative">
+          <img src="https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?w=600&q=80&fit=crop" alt="Textile Industry" class="w-full h-full object-cover">
+          <div class="absolute top-3 left-3 w-8 h-8 rounded bg-teal-500/90 text-white flex items-center justify-center text-sm">
+            <i class="fa fa-scissors"></i>
+          </div>
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <h3 class="text-xl font-bold mb-3 text-themeText">Textile</h3>
+            <p class="text-xs text-themeMuted leading-relaxed mb-6">
+              Designing specialized filtration columns (PSF, ACF), organic biological cultures, and ETP setups to treat high COD/BOD loads and intense dyes, satisfying strict local DISCOM parameters.
+            </p>
+          </div>
+          <span class="text-xs font-semibold text-teal-500 tracking-wider mt-auto">Wastewater Treatment (ETP)</span>
+        </div>
+      </div>
+
+      <!-- Industry 4 -->
+      <div class="gsap-stagger-item bg-themeBgSec border border-themeBorder rounded-3xl overflow-hidden hover:shadow-lg hover:border-red-500/50 transition-all flex flex-col justify-between">
+        <div class="h-44 w-full overflow-hidden relative">
+          <img src="https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=600&q=80&fit=crop" alt="Pharma Industry" class="w-full h-full object-cover">
+          <div class="absolute top-3 left-3 w-8 h-8 rounded bg-red-500/90 text-white flex items-center justify-center text-sm">
+            <i class="fa fa-prescription-bottle"></i>
+          </div>
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <h3 class="text-xl font-bold mb-3 text-themeText">Pharma</h3>
+            <p class="text-xs text-themeMuted leading-relaxed mb-6">
+              Supporting formulation and API manufacturing plants with NABL certified water testing, organic carbon monitors, noise baseline maps, and compliance with strict GMP/FDA sanitary parameters.
+            </p>
+          </div>
+          <span class="text-xs font-semibold text-red-500 tracking-wider mt-auto">Accredited Laboratory Testing</span>
+        </div>
+      </div>
+
+      <!-- Industry 5 -->
+      <div class="gsap-stagger-item bg-themeBgSec border border-themeBorder rounded-3xl overflow-hidden hover:shadow-lg hover:border-purple-500/50 transition-all flex flex-col justify-between">
+        <div class="h-44 w-full overflow-hidden relative">
+          <img src="https://images.unsplash.com/photo-1590069261209-f8e9b8642343?w=600&q=80&fit=crop" alt="Infrastructure Industry" class="w-full h-full object-cover">
+          <div class="absolute top-3 left-3 w-8 h-8 rounded bg-purple-500/90 text-white flex items-center justify-center text-sm">
+            <i class="fa fa-road"></i>
+          </div>
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <h3 class="text-xl font-bold mb-3 text-themeText">Infrastructure</h3>
+            <p class="text-xs text-themeMuted leading-relaxed mb-6">
+              Delivering Environmental Impact Assessments (EIA), CGWA ground water clearance plans, rain water harvesting setups, and automatic STP designs for major housing complexes, hotels, and resorts.
+            </p>
+          </div>
+          <span class="text-xs font-semibold text-purple-500 tracking-wider mt-auto">EIA &amp; CGWA Permissions</span>
+        </div>
+      </div>
+
+      <!-- Industry 6 -->
+      <div class="gsap-stagger-item bg-themeBgSec border border-themeBorder rounded-3xl overflow-hidden hover:shadow-lg hover:border-orange-500/50 transition-all flex flex-col justify-between">
+        <div class="h-44 w-full overflow-hidden relative">
+          <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=600&q=80&fit=crop" alt="Engineering Industry" class="w-full h-full object-cover">
+          <div class="absolute top-3 left-3 w-8 h-8 rounded bg-orange-500/90 text-white flex items-center justify-center text-sm">
+            <i class="fa fa-cogs"></i>
+          </div>
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <h3 class="text-xl font-bold mb-3 text-themeText">Engineering</h3>
+            <p class="text-xs text-themeMuted leading-relaxed mb-6">
+              Providing expert consulting on technology selection, material of construction (MOC) design for high-pressure evaporators, industrial noise control, and emergency on-site planning templates.
+            </p>
+          </div>
+          <span class="text-xs font-semibold text-orange-500 tracking-wider mt-auto">Safety &amp; Process Consulting</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- GLOBAL FOOTER -->
+  <footer class="bg-themeBgSec border-t border-themeBorder py-16 px-6">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+      <div>
+        <div class="flex items-center gap-2 mb-6">
+          <span class="w-8 h-8 rounded-lg bg-gradient-to-r from-emerald-500 to-sky-500 flex items-center justify-center text-white font-bold text-lg">E</span>
+          <span class="font-bold text-xl tracking-tight text-themeText">Enviro <span class="text-emerald-500">Technologies</span></span>
+        </div>
+        <p class="text-xs text-themeMuted leading-relaxed mb-6">
+          Achieving sustainable development with effective environment &amp; safety management. GPCB Schedule II Auditor &amp; NABL Accredited Lab.
+        </p>
+        <div class="flex gap-4 text-themeMuted">
+          <a href="#" aria-label="Facebook" class="hover:text-emerald-500"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter" class="hover:text-emerald-500"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn" class="hover:text-emerald-500"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-sm uppercase tracking-wider mb-6 text-themeText">Quick Links</h4>
+        <ul class="flex flex-col gap-3 text-xs text-themeMuted">
+          <li><a href="about.html" class="hover:text-emerald-500 transition-colors">About Us</a></li>
+          <li><a href="services.html" class="hover:text-emerald-500 transition-colors">Services</a></li>
+          <li><a href="solutions.html" class="hover:text-emerald-500 transition-colors">Solutions</a></li>
+          <li><a href="industries.html" class="hover:text-emerald-500 transition-colors">Industries</a></li>
+          <li><a href="projects.html" class="hover:text-emerald-500 transition-colors">Projects</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-sm uppercase tracking-wider mb-6 text-themeText">Resources</h4>
+        <ul class="flex flex-col gap-3 text-xs text-themeMuted">
+          <li><a href="certifications.html" class="hover:text-emerald-500 transition-colors">Certifications</a></li>
+          <li><a href="gallery.html" class="hover:text-emerald-500 transition-colors">Gallery</a></li>
+          <li><a href="blog.html" class="hover:text-emerald-500 transition-colors">Blog</a></li>
+          <li><a href="career.html" class="hover:text-emerald-500 transition-colors">Careers</a></li>
+          <li><a href="privacy.html" class="hover:text-emerald-500 transition-colors">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-sm uppercase tracking-wider mb-6 text-themeText">Newsletter</h4>
+        <p class="text-xs text-themeMuted mb-4">Subscribe for the latest GPCB norms, NABL guidelines, and water treatment updates.</p>
+        <form class="flex flex-col gap-2">
+          <input type="email" placeholder="Your email address" class="px-4 py-3 text-xs rounded-lg border border-themeBorder bg-themeBg text-themeText outline-none focus:border-emerald-500" required />
+          <button type="submit" class="px-4 py-3 bg-emerald-500 text-white rounded-lg text-xs font-semibold hover:bg-emerald-600">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto border-t border-themeBorder pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-themeMuted">
+      <p>&copy; 2026 Enviro Technologies. All rights reserved.</p>
+      <div class="flex gap-6">
+        <a href="privacy.html" class="hover:text-emerald-500">Privacy Policy</a>
+        <a href="terms.html" class="hover:text-emerald-500">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  
+  <script src="js/main.js"></script>
+</body>
+</html>

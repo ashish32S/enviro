@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Enviro Technologies</title>
+  <meta name="description" content="Explore photos of our state-of-the-art NABL chemical testing laboratory, field stack monitoring operations, and ETP/STP process systems installations.">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            themeBg: 'var(--bg-color)',
+            themeBgSec: 'var(--bg-secondary)',
+            themeCard: 'var(--card-bg)',
+            themeText: 'var(--text-color)',
+            themeMuted: 'var(--text-muted)',
+            themePrimary: 'var(--primary-color)',
+            themeSecondary: 'var(--secondary-color)',
+            themeAccent: 'var(--accent-color)',
+            themeBorder: 'var(--border-color)',
+            themeHover: 'var(--hover-color)',
+            themeNavbar: 'var(--navbar-bg)',
+            themeTextNav: 'var(--nav-text)',
+          }
+        }
+      }
+    }
+  </script>
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="theme-light">
+
+  <!-- Page Loader -->
+  <div class="page-loader">
+    <div class="flex flex-col items-center">
+      <div class="w-16 h-16 border-4 border-t-transparent border-emerald-500 rounded-full animate-spin"></div>
+      <span class="mt-4 text-white font-medium text-lg tracking-widest uppercase">Enviro Technologies</span>
+    </div>
+  </div>
+
+  <!-- Page Transition Overlay -->
+  <div class="transition-overlay"></div>
+
+  <!-- Global Custom Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-follower"></div>
+
+  <!-- STICKY NAVBAR -->
+  <nav class="sticky-nav z-50 transition-all duration-300 px-6 py-4">
+    <div class="flex items-center gap-2">
+      <span class="w-8 h-8 rounded-lg bg-gradient-to-r from-emerald-500 to-sky-500 flex items-center justify-center text-white font-bold text-lg">E</span>
+      <a href="index.html" class="font-bold text-xl tracking-tight text-themeTextNav">Enviro <span class="text-emerald-500">Technologies</span></a>
+    </div>
+    
+    <!-- Desktop Menu -->
+    <ul class="hidden lg:flex items-center gap-8 text-sm font-medium text-themeTextNav">
+      <li><a href="index.html" class="hover:text-emerald-500 transition-colors pb-1">Home</a></li>
+      <li><a href="about.html" class="hover:text-emerald-500 transition-colors pb-1">About Us</a></li>
+      <li><a href="services.html" class="hover:text-emerald-500 transition-colors pb-1">Services</a></li>
+      <li><a href="solutions.html" class="hover:text-emerald-500 transition-colors pb-1">Solutions</a></li>
+      <li><a href="industries.html" class="hover:text-emerald-500 transition-colors pb-1">Industries</a></li>
+      <li><a href="projects.html" class="hover:text-emerald-500 transition-colors pb-1">Projects</a></li>
+      <li><a href="certifications.html" class="hover:text-emerald-500 transition-colors pb-1">Certifications</a></li>
+      <li><a href="gallery.html" class="hover:text-emerald-500 transition-colors border-b-2 border-emerald-500 pb-1">Gallery</a></li>
+      <li><a href="blog.html" class="hover:text-emerald-500 transition-colors pb-1">Blog</a></li>
+      <li><a href="career.html" class="hover:text-emerald-500 transition-colors pb-1">Career</a></li>
+      <li><a href="contact.html" class="hover:text-emerald-500 transition-colors pb-1">Contact</a></li>
+    </ul>
+
+    <!-- Theme Switcher & Mobile Menu Trigger -->
+    <div class="flex items-center gap-4">
+      <button class="theme-toggle-btn p-2 rounded-full border border-themeBorder text-themeTextNav hover:bg-themeHover transition-colors" aria-label="Toggle Theme">
+        <span class="theme-toggle-icon"></span>
+      </button>
+      
+      <button id="mobile-menu-toggle" class="lg:hidden p-2 text-themeTextNav" aria-label="Open Mobile Menu">
+        <i class="fa fa-bars text-xl"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Slide Menu -->
+    <div id="mobile-menu" class="hidden fixed top-0 left-0 w-full h-screen bg-themeBg z-40 flex flex-col p-8 pt-24">
+      <ul class="flex flex-col gap-6 text-lg font-semibold text-themeTextNav">
+        <li><a href="index.html" class="hover:text-emerald-500 transition-colors">Home</a></li>
+        <li><a href="about.html" class="hover:text-emerald-500 transition-colors">About Us</a></li>
+        <li><a href="services.html" class="hover:text-emerald-500 transition-colors">Services</a></li>
+        <li><a href="solutions.html" class="hover:text-emerald-500 transition-colors">Solutions</a></li>
+        <li><a href="industries.html" class="hover:text-emerald-500 transition-colors">Industries</a></li>
+        <li><a href="projects.html" class="hover:text-emerald-500 transition-colors">Projects</a></li>
+        <li><a href="certifications.html" class="hover:text-emerald-500 transition-colors">Certifications</a></li>
+        <li><a href="gallery.html" class="hover:text-emerald-500 transition-colors">Gallery</a></li>
+        <li><a href="blog.html" class="hover:text-emerald-500 transition-colors">Blog</a></li>
+        <li><a href="career.html" class="hover:text-emerald-500 transition-colors">Career</a></li>
+        <li><a href="contact.html" class="hover:text-emerald-500 transition-colors">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <section class="pt-32 pb-20 bg-gradient-to-b from-themeBgSec to-themeBg border-b border-themeBorder text-center">
+    <div class="max-w-4xl mx-auto px-6">
+      <h1 class="text-4xl md:text-6xl font-bold tracking-tight text-themeText mb-6">Media Gallery</h1>
+      <p class="text-lg text-themeMuted leading-relaxed">
+        Visual insights into our accredited chemical laboratory setup, onsite environmental monitoring, and active engineering project fields.
+      </p>
+    </div>
+  </section>
+
+  <!-- GALLERY SECTION -->
+  <section class="py-24 px-6 max-w-7xl mx-auto">
+    
+    <!-- Filter Tabs -->
+    <div class="flex flex-wrap items-center justify-center gap-4 mb-16 gsap-fade-up">
+      <button class="filter-tab px-6 py-2.5 rounded-full border border-emerald-500 bg-emerald-500 text-white text-xs font-semibold tracking-wider transition-all duration-300" onclick="filterGallery('all', this)">All Media</button>
+      <button class="filter-tab px-6 py-2.5 rounded-full border border-themeBorder text-themeText hover:border-emerald-500 text-xs font-semibold tracking-wider transition-all duration-300" onclick="filterGallery('lab', this)">NABL Laboratory</button>
+      <button class="filter-tab px-6 py-2.5 rounded-full border border-themeBorder text-themeText hover:border-emerald-500 text-xs font-semibold tracking-wider transition-all duration-300" onclick="filterGallery('field', this)">Field Monitoring</button>
+      <button class="filter-tab px-6 py-2.5 rounded-full border border-themeBorder text-themeText hover:border-emerald-500 text-xs font-semibold tracking-wider transition-all duration-300" onclick="filterGallery('process', this)">Process Systems</button>
+    </div>
+
+    <!-- Masonry Grid -->
+    <div id="gallery-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      
+      <!-- Lab Item 1 -->
+      <div class="gallery-item show lab relative group overflow-hidden rounded-2xl border border-themeBorder aspect-[4/3] cursor-pointer" onclick="openGalleryLightbox(0)">
+        <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?w=800&q=80&fit=crop" alt="High precision spectrophotometer in testing laboratory" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+          <span class="text-[10px] uppercase font-bold tracking-widest text-emerald-400 mb-1">NABL Laboratory</span>
+          <h3 class="text-white text-lg font-bold">Spectrophotometer Instrumentation</h3>
+          <p class="text-gray-300 text-xs mt-1">Measuring organic pollutant concentrations in industrial effluent samples.</p>
+        </div>
+      </div>
+
+      <!-- Field Item 1 -->
+      <div class="gallery-item show field relative group overflow-hidden rounded-2xl border border-themeBorder aspect-[4/3] cursor-pointer" onclick="openGalleryLightbox(1)">
+        <img src="https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?w=800&q=80&fit=crop" alt="Ambient air monitoring equipment on industrial stack" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+          <span class="text-[10px] uppercase font-bold tracking-widest text-sky-400 mb-1">Field Monitoring</span>
+          <h3 class="text-white text-lg font-bold">Stack Emissions Sampling</h3>
+          <p class="text-gray-300 text-xs mt-1">Collecting particulate matter and gaseous parameters from a manufacturing stack platform.</p>
+        </div>
+      </div>
+
+      <!-- Process Item 1 -->
+      <div class="gallery-item show process relative group overflow-hidden rounded-2xl border border-themeBorder aspect-[4/3] cursor-pointer" onclick="openGalleryLightbox(2)">
+        <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=800&q=80&fit=crop" alt="Heavy steel filtration vessels in wastewater plant" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+          <span class="text-[10px] uppercase font-bold tracking-widest text-teal-400 mb-1">Process Systems</span>
+          <h3 class="text-white text-lg font-bold">Pressure Sand &amp; Carbon Filters</h3>
+          <p class="text-gray-300 text-xs mt-1">Pre-treatment filtration vessels installed for an engineering plant in Vadodara.</p>
+        </div>
+      </div>
+
+      <!-- Lab Item 2 -->
+      <div class="gallery-item show lab relative group overflow-hidden rounded-2xl border border-themeBorder aspect-[4/3] cursor-pointer" onclick="openGalleryLightbox(3)">
+        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&q=80&fit=crop" alt="Standard titration setup in chemical laboratory" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+          <span class="text-[10px] uppercase font-bold tracking-widest text-emerald-400 mb-1">NABL Laboratory</span>
+          <h3 class="text-white text-lg font-bold">Wet Chemistry Titration Lab</h3>
+          <p class="text-gray-300 text-xs mt-1">Analyzing alkalinity, chloride, and chemical oxygen demand (COD) in wastewater.</p>
+        </div>
+      </div>
+
+      <!-- Field Item 2 -->
+      <div class="gallery-item show field relative group overflow-hidden rounded-2xl border border-themeBorder aspect-[4/3] cursor-pointer" onclick="openGalleryLightbox(4)">
+        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80&fit=crop" alt="Meteorological sensors measuring weather data" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+          <span class="text-[10px] uppercase font-bold tracking-widest text-sky-400 mb-1">Field Monitoring</span>
+          <h3 class="text-white text-lg font-bold">Ambient Weather Monitoring</h3>
+          <p class="text-gray-300 text-xs mt-1">Collecting micro-meteorological wind speed, humidity, and direction indices.</p>
+        </div>
+      </div>
+
+      <!-- Process Item 2 -->
+      <div class="gallery-item show process relative group overflow-hidden rounded-2xl border border-themeBorder aspect-[4/3] cursor-pointer" onclick="openGalleryLightbox(5)">
+        <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=800&q=80&fit=crop" alt="Reverse Osmosis membrane skids and piping" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+          <span class="text-[10px] uppercase font-bold tracking-widest text-teal-400 mb-1">Process Systems</span>
+          <h3 class="text-white text-lg font-bold">Reverse Osmosis Skids</h3>
+          <p class="text-gray-300 text-xs mt-1">Membrane separation units installed for high-quality reuse of treated process water.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- LIGHTBOX COMPONENT -->
+  <div id="gallery-lightbox" class="fixed inset-0 z-[9999] bg-black/95 backdrop-blur-md hidden flex flex-col items-center justify-center p-4 transition-all duration-300 opacity-0">
+    <button class="absolute top-6 right-6 text-white text-3xl hover:text-emerald-500 transition-colors" onclick="closeGalleryLightbox()">&times;</button>
+    
+    <!-- Lightbox Main Container -->
+    <div class="relative max-w-4xl w-full flex items-center justify-center">
+      <!-- Prev Button -->
+      <button class="absolute left-0 md:-left-16 text-white text-4xl hover:text-emerald-500 transition-colors p-2" onclick="prevImage()">
+        <i class="fa fa-chevron-left"></i>
+      </button>
+
+      <!-- Active Image -->
+      <img id="lightbox-image" src="" alt="Active Gallery Image" class="max-h-[75vh] max-w-full rounded-lg object-contain shadow-2xl" />
+
+      <!-- Next Button -->
+      <button class="absolute right-0 md:-right-16 text-white text-4xl hover:text-emerald-500 transition-colors p-2" onclick="nextImage()">
+        <i class="fa fa-chevron-right"></i>
+      </button>
+    </div>
+
+    <!-- Active Text Details -->
+    <div class="mt-6 text-center max-w-xl">
+      <span id="lightbox-category" class="text-[10px] uppercase font-bold tracking-widest text-emerald-400 block mb-1">Category</span>
+      <h3 id="lightbox-title" class="text-white text-lg font-bold">Image Title</h3>
+      <p id="lightbox-desc" class="text-gray-400 text-xs mt-2">Detailed image description goes here.</p>
+    </div>
+  </div>
+
+  <!-- GLOBAL FOOTER -->
+  <footer class="bg-themeBgSec border-t border-themeBorder py-16 px-6">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+      <div>
+        <div class="flex items-center gap-2 mb-6">
+          <span class="w-8 h-8 rounded-lg bg-gradient-to-r from-emerald-500 to-sky-500 flex items-center justify-center text-white font-bold text-lg">E</span>
+          <span class="font-bold text-xl tracking-tight text-themeText">Enviro <span class="text-emerald-500">Technologies</span></span>
+        </div>
+        <p class="text-xs text-themeMuted leading-relaxed mb-6">
+          Achieving sustainable development with effective environment &amp; safety management. GPCB Schedule II Auditor &amp; NABL Accredited Lab.
+        </p>
+        <div class="flex gap-4 text-themeMuted">
+          <a href="#" aria-label="Facebook" class="hover:text-emerald-500"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter" class="hover:text-emerald-500"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn" class="hover:text-emerald-500"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-sm uppercase tracking-wider mb-6 text-themeText">Quick Links</h4>
+        <ul class="flex flex-col gap-3 text-xs text-themeMuted">
+          <li><a href="about.html" class="hover:text-emerald-500 transition-colors">About Us</a></li>
+          <li><a href="services.html" class="hover:text-emerald-500 transition-colors">Services</a></li>
+          <li><a href="solutions.html" class="hover:text-emerald-500 transition-colors">Solutions</a></li>
+          <li><a href="industries.html" class="hover:text-emerald-500 transition-colors">Industries</a></li>
+          <li><a href="projects.html" class="hover:text-emerald-500 transition-colors">Projects</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-sm uppercase tracking-wider mb-6 text-themeText">Resources</h4>
+        <ul class="flex flex-col gap-3 text-xs text-themeMuted">
+          <li><a href="certifications.html" class="hover:text-emerald-500 transition-colors">Certifications</a></li>
+          <li><a href="gallery.html" class="hover:text-emerald-500 transition-colors">Gallery</a></li>
+          <li><a href="blog.html" class="hover:text-emerald-500 transition-colors">Blog</a></li>
+          <li><a href="career.html" class="hover:text-emerald-500 transition-colors">Careers</a></li>
+          <li><a href="privacy.html" class="hover:text-emerald-500 transition-colors">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-sm uppercase tracking-wider mb-6 text-themeText">Newsletter</h4>
+        <p class="text-xs text-themeMuted mb-4">Subscribe for the latest GPCB norms, NABL guidelines, and water treatment updates.</p>
+        <form class="flex flex-col gap-2">
+          <input type="email" placeholder="Your email address" class="px-4 py-3 text-xs rounded-lg border border-themeBorder bg-themeBg text-themeText outline-none focus:border-emerald-500" required />
+          <button type="submit" class="px-4 py-3 bg-emerald-500 text-white rounded-lg text-xs font-semibold hover:bg-emerald-600">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto border-t border-themeBorder pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-themeMuted">
+      <p>&copy; 2026 Enviro Technologies. All rights reserved.</p>
+      <div class="flex gap-6">
+        <a href="privacy.html" class="hover:text-emerald-500">Privacy Policy</a>
+        <a href="terms.html" class="hover:text-emerald-500">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Gallery Logic -->
+  <script>
+    const imagesData = [
+      {
+        src: "https://images.unsplash.com/photo-1576086213369-97a306d36557?w=1200&q=90&fit=crop",
+        category: "NABL Laboratory",
+        title: "Spectrophotometer Instrumentation",
+        desc: "Measuring chemical and biological parameters of wastewater using high precision spectrophotometric analysis."
+      },
+      {
+        src: "https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?w=1200&q=90&fit=crop",
+        category: "Field Monitoring",
+        title: "Stack Emissions Sampling",
+        desc: "Engineers sampling exhaust parameters and gaseous pollutants from industrial emission source platforms."
+      },
+      {
+        src: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1200&q=90&fit=crop",
+        category: "Process Systems",
+        title: "Pressure Sand & Carbon Filters",
+        desc: "Dual media filter vessels constructed by Enviro Technologies as part of a physical pre-treatment system."
+      },
+      {
+        src: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=1200&q=90&fit=crop",
+        category: "NABL Laboratory",
+        title: "Wet Chemistry Titration Lab",
+        desc: "Laboratory setup configured for analyzing COD, chloride, hardness, and sulfate concentrations under NABL ISO/IEC 17025 rules."
+      },
+      {
+        src: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1200&q=90&fit=crop",
+        category: "Field Monitoring",
+        title: "Ambient Weather Monitoring",
+        desc: "On-site station tracking wind vectors, pressure indices, temperature, and relative humidity for environmental impact calculations."
+      },
+      {
+        src: "https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=1200&q=90&fit=crop",
+        category: "Process Systems",
+        title: "Reverse Osmosis Skids",
+        desc: "Industrial RO membrane installation engineered to stabilize treated chemical water for process recycle loops."
+      }
+    ];
+
+    let activeIndex = 0;
+
+    function filterGallery(category, tabBtn) {
+      // Toggle active tab styling
+      const tabs = document.querySelectorAll('.filter-tab');
+      tabs.forEach(tab => {
+        tab.classList.remove('bg-emerald-500', 'text-white');
+        tab.classList.add('border-themeBorder', 'text-themeText');
+      });
+      tabBtn.classList.add('bg-emerald-500', 'text-white');
+      tabBtn.classList.remove('border-themeBorder', 'text-themeText');
+
+      // Filter grid items
+      const items = document.querySelectorAll('.gallery-item');
+      items.forEach(item => {
+        if (category === 'all' || item.classList.contains(category)) {
+          item.style.display = 'block';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    }
+
+    function openGalleryLightbox(index) {
+      activeIndex = index;
+      updateLightboxContent();
+
+      const lb = document.getElementById('gallery-lightbox');
+      lb.classList.remove('hidden');
+      setTimeout(() => {
+        lb.classList.remove('opacity-0');
+      }, 50);
+    }
+
+    function updateLightboxContent() {
+      const data = imagesData[activeIndex];
+      document.getElementById('lightbox-image').src = data.src;
+      document.getElementById('lightbox-category').textContent = data.category;
+      document.getElementById('lightbox-title').textContent = data.title;
+      document.getElementById('lightbox-desc').textContent = data.desc;
+    }
+
+    function closeGalleryLightbox() {
+      const lb = document.getElementById('gallery-lightbox');
+      lb.classList.add('opacity-0');
+      setTimeout(() => {
+        lb.classList.add('hidden');
+      }, 300);
+    }
+
+    function prevImage() {
+      activeIndex = (activeIndex - 1 + imagesData.length) % imagesData.length;
+      updateLightboxContent();
+    }
+
+    function nextImage() {
+      activeIndex = (activeIndex + 1) % imagesData.length;
+      updateLightboxContent();
+    }
+
+    // Keyboard controls
+    document.addEventListener('keydown', e => {
+      const lb = document.getElementById('gallery-lightbox');
+      if (lb.classList.contains('hidden')) return;
+
+      if (e.key === 'Escape') closeGalleryLightbox();
+      if (e.key === 'ArrowLeft') prevImage();
+      if (e.key === 'ArrowRight') nextImage();
+    });
+  </script>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  
+  <script src="js/main.js"></script>
+</body>
+</html>

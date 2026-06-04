@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Enviro Technologies</title>
+  <meta name="description" content="Learn about Enviro Technologies, our founders Rajesh and Dr. Khyati Chanana, our GPCB Schedule II auditing credentials, and our NABL accredited lab.">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            themeBg: 'var(--bg-color)',
+            themeBgSec: 'var(--bg-secondary)',
+            themeCard: 'var(--card-bg)',
+            themeText: 'var(--text-color)',
+            themeMuted: 'var(--text-muted)',
+            themePrimary: 'var(--primary-color)',
+            themeSecondary: 'var(--secondary-color)',
+            themeAccent: 'var(--accent-color)',
+            themeBorder: 'var(--border-color)',
+            themeHover: 'var(--hover-color)',
+            themeNavbar: 'var(--navbar-bg)',
+            themeTextNav: 'var(--nav-text)',
+          }
+        }
+      }
+    }
+  </script>
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="theme-light">
+
+  <!-- Page Loader -->
+  <div class="page-loader">
+    <div class="flex flex-col items-center">
+      <div class="w-16 h-16 border-4 border-t-transparent border-emerald-500 rounded-full animate-spin"></div>
+      <span class="mt-4 text-white font-medium text-lg tracking-widest uppercase">Enviro Technologies</span>
+    </div>
+  </div>
+
+  <!-- Page Transition Overlay -->
+  <div class="transition-overlay"></div>
+
+  <!-- Global Custom Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-follower"></div>
+
+  <!-- STICKY NAVBAR -->
+  <nav class="sticky-nav z-50 transition-all duration-300 px-6 py-4">
+    <div class="flex items-center gap-2">
+      <span class="w-8 h-8 rounded-lg bg-gradient-to-r from-emerald-500 to-sky-500 flex items-center justify-center text-white font-bold text-lg">E</span>
+      <a href="index.html" class="font-bold text-xl tracking-tight text-themeTextNav">Enviro <span class="text-emerald-500">Technologies</span></a>
+    </div>
+    
+    <!-- Desktop Menu -->
+    <ul class="hidden lg:flex items-center gap-8 text-sm font-medium text-themeTextNav">
+      <li><a href="index.html" class="hover:text-emerald-500 transition-colors pb-1">Home</a></li>
+      <li><a href="about.html" class="hover:text-emerald-500 transition-colors border-b-2 border-emerald-500 pb-1">About Us</a></li>
+      <li><a href="services.html" class="hover:text-emerald-500 transition-colors pb-1">Services</a></li>
+      <li><a href="solutions.html" class="hover:text-emerald-500 transition-colors pb-1">Solutions</a></li>
+      <li><a href="industries.html" class="hover:text-emerald-500 transition-colors pb-1">Industries</a></li>
+      <li><a href="projects.html" class="hover:text-emerald-500 transition-colors pb-1">Projects</a></li>
+      <li><a href="certifications.html" class="hover:text-emerald-500 transition-colors pb-1">Certifications</a></li>
+      <li><a href="gallery.html" class="hover:text-emerald-500 transition-colors pb-1">Gallery</a></li>
+      <li><a href="blog.html" class="hover:text-emerald-500 transition-colors pb-1">Blog</a></li>
+      <li><a href="career.html" class="hover:text-emerald-500 transition-colors pb-1">Career</a></li>
+      <li><a href="contact.html" class="hover:text-emerald-500 transition-colors pb-1">Contact</a></li>
+    </ul>
+
+    <!-- Theme Switcher & Mobile Menu Trigger -->
+    <div class="flex items-center gap-4">
+      <button class="theme-toggle-btn p-2 rounded-full border border-themeBorder text-themeTextNav hover:bg-themeHover transition-colors" aria-label="Toggle Theme">
+        <span class="theme-toggle-icon"></span>
+      </button>
+      
+      <button id="mobile-menu-toggle" class="lg:hidden p-2 text-themeTextNav" aria-label="Open Mobile Menu">
+        <i class="fa fa-bars text-xl"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Slide Menu -->
+    <div id="mobile-menu" class="hidden fixed top-0 left-0 w-full h-screen bg-themeBg z-40 flex flex-col p-8 pt-24">
+      <ul class="flex flex-col gap-6 text-lg font-semibold text-themeTextNav">
+        <li><a href="index.html" class="hover:text-emerald-500 transition-colors">Home</a></li>
+        <li><a href="about.html" class="hover:text-emerald-500 transition-colors">About Us</a></li>
+        <li><a href="services.html" class="hover:text-emerald-500 transition-colors">Services</a></li>
+        <li><a href="solutions.html" class="hover:text-emerald-500 transition-colors">Solutions</a></li>
+        <li><a href="industries.html" class="hover:text-emerald-500 transition-colors">Industries</a></li>
+        <li><a href="projects.html" class="hover:text-emerald-500 transition-colors">Projects</a></li>
+        <li><a href="certifications.html" class="hover:text-emerald-500 transition-colors">Certifications</a></li>
+        <li><a href="gallery.html" class="hover:text-emerald-500 transition-colors">Gallery</a></li>
+        <li><a href="blog.html" class="hover:text-emerald-500 transition-colors">Blog</a></li>
+        <li><a href="career.html" class="hover:text-emerald-500 transition-colors">Career</a></li>
+        <li><a href="contact.html" class="hover:text-emerald-500 transition-colors">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <section class="pt-32 pb-20 bg-gradient-to-b from-themeBgSec to-themeBg border-b border-themeBorder text-center">
+    <div class="max-w-4xl mx-auto px-6">
+      <h1 class="text-4xl md:text-6xl font-bold tracking-tight text-themeText mb-6">About Our Firm</h1>
+      <p class="text-lg text-themeMuted leading-relaxed">
+        Achieving sustainable development with effective environment &amp; safety management solutions across India.
+      </p>
+    </div>
+  </section>
+
+  <!-- FOUNDERS DETAILS -->
+  <section class="py-24 px-6 max-w-7xl mx-auto">
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
+      <div class="gsap-fade-up">
+        <span class="text-sm font-semibold uppercase tracking-wider text-emerald-500">Corporate Leadership</span>
+        <h2 class="text-3xl md:text-5xl font-bold mt-2 mb-6">Founded on Decades of Environmental Service</h2>
+        <p class="text-themeMuted mb-6 leading-relaxed">
+          Enviro Technologies is based at Gotri, Vadodara. The firm was founded by **Rajesh Chanana** having an experience in the environmental domain of 25 years and **Dr. Khyati Chanana** having a specialized experience in the environment field for more than a decade.
+        </p>
+        <p class="text-themeMuted mb-6 leading-relaxed">
+          Our objective has always been to assist industrial clients in maintaining strict regulatory compliance, while aiming for total environmental excellence and high standards of corporate responsibility.
+        </p>
+        <p class="text-themeMuted mb-6 leading-relaxed">
+          We have an experienced in-house team of environmental, chemical, and civil engineers, as well as certified hygienists to design and deliver challenging ETP/STP design, stack monitoring, and environmental safety clearances.
+        </p>
+      </div>
+      <div class="relative gsap-scale-in">
+        <div class="absolute inset-0 bg-gradient-to-r from-emerald-500 to-sky-500 rounded-2xl transform rotate-3 scale-95 opacity-10"></div>
+        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=80&fit=crop" alt="Leadership team meeting" class="rounded-2xl shadow-xl relative z-10 w-full object-cover aspect-[4/3]" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ACCREDITATIONS & LABS -->
+  <section class="py-24 bg-themeBgSec border-y border-themeBorder">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12">
+      
+      <div class="rounded-3xl border border-themeBorder bg-themeBg shadow-sm overflow-hidden flex flex-col justify-between gsap-fade-up">
+        <div class="h-56 w-full overflow-hidden relative">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&q=80&fit=crop" alt="GPCB Schedule II Environmental Auditor" class="w-full h-full object-cover">
+          <div class="absolute top-4 left-4 w-10 h-10 rounded-lg bg-emerald-500/90 text-white flex items-center justify-center text-lg">
+            <i class="fa fa-stamp"></i>
+          </div>
+        </div>
+        <div class="p-8 md:p-12 flex-1 flex flex-col justify-between">
+          <div>
+            <h3 class="text-2xl font-bold mb-4 text-themeText">Schedule II Auditor</h3>
+            <p class="text-xs text-themeMuted leading-relaxed">
+              Enviro Technologies is recognized as a Schedule II Environmental Auditor by the Gujarat Pollution Control Board (GPCB). This credential authorizes us to perform official environmental audits for key industrial zones across Gujarat.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="rounded-3xl border border-themeBorder bg-themeBg shadow-sm overflow-hidden flex flex-col justify-between gsap-fade-up">
+        <div class="h-56 w-full overflow-hidden relative">
+          <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&q=80&fit=crop" alt="NABL Accredited Chemical Laboratory" class="w-full h-full object-cover">
+          <div class="absolute top-4 left-4 w-10 h-10 rounded-lg bg-sky-500/90 text-white flex items-center justify-center text-lg">
+            <i class="fa fa-vial"></i>
+          </div>
+        </div>
+        <div class="p-8 md:p-12 flex-1 flex flex-col justify-between">
+          <div>
+            <h3 class="text-2xl font-bold mb-4 text-themeText">NABL Accredited Lab</h3>
+            <p class="text-xs text-themeMuted leading-relaxed">
+              Our laboratory features full-fledged NABL Accreditation. We are equipped with state-of-the-art analytical instrumentation to carry out monitoring and analysis of wastewater, soil, stack emissions, metrological data, and noise level parameters.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TIMELINE SECTION (ALTERNATING SLIDING CARDS) -->
+  <section class="py-24 px-6 max-w-7xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-16">
+      <span class="text-sm font-semibold uppercase tracking-wider text-emerald-500">Our Journey</span>
+      <h2 class="text-3xl md:text-5xl font-bold mt-2">Milestones &amp; Evolution</h2>
+    </div>
+
+    <!-- Timeline Wrapper -->
+    <div class="relative w-full max-w-4xl mx-auto">
+      <!-- Central Line -->
+      <div class="absolute left-1/2 top-0 bottom-0 w-1 bg-gradient-to-b from-emerald-500 to-sky-500 -translate-x-1/2 hidden md:block"></div>
+
+      <!-- Timeline Items -->
+      <div class="flex flex-col gap-16 relative">
+        
+        <!-- Item 1 - Left -->
+        <div class="flex flex-col md:flex-row items-center justify-start relative gsap-fade-up">
+          <div class="w-full md:w-1/2 md:pr-12 md:text-right">
+            <div class="bg-themeBgSec border border-themeBorder p-8 rounded-2xl shadow-sm hover:shadow-md transition-all inline-block w-full">
+              <span class="text-xs font-bold text-emerald-500 uppercase tracking-widest">2002</span>
+              <h4 class="text-xl font-bold mt-1 mb-3 text-themeText">Firm Foundation</h4>
+              <p class="text-sm text-themeMuted leading-relaxed">
+                Founded by Rajesh Chanana, establishing our core consulting operations in Gotri, Vadodara, offering environment strategy advisory services.
+              </p>
+            </div>
+          </div>
+          <!-- Node Dot -->
+          <div class="absolute left-1/2 w-4 h-4 rounded-full bg-emerald-500 border-4 border-themeBg -translate-x-1/2 hidden md:block z-10"></div>
+          <div class="w-full md:w-1/2 md:pl-12 hidden md:block"></div>
+        </div>
+
+        <!-- Item 2 - Right -->
+        <div class="flex flex-col md:flex-row items-center justify-end relative gsap-fade-up">
+          <div class="w-full md:w-1/2 md:pr-12 hidden md:block"></div>
+          <!-- Node Dot -->
+          <div class="absolute left-1/2 w-4 h-4 rounded-full bg-sky-500 border-4 border-themeBg -translate-x-1/2 hidden md:block z-10"></div>
+          <div class="w-full md:w-1/2 md:pl-12">
+            <div class="bg-themeBgSec border border-themeBorder p-8 rounded-2xl shadow-sm hover:shadow-md transition-all inline-block w-full">
+              <span class="text-xs font-bold text-sky-500 uppercase tracking-widest">2008</span>
+              <h4 class="text-xl font-bold mt-1 mb-3 text-themeText">Laboratory Setup</h4>
+              <p class="text-sm text-themeMuted leading-relaxed">
+                Established our testing laboratory facilities to carry out monitoring of water and wastewater, expanding our in-house testing capacity.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 - Left -->
+        <div class="flex flex-col md:flex-row items-center justify-start relative gsap-fade-up">
+          <div class="w-full md:w-1/2 md:pr-12 md:text-right">
+            <div class="bg-themeBgSec border border-themeBorder p-8 rounded-2xl shadow-sm hover:shadow-md transition-all inline-block w-full">
+              <span class="text-xs font-bold text-teal-500 uppercase tracking-widest">2012</span>
+              <h4 class="text-xl font-bold mt-1 mb-3 text-themeText">GPCB Recognition</h4>
+              <p class="text-sm text-themeMuted leading-relaxed">
+                Formally recognized as a GPCB Schedule II Environmental Auditor, expanding our services to state-wide audit assignments.
+              </p>
+            </div>
+          </div>
+          <!-- Node Dot -->
+          <div class="absolute left-1/2 w-4 h-4 rounded-full bg-teal-500 border-4 border-themeBg -translate-x-1/2 hidden md:block z-10"></div>
+          <div class="w-full md:w-1/2 md:pl-12 hidden md:block"></div>
+        </div>
+
+        <!-- Item 4 - Right -->
+        <div class="flex flex-col md:flex-row items-center justify-end relative gsap-fade-up">
+          <div class="w-full md:w-1/2 md:pr-12 hidden md:block"></div>
+          <!-- Node Dot -->
+          <div class="absolute left-1/2 w-4 h-4 rounded-full bg-emerald-500 border-4 border-themeBg -translate-x-1/2 hidden md:block z-10"></div>
+          <div class="w-full md:w-1/2 md:pl-12">
+            <div class="bg-themeBgSec border border-themeBorder p-8 rounded-2xl shadow-sm hover:shadow-md transition-all inline-block w-full">
+              <span class="text-xs font-bold text-emerald-500 uppercase tracking-widest">2018</span>
+              <h4 class="text-xl font-bold mt-1 mb-3 text-themeText">NABL Accreditation</h4>
+              <p class="text-sm text-themeMuted leading-relaxed">
+                Achieved formal NABL Accreditation for our chemical and monitoring testing laboratories, standardizing our metrics to international values.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 5 - Left -->
+        <div class="flex flex-col md:flex-row items-center justify-start relative gsap-fade-up">
+          <div class="w-full md:w-1/2 md:pr-12 md:text-right">
+            <div class="bg-themeBgSec border border-themeBorder p-8 rounded-2xl shadow-sm hover:shadow-md transition-all inline-block w-full">
+              <span class="text-xs font-bold text-sky-500 uppercase tracking-widest">2022</span>
+              <h4 class="text-xl font-bold mt-1 mb-3 text-themeText">Safety Auditing</h4>
+              <p class="text-sm text-themeMuted leading-relaxed">
+                Launched certified safety hygiene audits, emergency off-site plans, and advanced HAZOP advisory workflows.
+              </p>
+            </div>
+          </div>
+          <!-- Node Dot -->
+          <div class="absolute left-1/2 w-4 h-4 rounded-full bg-sky-500 border-4 border-themeBg -translate-x-1/2 hidden md:block z-10"></div>
+          <div class="w-full md:w-1/2 md:pl-12 hidden md:block"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GLOBAL FOOTER -->
+  <footer class="bg-themeBgSec border-t border-themeBorder py-16 px-6">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+      <div>
+        <div class="flex items-center gap-2 mb-6">
+          <span class="w-8 h-8 rounded-lg bg-gradient-to-r from-emerald-500 to-sky-500 flex items-center justify-center text-white font-bold text-lg">E</span>
+          <span class="font-bold text-xl tracking-tight text-themeText">Enviro <span class="text-emerald-500">Technologies</span></span>
+        </div>
+        <p class="text-xs text-themeMuted leading-relaxed mb-6">
+          Achieving sustainable development with effective environment &amp; safety management. GPCB Schedule II Auditor &amp; NABL Accredited Lab.
+        </p>
+        <div class="flex gap-4 text-themeMuted">
+          <a href="#" aria-label="Facebook" class="hover:text-emerald-500"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter" class="hover:text-emerald-500"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn" class="hover:text-emerald-500"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-sm uppercase tracking-wider mb-6 text-themeText">Quick Links</h4>
+        <ul class="flex flex-col gap-3 text-xs text-themeMuted">
+          <li><a href="about.html" class="hover:text-emerald-500 transition-colors">About Us</a></li>
+          <li><a href="services.html" class="hover:text-emerald-500 transition-colors">Services</a></li>
+          <li><a href="solutions.html" class="hover:text-emerald-500 transition-colors">Solutions</a></li>
+          <li><a href="industries.html" class="hover:text-emerald-500 transition-colors">Industries</a></li>
+          <li><a href="projects.html" class="hover:text-emerald-500 transition-colors">Projects</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-sm uppercase tracking-wider mb-6 text-themeText">Resources</h4>
+        <ul class="flex flex-col gap-3 text-xs text-themeMuted">
+          <li><a href="certifications.html" class="hover:text-emerald-500 transition-colors">Certifications</a></li>
+          <li><a href="gallery.html" class="hover:text-emerald-500 transition-colors">Gallery</a></li>
+          <li><a href="blog.html" class="hover:text-emerald-500 transition-colors">Blog</a></li>
+          <li><a href="career.html" class="hover:text-emerald-500 transition-colors">Careers</a></li>
+          <li><a href="privacy.html" class="hover:text-emerald-500 transition-colors">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-sm uppercase tracking-wider mb-6 text-themeText">Newsletter</h4>
+        <p class="text-xs text-themeMuted mb-4">Subscribe for the latest GPCB norms, NABL guidelines, and water treatment updates.</p>
+        <form class="flex flex-col gap-2">
+          <input type="email" placeholder="Your email address" class="px-4 py-3 text-xs rounded-lg border border-themeBorder bg-themeBg text-themeText outline-none focus:border-emerald-500" required />
+          <button type="submit" class="px-4 py-3 bg-emerald-500 text-white rounded-lg text-xs font-semibold hover:bg-emerald-600">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto border-t border-themeBorder pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-themeMuted">
+      <p>&copy; 2026 Enviro Technologies. All rights reserved.</p>
+      <div class="flex gap-6">
+        <a href="privacy.html" class="hover:text-emerald-500">Privacy Policy</a>
+        <a href="terms.html" class="hover:text-emerald-500">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  
+  <script src="js/main.js"></script>
+</body>
+</html>
